@@ -121,15 +121,15 @@ project_keywords:
 - Ernährungssouveränität
 - Agrarökologie
 - bäuerliche Landwirtschaft
-exported_at: '2026-11-27T12:10:57.419278+00:00'
+exported_at: '2026-11-29T12:08:18.350153+00:00'
 sources:
 - url: https://infokiosques.net/
   label: Infokiosques.net — nouveautés
   type: html
-  fertility: 1.65
-  runs: 26
+  fertility: 1.59
+  runs: 27
   docs_dl: 43
-  docs_seen: 657
+  docs_seen: 659
 - url: https://infokiosques.net/paysannerie_ruralite
   label: Infokiosques.net — Paysannerie & ruralité
   type: html
@@ -140,24 +140,24 @@ sources:
 - url: https://infokiosques.net/ecologie_radicale
   label: Infokiosques.net — Écologie radicale
   type: html
-  fertility: 4.2
-  runs: 5
+  fertility: 3.5
+  runs: 6
   docs_dl: 21
-  docs_seen: 653
+  docs_seen: 654
 - url: https://infokiosques.net/anticapitalisme
   label: Infokiosques.net — Anticapitalisme
   type: html
   fertility: 0.0
-  runs: 5
+  runs: 6
   docs_dl: 0
-  docs_seen: 382
+  docs_seen: 383
 - url: https://infokiosques.net/squat
   label: Infokiosques.net — Squat (rapport à l'habiter)
   type: html
-  fertility: 8.4
-  runs: 5
+  fertility: 7.0
+  runs: 6
   docs_dl: 42
-  docs_seen: 494
+  docs_seen: 495
 - url: https://infokiosques.net/anticolonialismes
   label: Infokiosques.net — Anticolonialismes
   type: html
@@ -168,10 +168,10 @@ sources:
 - url: https://www.boell.de/en/topics/agriculture
   label: Böll Stiftung — Agriculture & Food (EN topic)
   type: deep_html
-  fertility: 0.17
-  runs: 6
+  fertility: 0.14
+  runs: 7
   docs_dl: 1
-  docs_seen: 97
+  docs_seen: 99
 - url: https://www.boell.de/en/agriculture-atlas-2019
   label: Böll Stiftung — Agriculture Atlas (EN)
   type: deep_html
@@ -189,10 +189,10 @@ sources:
 - url: https://www.boell.de/de/publikationen
   label: Böll Stiftung — publications DE (deep crawl)
   type: deep_html
-  fertility: 0.11
-  runs: 9
+  fertility: 0.1
+  runs: 10
   docs_dl: 1
-  docs_seen: 739
+  docs_seen: 743
 - url: https://libcom.org/library
   label: libcom.org — library
   type: deep_html
@@ -217,10 +217,10 @@ sources:
 - url: https://theanarchistlibrary.org/opds/new
   label: The Anarchist Library — OPDS (new releases)
   type: opds
-  fertility: 7.33
-  runs: 9
+  fertility: 6.6
+  runs: 10
   docs_dl: 66
-  docs_seen: 535
+  docs_seen: 546
 - url: https://archive.org/advancedsearch.php?q=cuba+AND+language%3A%22spa%22+AND+%28cooperativ*+OR+campesin*+OR+agrari*+OR+%22reforma+agraria%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=30
   label: Archive.org — Cuba (ES, réforme agraire & coopératives)
   type: archive_org
@@ -238,17 +238,17 @@ sources:
 - url: https://archive.org/advancedsearch.php?q=subject%3A%22peasant+movement%22+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=50
   label: Archive.org — peasant movements
   type: archive_org
-  fertility: 1.17
-  runs: 6
+  fertility: 1.0
+  runs: 7
   docs_dl: 7
-  docs_seen: 60
+  docs_seen: 61
 - url: https://archive.org/advancedsearch.php?q=%28subject%3A%22agrarian%22+OR+subject%3A%22peasant%22+OR+subject%3A%22land+reform%22+OR+subject%3A%22enclosure%22+OR+subject%3A%22commons%22%29+AND+language%3A%28eng+OR+fra+OR+spa%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=50
   label: Archive.org — commons / enclosure / agrarian (strict)
   type: archive_org
-  fertility: 2.0
-  runs: 9
+  fertility: 1.8
+  runs: 10
   docs_dl: 18
-  docs_seen: 374
+  docs_seen: 415
 - url: https://archive.org/advancedsearch.php?q=%28%22community+land+trust%22+OR+%22housing+commons%22+OR+%22housing+cooperative%22+OR+%22fideicomiso+de+tierras%22%29+AND+language%3A%28eng+OR+fra+OR+spa%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=30
   label: Archive.org — community land trusts & housing commons
   type: archive_org

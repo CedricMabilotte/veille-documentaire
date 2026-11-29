@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-27T11:55:45Z",
-  "total": 2336,
-  "total_docs": 2336,
+  "generated_at": "2026-11-29T11:46:42Z",
+  "total": 2398,
+  "total_docs": 2398,
   "total_downloaded": 1528,
   "total_published": 1028,
   "by_lang": {
-    "en": 1083,
-    "fr": 418,
-    "inconnu": 275,
+    "en": 1108,
+    "fr": 423,
+    "inconnu": 303,
     "es": 273,
     "pt": 227,
-    "de": 43,
+    "de": 47,
     "it": 7,
     "sw": 5,
     "el": 2,
@@ -19,12 +19,12 @@
     "tr": 1
   },
   "by_language": {
-    "en": 1083,
-    "fr": 418,
-    "inconnu": 275,
+    "en": 1108,
+    "fr": 423,
+    "inconnu": 303,
     "es": 273,
     "pt": 227,
-    "de": 43,
+    "de": 47,
     "it": 7,
     "sw": 5,
     "el": 2,
@@ -34,7 +34,7 @@
   },
   "by_source": {
     "La Vía Campesina — publications (WP REST)": 562,
-    "Archive.org — commons / enclosure / agrarian (strict)": 311,
+    "Archive.org — commons / enclosure / agrarian (strict)": 352,
     "MST Brésil — biblioteca (WP REST API)": 209,
     "Archive.org — théorie des communs (Ostrom, CPR, collective action)": 122,
     "Infokiosques.net — Paysannerie & ruralité": 121,
@@ -42,28 +42,28 @@
     "Archive.org — community land trusts & housing commons": 113,
     "CRAS (Centre de Recherches sur les Alternatives Sociales)": 110,
     "CLACSO Libros (acceso abierto)": 99,
+    "The Anarchist Library — OPDS (new releases)": 75,
     "discovery_promoted": 72,
-    "The Anarchist Library — OPDS (new releases)": 64,
     "Archive.org — bienes comunes espagnol (15M/communs)": 40,
     "CrimethInc — zines": 33,
-    "Infokiosques.net — Squat (rapport à l'habiter)": 31,
+    "Infokiosques.net — Squat (rapport à l'habiter)": 32,
     "HAL — paysannerie / agriculture vivrière": 27,
     "MINAG Cuba — Agricultura Urbana (publications)": 24,
     "Nyéléni — documents finaux": 22,
     "HAL — communs fonciers": 21,
-    "Böll Stiftung — Agriculture & Food (EN topic)": 19,
+    "Böll Stiftung — Agriculture & Food (EN topic)": 21,
     "Archive.org — Cuba agriculture agroécologie": 17,
     "Archive.org — commons / enclosure": 16,
     "Infokiosques.net — Anticolonialismes": 14,
     "Portal OACA — Libros anarquistas (catégorie)": 14,
+    "Archive.org — peasant movements": 11,
+    "Infokiosques.net — nouveautés": 11,
+    "Infokiosques.net — Écologie radicale": 11,
+    "Böll Stiftung — publications DE (deep crawl)": 11,
     "Archive.org — subject:anarchism (texts)": 10,
-    "Archive.org — peasant movements": 10,
-    "Infokiosques.net — Écologie radicale": 10,
     "International Land Coalition — latest": 10,
     "Troisièmes Voix — éditions": 10,
     "European Shepherds Network — publications": 10,
-    "Infokiosques.net — nouveautés": 9,
-    "Böll Stiftung — publications DE (deep crawl)": 9,
     "Infokiosques.net — index A": 8,
     "Böll Stiftung — publications DE": 8,
     "The Anarchist Library — OPDS feed": 8,
@@ -81,23 +81,24 @@
     "HAL Science — 15M / indignados": 2,
     "libcom.org — library": 1,
     "Böll Stiftung — Agriculture Atlas (EN)": 1,
-    "World Bank — Open Knowledge Repository (accès ouvert ; copie archive.org d'origine sous emprunt restreint ACS DRM)": 1
+    "World Bank — Open Knowledge Repository (accès ouvert ; copie archive.org d'origine sous emprunt restreint ACS DRM)": 1,
+    "Infokiosques.net — Anticapitalisme": 1
   },
   "by_decade": {
     "1790s": 1,
     "1920s": 1,
-    "1950s": 17,
-    "1960s": 13,
-    "1970s": 16,
+    "1950s": 18,
+    "1960s": 17,
+    "1970s": 17,
     "1980s": 23,
     "1990s": 13,
-    "2000s": 161,
-    "2010s": 519,
-    "2020s": 817,
-    "inconnu": 755
+    "2000s": 162,
+    "2010s": 521,
+    "2020s": 823,
+    "inconnu": 802
   },
   "by_score": {
-    "0": 598,
+    "0": 660,
     "1": 248,
     "2": 193,
     "3": 114,
@@ -110,25 +111,25 @@
     "10": 4
   },
   "by_doc_type": {
-    "autre": 2200,
+    "autre": 2262,
     "non_classe": 128,
     "rapport": 4,
     "essai": 3,
     "enquete": 1
   },
   "by_orientation": {
-    "militant": 1265,
-    "academique": 853,
+    "militant": 1281,
+    "academique": 895,
     "non_renseigne": 138,
-    "institutionnel": 80
+    "institutionnel": 84
   },
   "blind_spots": [
-    "Forte dominante militante (54.2%) — les sources académiques et institutionnelles sont minoritaires.",
+    "Forte dominante militante (53.4%) — les sources académiques et institutionnelles sont minoritaires.",
     "Plus de 30% des documents n'ont pas de date de publication fiable.",
     "La veille s'appuie sur des sources web accessibles : les corpus papier, oraux et hors-ligne sont structurellement absents."
   ],
   "biais_connus": [
-    "Forte dominante militante (54.2%) — les sources académiques et institutionnelles sont minoritaires.",
+    "Forte dominante militante (53.4%) — les sources académiques et institutionnelles sont minoritaires.",
     "Plus de 30% des documents n'ont pas de date de publication fiable.",
     "La veille s'appuie sur des sources web accessibles : les corpus papier, oraux et hors-ligne sont structurellement absents."
   ],
@@ -145,7 +146,7 @@
       "url": "https://archive.org/advancedsearch.php?q=%28subject%3A%22agrarian%22+OR+subject%3A%22peasant%22+OR+subject%3A%22land+reform%22+OR+subject%3A%22enclosure%22+OR+subject%3A%22commons%22%29+AND+language%3A%28eng+OR+fra+OR+spa%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=50",
       "type": "archive_org",
       "orientation": "academique",
-      "count": 311
+      "count": 352
     },
     {
       "label": "MST Brésil — biblioteca (WP REST API)",
@@ -201,7 +202,7 @@
       "url": "https://theanarchistlibrary.org/opds/new",
       "type": "opds",
       "orientation": "militant",
-      "count": 64
+      "count": 75
     },
     {
       "label": "Archive.org — bienes comunes espagnol (15M/communs)",
@@ -222,7 +223,7 @@
       "url": "https://infokiosques.net/squat",
       "type": "html",
       "orientation": "militant",
-      "count": 31
+      "count": 32
     },
     {
       "label": "HAL — paysannerie / agriculture vivrière",
@@ -246,18 +247,18 @@
       "count": 22
     },
     {
+      "label": "Böll Stiftung — Agriculture & Food (EN topic)",
+      "url": "https://www.boell.de/en/topics/agriculture",
+      "type": "deep_html",
+      "orientation": "institutionnel",
+      "count": 21
+    },
+    {
       "label": "HAL — communs fonciers",
       "url": "https://api.archives-ouvertes.fr/search/?q=communs+fonciers&fl=title_s,uri_s,fileMain_s,language_s,authFullName_s,abstract_s&wt=json&rows=50",
       "type": "hal",
       "orientation": "academique",
       "count": 21
-    },
-    {
-      "label": "Böll Stiftung — Agriculture & Food (EN topic)",
-      "url": "https://www.boell.de/en/topics/agriculture",
-      "type": "deep_html",
-      "orientation": "institutionnel",
-      "count": 19
     },
     {
       "label": "Archive.org — Cuba agriculture agroécologie",
@@ -285,19 +286,33 @@
       "url": "https://archive.org/advancedsearch.php?q=subject%3A%22peasant+movement%22+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=description&output=json&rows=50",
       "type": "archive_org",
       "orientation": "academique",
-      "count": 10
+      "count": 11
     },
     {
-      "label": "European Shepherds Network — publications",
-      "url": "https://shepherdnet.eu/",
+      "label": "Böll Stiftung — publications DE (deep crawl)",
+      "url": "https://www.boell.de/de/publikationen",
       "type": "deep_html",
+      "orientation": "institutionnel",
+      "count": 11
+    },
+    {
+      "label": "Infokiosques.net — nouveautés",
+      "url": "https://infokiosques.net/",
+      "type": "html",
       "orientation": "militant",
-      "count": 10
+      "count": 11
     },
     {
       "label": "Infokiosques.net — Écologie radicale",
       "url": "https://infokiosques.net/ecologie_radicale",
       "type": "html",
+      "orientation": "militant",
+      "count": 11
+    },
+    {
+      "label": "European Shepherds Network — publications",
+      "url": "https://shepherdnet.eu/",
+      "type": "deep_html",
       "orientation": "militant",
       "count": 10
     },
@@ -314,20 +329,6 @@
       "type": "deep_html",
       "orientation": "militant",
       "count": 10
-    },
-    {
-      "label": "Böll Stiftung — publications DE (deep crawl)",
-      "url": "https://www.boell.de/de/publikationen",
-      "type": "deep_html",
-      "orientation": "institutionnel",
-      "count": 9
-    },
-    {
-      "label": "Infokiosques.net — nouveautés",
-      "url": "https://infokiosques.net/",
-      "type": "html",
-      "orientation": "militant",
-      "count": 9
     },
     {
       "label": "Archive.org — Cuba (ES, réforme agraire & coopératives)",
@@ -390,6 +391,13 @@
       "url": "https://www.boell.de/en/agriculture-atlas-2019",
       "type": "deep_html",
       "orientation": "institutionnel",
+      "count": 1
+    },
+    {
+      "label": "Infokiosques.net — Anticapitalisme",
+      "url": "https://infokiosques.net/anticapitalisme",
+      "type": "html",
+      "orientation": "militant",
       "count": 1
     },
     {
@@ -494,13 +502,6 @@
       "label": "GRAIN — entries RSS",
       "url": "https://grain.org/home/entries.rss",
       "type": "rss",
-      "orientation": "militant",
-      "count": 0
-    },
-    {
-      "label": "Infokiosques.net — Anticapitalisme",
-      "url": "https://infokiosques.net/anticapitalisme",
-      "type": "html",
       "orientation": "militant",
       "count": 0
     },
