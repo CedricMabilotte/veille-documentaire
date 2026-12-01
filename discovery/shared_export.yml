@@ -121,7 +121,7 @@ project_keywords:
 - Ernährungssouveränität
 - Agrarökologie
 - bäuerliche Landwirtschaft
-exported_at: '2026-11-29T12:08:18.350153+00:00'
+exported_at: '2026-12-01T20:56:06.567334+00:00'
 sources:
 - url: https://infokiosques.net/
   label: Infokiosques.net — nouveautés
@@ -210,10 +210,10 @@ sources:
 - url: https://cras31.info/
   label: CRAS (Centre de Recherches sur les Alternatives Sociales)
   type: deep_html
-  fertility: 20.71
-  runs: 7
+  fertility: 18.12
+  runs: 8
   docs_dl: 145
-  docs_seen: 701
+  docs_seen: 715
 - url: https://theanarchistlibrary.org/opds/new
   label: The Anarchist Library — OPDS (new releases)
   type: opds
@@ -316,9 +316,9 @@ sources:
   label: MST Brésil — biblioteca (WP REST API)
   type: wp_rest
   fertility: 0.0
-  runs: 3
+  runs: 4
   docs_dl: 0
-  docs_seen: 389
+  docs_seen: 391
 - url: https://www.landcoalition.org/en/latest/
   label: International Land Coalition — latest
   type: deep_html
@@ -469,17 +469,17 @@ sources:
 - url: https://viacampesina.org/en/wp-json/wp/v2/media?mime_type=application/pdf
   label: La Vía Campesina — publications (WP REST)
   type: wp_rest
-  fertility: 158.57
-  runs: 7
-  docs_dl: 1110
-  docs_seen: 1116
+  fertility: 139.25
+  runs: 8
+  docs_dl: 1114
+  docs_seen: 1120
 - url: https://www.fian.org/wp-json/wp/v2/media?mime_type=application/pdf
   label: FIAN International — publications (WP REST)
   type: wp_rest
   fertility: 0.0
-  runs: 0
+  runs: 1
   docs_dl: 0
-  docs_seen: 0
+  docs_seen: 103
 - url: https://books.openedition.org/
   label: OpenEdition Books — catalogue (deep_html)
   type: deep_html
@@ -554,6 +554,6 @@ sources:
   label: FIAN International — publications
   type: deep_html
   fertility: 0.0
-  runs: 0
+  runs: 1
   docs_dl: 0
-  docs_seen: 0
+  docs_seen: 9
