@@ -3,9 +3,9 @@
     "Infokiosques.net — nouveautés": {
       "url": "https://infokiosques.net/",
       "domain": "infokiosques.net",
-      "last_fetch": "2026-11-29T11:31:57Z",
-      "last_fetch_attempts": 27,
-      "last_doc_count": 46,
+      "last_fetch": "2026-12-04T04:06:47Z",
+      "last_fetch_attempts": 28,
+      "last_doc_count": 45,
       "consecutive_low_yield": 0,
       "current_interval_days": 3,
       "last_status_code": 200,
@@ -324,8 +324,8 @@
     "Reporterre — RSS principal": {
       "url": "https://reporterre.net/spip.php?page=backend",
       "domain": "reporterre.net",
-      "last_fetch": "2026-12-01T20:29:49Z",
-      "last_fetch_attempts": 52,
+      "last_fetch": "2026-12-04T04:07:11Z",
+      "last_fetch_attempts": 53,
       "last_doc_count": 30,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
@@ -341,8 +341,8 @@
     "Lundi.am — RSS principal": {
       "url": "https://lundi.am/spip.php?page=backend",
       "domain": "lundi.am",
-      "last_fetch": "2026-12-01T20:30:18Z",
-      "last_fetch_attempts": 52,
+      "last_fetch": "2026-12-04T04:07:34Z",
+      "last_fetch_attempts": 53,
       "last_doc_count": 10,
       "consecutive_low_yield": 0,
       "current_interval_days": 1,
@@ -659,7 +659,7 @@
       "url": "https://www.clacso.org/libros/",
       "domain": "www.clacso.org",
       "last_fetch": "2026-09-19T08:08:41Z",
-      "last_fetch_attempts": 8,
+      "last_fetch_attempts": 9,
       "last_doc_count": 108,
       "consecutive_low_yield": 0,
       "current_interval_days": 21,
@@ -669,14 +669,14 @@
       "last_etag": null,
       "last_modified": null,
       "cooldown_until": null,
-      "consecutive_failures": 4,
-      "last_failure_at": "2026-11-05T10:25:21Z"
+      "consecutive_failures": 5,
+      "last_failure_at": "2026-12-04T04:07:35Z"
     },
     "CLACSO — Libros en coedición": {
       "url": "https://www.clacso.org/libros-de-clacso-en-coedicion/",
       "domain": "www.clacso.org",
       "last_fetch": "2026-09-19T08:08:51Z",
-      "last_fetch_attempts": 8,
+      "last_fetch_attempts": 9,
       "last_doc_count": 108,
       "consecutive_low_yield": 0,
       "current_interval_days": 21,
@@ -686,8 +686,8 @@
       "last_etag": null,
       "last_modified": null,
       "cooldown_until": null,
-      "consecutive_failures": 4,
-      "last_failure_at": "2026-11-05T10:25:21Z"
+      "consecutive_failures": 5,
+      "last_failure_at": "2026-12-04T04:07:35Z"
     },
     "CLACSO — Publicaciones générales": {
       "url": "https://www.clacso.org/publicaciones/",
@@ -1324,7 +1324,7 @@
     "infokiosques.net": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-11-25T12:09:46Z",
+      "robots_txt_cached_at": "2026-12-04T04:06:31Z",
       "robots_disallow": [
         "/ecrire/",
         "/lib/",
@@ -1338,7 +1338,7 @@
     "www.boell.de": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-11-25T12:10:03Z",
+      "robots_txt_cached_at": "2026-12-04T04:06:47Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1387,7 +1387,7 @@
     "libcom.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-11-25T12:10:03Z",
+      "robots_txt_cached_at": "2026-12-04T04:06:48Z",
       "robots_disallow": [
         "/core/",
         "/profiles/",
@@ -1429,7 +1429,7 @@
     "crimethinc.com": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-11-25T12:10:04Z",
+      "robots_txt_cached_at": "2026-12-04T04:06:48Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
@@ -1438,12 +1438,8 @@
     "cras31.info": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-11-25T12:10:04Z",
-      "robots_disallow": [
-        "/ecrire/",
-        "/lib/",
-        "/prive/"
-      ],
+      "robots_txt_cached_at": "2026-12-04T04:06:48Z",
+      "robots_disallow": [],
       "robots_crawl_delay": null,
       "robots_unavailable_at": null,
       "robots_unavailable_reason": null
@@ -1451,7 +1447,7 @@
     "theanarchistlibrary.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-11-25T12:10:05Z",
+      "robots_txt_cached_at": "2026-12-04T04:06:49Z",
       "robots_disallow": [
         "/edit/",
         "/bookbuilder/",
@@ -1466,7 +1462,7 @@
     "archive.org": {
       "last_request_at": null,
       "rate_limit_until": null,
-      "robots_txt_cached_at": "2026-11-25T12:10:05Z",
+      "robots_txt_cached_at": "2026-12-04T04:06:49Z",
       "robots_disallow": [
         "/control/",
         "/report/"
@@ -1696,7 +1692,7 @@
       "robots_txt_cached_at": "2026-11-13T10:35:53Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-01T20:33:08Z",
+      "robots_unavailable_at": "2026-12-04T04:07:34Z",
       "robots_unavailable_reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>"
     },
     "www.sinpermiso.info": {
@@ -1853,7 +1849,7 @@
       "robots_txt_cached_at": "2026-11-13T10:35:59Z",
       "robots_disallow": [],
       "robots_crawl_delay": null,
-      "robots_unavailable_at": "2026-12-01T20:35:37Z",
+      "robots_unavailable_at": "2026-12-04T04:07:35Z",
       "robots_unavailable_reason": "HTTP 502"
     },
     "www.kpa.or.id": {

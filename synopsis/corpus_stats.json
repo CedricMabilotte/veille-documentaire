@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T20:44:57Z",
-  "total": 2502,
-  "total_docs": 2502,
+  "generated_at": "2026-12-04T04:13:36Z",
+  "total": 2508,
+  "total_docs": 2508,
   "total_downloaded": 1531,
   "total_published": 1134,
   "by_lang": {
     "en": 1203,
-    "fr": 439,
+    "fr": 445,
     "inconnu": 296,
     "es": 273,
     "pt": 229,
@@ -20,7 +20,7 @@
   },
   "by_language": {
     "en": 1203,
-    "fr": 439,
+    "fr": 445,
     "inconnu": 296,
     "es": 273,
     "pt": 229,
@@ -55,6 +55,7 @@
     "Böll Stiftung — Agriculture & Food (EN topic)": 21,
     "Archive.org — Cuba agriculture agroécologie": 17,
     "Archive.org — commons / enclosure": 16,
+    "Infokiosques.net — nouveautés": 15,
     "Infokiosques.net — Anticolonialismes": 14,
     "Portal OACA — Libros anarquistas (catégorie)": 14,
     "Archive.org — peasant movements": 11,
@@ -63,7 +64,6 @@
     "International Land Coalition — latest": 10,
     "Troisièmes Voix — éditions": 10,
     "European Shepherds Network — publications": 10,
-    "Infokiosques.net — nouveautés": 9,
     "Böll Stiftung — publications DE (deep crawl)": 9,
     "Infokiosques.net — index A": 8,
     "Böll Stiftung — publications DE": 8,
@@ -94,11 +94,11 @@
     "1990s": 14,
     "2000s": 162,
     "2010s": 520,
-    "2020s": 927,
-    "inconnu": 801
+    "2020s": 929,
+    "inconnu": 805
   },
   "by_score": {
-    "0": 658,
+    "0": 664,
     "1": 248,
     "2": 193,
     "3": 114,
@@ -111,25 +111,25 @@
     "10": 4
   },
   "by_doc_type": {
-    "autre": 2366,
+    "autre": 2372,
     "non_classe": 128,
     "rapport": 4,
     "essai": 3,
     "enquete": 1
   },
   "by_orientation": {
-    "militant": 1284,
+    "militant": 1290,
     "academique": 895,
     "institutionnel": 185,
     "non_renseigne": 138
   },
   "blind_spots": [
-    "Forte dominante militante (51.3%) — les sources académiques et institutionnelles sont minoritaires.",
+    "Forte dominante militante (51.4%) — les sources académiques et institutionnelles sont minoritaires.",
     "Plus de 30% des documents n'ont pas de date de publication fiable.",
     "La veille s'appuie sur des sources web accessibles : les corpus papier, oraux et hors-ligne sont structurellement absents."
   ],
   "biais_connus": [
-    "Forte dominante militante (51.3%) — les sources académiques et institutionnelles sont minoritaires.",
+    "Forte dominante militante (51.4%) — les sources académiques et institutionnelles sont minoritaires.",
     "Plus de 30% des documents n'ont pas de date de publication fiable.",
     "La veille s'appuie sur des sources web accessibles : les corpus papier, oraux et hors-ligne sont structurellement absents."
   ],
@@ -275,6 +275,13 @@
       "count": 17
     },
     {
+      "label": "Infokiosques.net — nouveautés",
+      "url": "https://infokiosques.net/",
+      "type": "html",
+      "orientation": "militant",
+      "count": 15
+    },
+    {
       "label": "Infokiosques.net — Anticolonialismes",
       "url": "https://infokiosques.net/anticolonialismes",
       "type": "html",
@@ -328,13 +335,6 @@
       "url": "https://www.boell.de/de/publikationen",
       "type": "deep_html",
       "orientation": "institutionnel",
-      "count": 9
-    },
-    {
-      "label": "Infokiosques.net — nouveautés",
-      "url": "https://infokiosques.net/",
-      "type": "html",
-      "orientation": "militant",
       "count": 9
     },
     {
