@@ -49,8 +49,9 @@ publish-only.yml  (push touchant site/** sur main, ou manuel)
 biblio-actitude-org (public) → GitHub Pages → https://biblio.actitude.org
 ```
 
-Lecture locale du backlog : `scripts/cleanup_backlog.py` sur la machine de Ced
-(clone partiel, `commit_push()` par plomberie, puis rebuild-site.yml).
+Lecture locale du backlog : `setsid nohup python3 scripts/cleanup_backlog.py > /dev/null 2>&1 &` sur la machine de Ced
+(clone partiel, `commit_push()` par plomberie, puis rebuild-site.yml ; `--status` pour suivre).
+Remplace `enrich_loop.sh` + `enrich_pending.py`, retirés le 2026-12-05 (seconde file, publication de `site/` depuis la machine, `git add -A`).
 Ne jamais faire de `git commit`/`reset`/`status` porcelaine dans ce clone.
 
 Secret nécessaire (déjà configuré) : `BIBLIO_PUBLISH_TOKEN` dans le repo `veille-documentaire`.
