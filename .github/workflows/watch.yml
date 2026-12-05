@@ -175,6 +175,11 @@ jobs:
           python scripts/discovery_openalex.py        || echo "  openalex skipped"
           python scripts/discovery_semantic_scholar.py || echo "  s2 skipped"
           python scripts/discovery_mastodon.py        || echo "  mastodon skipped"
+      - name: "Ingestion hebdo des promus (qualification sur titre, téléchargement, catalogue)"
+        if: ${{ env.DO_DISCOVERY_WEEKLY == 'true' && env.DRY_RUN != 'true' }}
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: 'python scripts/discovery_ingest.py --limit 20 || echo "  discovery_ingest skipped"'
 
       - name: "Discovery mensuelle (LLM suggest + angles morts)"
         if: ${{ env.DO_DISCOVERY_MONTHLY == 'true' }}

@@ -32,3 +32,6 @@ TAF.md
 
 # sas des lots (para resources/shared/procedure-lots.md) : espace de travail local, jamais publié
 propositions/
+
+# verrou de discovery_ingest.py (un seul process)
+discovery/.ingest.lock
