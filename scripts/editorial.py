@@ -98,6 +98,51 @@ def _doc_title(doc: dict) -> str:
     return t or doc.get("id", "")
 
 
+DOSSIER_MIN_WEIGHT = 3   # titre 3 · mot-clé vérifié 2 · mention dans le résumé 1 (plafond 3)
+
+
+def _dossier_weight(doc: dict, keywords: list[str]) -> tuple[list[str], int]:
+    """Poids d'appariement doc ↔ dossier : où le mot-clé apparaît compte plus
+    que le fait qu'il apparaisse (décision Ced 2026-12-05, dossiers trop
+    redondants : 3 041 placements pour 934 docs, un dossier à 756 titres)."""
+    title = _doc_title(doc).lower()
+    enrich = doc.get("enrichment") or {}
+    kws = " ".join(str(k) for k in (enrich.get("matched_keywords", []) or [])).lower() if isinstance(enrich, dict) else ""
+    summary = (enrich.get("summary", "") or "").lower() if isinstance(enrich, dict) else ""
+    hay = _doc_haystack(doc) + " " + title   # _doc_haystack ignore le titre éditorial
+    hits, weight = [], 0
+    for k in keywords:
+        if not k or k not in hay:
+            continue
+        hits.append(k)
+        if k in title:
+            weight += 3
+        if k in kws:
+            weight += 2
+        weight += min(summary.count(k), 3)
+    return hits, weight
+
+
+def _interleave_sources(matched: list[dict]) -> list[dict]:
+    """Diversité : en tête de dossier, on alterne les sources (tour de rôle
+    entre sources, chacune dans son ordre de pertinence) au lieu de laisser une
+    source prolifique occuper les 80 premières places. Rien n'est retiré."""
+    by_src: dict[str, list[dict]] = {}
+    order: list[str] = []
+    for m in matched:
+        src = m.get("source") or ""
+        if src not in by_src:
+            by_src[src] = []
+            order.append(src)
+        by_src[src].append(m)
+    out: list[dict] = []
+    while len(out) < len(matched):
+        for src in order:
+            if by_src[src]:
+                out.append(by_src[src].pop(0))
+    return out
+
+
 def build_dossiers(catalog_path: Path = CATALOG_PATH,
                    out_path: Path = DOSSIERS_OUT) -> dict:
     """Rattache les docs aux dossiers éditoriaux. Écrit dossiers.json."""
@@ -120,16 +165,21 @@ def build_dossiers(catalog_path: Path = CATALOG_PATH,
             # On ne range que les docs publiables
             if _effective_score(doc) < 6:
                 continue
-            hay = _doc_haystack(doc)
-            hits = [k for k in keywords if k and k in hay]
-            if hits:
+            hits, weight = _dossier_weight(doc, keywords)
+            # Décision Ced 2026-12-05 : une mention de passage dans le résumé ne
+            # suffit pas (poids 1 ou 2) ; il faut le mot-clé dans le titre, dans
+            # les mots-clés vérifiés + une mention, ou trois mentions.
+            if hits and weight >= DOSSIER_MIN_WEIGHT:
                 matched.append({
                     "id": doc_id,
                     "title": _doc_title(doc),
                     "score": _effective_score(doc),
+                    "weight": weight,
+                    "source": doc.get("source", ""),
                     "matched_on": hits,
                 })
-        matched.sort(key=lambda x: -x["score"])
+        matched.sort(key=lambda x: (-x["weight"], -x["score"]))
+        matched = _interleave_sources(matched)
         result_dossiers.append({
             "slug": slug,
             "titre": d.get("titre", slug),
