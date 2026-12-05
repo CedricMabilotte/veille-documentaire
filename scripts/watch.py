@@ -501,7 +501,7 @@ def analyse_pdf_and_enrich(dest: Path, doc: dict, score: int,
 
     # Couverture page 1 → JPEG
     cover_path = COVERS_PATH / f"{uid}.jpg"
-    if pdf_processor.extract_cover(dest, cover_path, max_width=1200):
+    if pdf_processor.extract_cover(dest, cover_path):
         out["cover"] = f"covers/{uid}.jpg"   # chemin relatif depuis interface/
         print(f"     🖼  Couverture extraite : {out['cover']}")
 

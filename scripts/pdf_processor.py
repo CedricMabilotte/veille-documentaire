@@ -356,9 +356,13 @@ def extract_text(path: Path, max_chars: int = 12000,
         return ""
 
 
+COVER_MAX_WIDTH = 800     # 1200 → 800 le 2026-12-05 (site/ à 676 Mo sur 700 ; affichage ≤ 400 px CSS, −53 % mesuré ; décision Ced)
+COVER_JPEG_QUALITY = 80
+
+
 def extract_cover(path: Path, out_jpg: Path,
-                   max_width: int = 1200) -> bool:
-    """Sauve la page 1 du PDF comme JPEG (largeur max=max_width, qualité 85)."""
+                   max_width: int = COVER_MAX_WIDTH) -> bool:
+    """Sauve la page 1 du PDF comme JPEG (largeur max=max_width, qualité COVER_JPEG_QUALITY)."""
     if not PYMUPDF_AVAILABLE:
         return False
     # Audit 17/09 (MD-15) : 25 couvertures publiées étaient la capture d'une
@@ -383,7 +387,7 @@ def extract_cover(path: Path, out_jpg: Path,
         pix = page.get_pixmap(matrix=mat)
         out_jpg.parent.mkdir(parents=True, exist_ok=True)
         # Sauvegarder en JPEG (PyMuPDF détecte l'extension .jpg)
-        pix.save(str(out_jpg), jpg_quality=85)
+        pix.save(str(out_jpg), jpg_quality=COVER_JPEG_QUALITY)
         doc.close()
         return out_jpg.exists()
     except Exception as e:
