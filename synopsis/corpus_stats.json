@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T15:58:31Z",
-  "total": 2525,
-  "total_docs": 2525,
-  "total_downloaded": 1643,
-  "total_published": 1143,
+  "generated_at": "2026-12-05T21:56:38Z",
+  "total": 2527,
+  "total_docs": 2527,
+  "total_downloaded": 1645,
+  "total_published": 1145,
   "by_lang": {
-    "en": 1186,
-    "fr": 446,
-    "es": 306,
-    "inconnu": 296,
-    "pt": 229,
-    "de": 45,
-    "it": 7,
+    "en": 1189,
+    "fr": 436,
+    "es": 311,
+    "inconnu": 298,
+    "pt": 232,
+    "de": 43,
+    "it": 8,
     "sw": 5,
     "el": 2,
     "ts": 1,
@@ -19,13 +19,13 @@
     "tr": 1
   },
   "by_language": {
-    "en": 1186,
-    "fr": 446,
-    "es": 306,
-    "inconnu": 296,
-    "pt": 229,
-    "de": 45,
-    "it": 7,
+    "en": 1189,
+    "fr": 436,
+    "es": 311,
+    "inconnu": 298,
+    "pt": 232,
+    "de": 43,
+    "it": 8,
     "sw": 5,
     "el": 2,
     "ts": 1,
@@ -53,7 +53,7 @@
     "Nyéléni — documents finaux": 22,
     "HAL — communs fonciers": 21,
     "Böll Stiftung — Agriculture & Food (EN topic)": 21,
-    "discovery (openalex)": 19,
+    "discovery (openalex)": 21,
     "Archive.org — Cuba agriculture agroécologie": 17,
     "Archive.org — commons / enclosure": 16,
     "Infokiosques.net — Anticolonialismes": 14,
@@ -95,9 +95,9 @@
     "1970s": 16,
     "1980s": 26,
     "1990s": 14,
-    "2000s": 172,
+    "2000s": 173,
     "2010s": 546,
-    "2020s": 916,
+    "2020s": 917,
     "inconnu": 799
   },
   "by_score": {
@@ -107,17 +107,17 @@
     "3": 120,
     "4": 94,
     "5": 130,
-    "6": 234,
+    "6": 235,
     "7": 173,
     "8": 423,
     "9": 240,
-    "10": 4
+    "10": 5
   },
   "by_doc_type": {
     "autre": 2366,
     "non_classe": 128,
     "rapport": 14,
-    "essai": 12,
+    "essai": 14,
     "source_primaire": 2,
     "modele_juridique": 2,
     "enquete": 1
@@ -126,15 +126,15 @@
     "militant": 1284,
     "academique": 895,
     "institutionnel": 185,
-    "non_renseigne": 161
+    "non_renseigne": 163
   },
   "blind_spots": [
-    "Forte dominante militante (50.9%) — les sources académiques et institutionnelles sont minoritaires.",
+    "Forte dominante militante (50.8%) — les sources académiques et institutionnelles sont minoritaires.",
     "Plus de 30% des documents n'ont pas de date de publication fiable.",
     "La veille s'appuie sur des sources web accessibles : les corpus papier, oraux et hors-ligne sont structurellement absents."
   ],
   "biais_connus": [
-    "Forte dominante militante (50.9%) — les sources académiques et institutionnelles sont minoritaires.",
+    "Forte dominante militante (50.8%) — les sources académiques et institutionnelles sont minoritaires.",
     "Plus de 30% des documents n'ont pas de date de publication fiable.",
     "La veille s'appuie sur des sources web accessibles : les corpus papier, oraux et hors-ligne sont structurellement absents."
   ],
@@ -573,5 +573,15 @@
       "orientation": "militant",
       "count": 0
     }
-  ]
+  ],
+  "discovery": {
+    "candidats": 7784,
+    "promus": 335,
+    "promus_a_qualifier": 0,
+    "retenus_non_ingeres": 0,
+    "ingeres": 24,
+    "rejetes": 124,
+    "telechargement_impossible": 101,
+    "deja_au_catalogue": 84
+  }
 }
