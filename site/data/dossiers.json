@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T04:13:37Z",
+ "generated_at": "2026-12-05T10:00:38Z",
  "total_dossiers": 10,
  "dossiers": [
   {
    "slug": "sortir-une-terre-du-marche",
    "titre": "Sortir une terre du marché",
    "chapo": "Comment des collectifs arrachent durablement des terres à la spéculation : fonds de dotation, fiducies foncières, baux emphytéotiques militants, propriété d'usage. Les outils juridiques et financiers de l'inaliénabilité, racontés par celles et ceux qui les forgent.",
-   "doc_count": 118,
+   "doc_count": 119,
    "docs": [
     "e7512d48",
     "0b22d51b",
@@ -125,7 +125,8 @@
     "a4ef416a",
     "0211887d",
     "a9094a2b",
-    "62078cc7"
+    "62078cc7",
+    "5df9e663"
    ],
    "docs_detail": [
     {
@@ -1109,6 +1110,14 @@
      "matched_on": [
       "propriété d'usage"
      ]
+    },
+    {
+     "id": "5df9e663",
+     "title": "Nyeleni_Newsletter_Num_63_EN",
+     "score": 6,
+     "matched_on": [
+      "inaliénab"
+     ]
     }
    ]
   },
@@ -1116,7 +1125,7 @@
    "slug": "zad-defense-de-territoires",
    "titre": "ZAD & défense de territoires",
    "chapo": "Occuper pour défendre : ZAD, luttes contre les grands projets inutiles, résistances à l'artificialisation. Des récits de territoires habités contre l'aménagement, et ce qu'ils inventent en commun.",
-   "doc_count": 113,
+   "doc_count": 122,
    "docs": [
     "88bfc0cb",
     "38a113bc",
@@ -1142,8 +1151,10 @@
     "c3c028c4",
     "0955f468",
     "92a7c4e9",
+    "03f5e4d7",
     "f1162587",
     "c7903c6a",
+    "c22687c4",
     "9da13ea1",
     "fb76b5a1",
     "71126e0c",
@@ -1163,7 +1174,6 @@
     "ac638fb6",
     "75aa847d",
     "59028c2b",
-    "65c76d04",
     "c922a9c1",
     "4ad0bf52",
     "d8acaea3",
@@ -1182,6 +1192,10 @@
     "330c44e0",
     "ec46400e",
     "568f8778",
+    "250ad5aa",
+    "14e0c2aa",
+    "ab66fd6c",
+    "be945e68",
     "2e5629b5",
     "0861d0b3",
     "6772ded1",
@@ -1223,14 +1237,18 @@
     "7a9e87db",
     "252c896d",
     "b54759fb",
+    "65c76d04",
     "5d38eef2",
     "3e82bc24",
     "ac50ec8d",
+    "c67ddfce",
     "a66578a6",
     "95c96790",
     "34a95a5f",
     "f5977eb9",
-    "3e56bb98"
+    "3e56bb98",
+    "a07c11b5",
+    "9f1055f3"
    ],
    "docs_detail": [
     {
@@ -1437,6 +1455,14 @@
      ]
     },
     {
+     "id": "03f5e4d7",
+     "title": "La Via Campesina and the Struggle for Land",
+     "score": 9,
+     "matched_on": [
+      "occupation"
+     ]
+    },
+    {
      "id": "f1162587",
      "title": "La Via Campesina's Open Book: Celebrating 20 Years of Struggle and Hope",
      "score": 9,
@@ -1447,6 +1473,14 @@
     {
      "id": "c7903c6a",
      "title": "La Via Campesina's Open Book: Celebrating 20 Years of Struggle and Hope",
+     "score": 9,
+     "matched_on": [
+      "occupation"
+     ]
+    },
+    {
+     "id": "c22687c4",
+     "title": "Télécharger le Rapport de Synthèse (format PDF)",
      "score": 9,
      "matched_on": [
       "occupation"
@@ -1607,14 +1641,6 @@
      ]
     },
     {
-     "id": "65c76d04",
-     "title": "Occupation du Ministère de l'agriculture : la colère des paysan·nes des DROM et de l'hexagone criminalisée par le gouvernement",
-     "score": 8,
-     "matched_on": [
-      "occupation"
-     ]
-    },
-    {
      "id": "c922a9c1",
      "title": "CLOC expresses solidarity with UAWC in the face of attack on its seed bank",
      "score": 8,
@@ -1753,6 +1779,38 @@
     {
      "id": "568f8778",
      "title": "Bulletin Nyéléni n° 17 – Jeunesse et Agriculture",
+     "score": 8,
+     "matched_on": [
+      "occupation"
+     ]
+    },
+    {
+     "id": "250ad5aa",
+     "title": "(In)Sécurités foncières en Afrique. Débat global et enjeux locaux",
+     "score": 8,
+     "matched_on": [
+      "occupation"
+     ]
+    },
+    {
+     "id": "14e0c2aa",
+     "title": "Popular-Manual-FIAN-EN",
+     "score": 8,
+     "matched_on": [
+      "occupation"
+     ]
+    },
+    {
+     "id": "ab66fd6c",
+     "title": "Nyeleni_Newsletter_Num_62_FR",
+     "score": 8,
+     "matched_on": [
+      "occupation"
+     ]
+    },
+    {
+     "id": "be945e68",
+     "title": "Nyeleni_Newsletter_Num_62_ES",
      "score": 8,
      "matched_on": [
       "occupation"
@@ -2117,6 +2175,14 @@
      ]
     },
     {
+     "id": "65c76d04",
+     "title": "Occupation du Ministère de l'agriculture : la colère des paysan·nes des DROM et de l'hexagone criminalisée par le gouvernement",
+     "score": 6,
+     "matched_on": [
+      "occupation"
+     ]
+    },
+    {
      "id": "5d38eef2",
      "title": "Solidarity Letter for Sheffield Encampment for Gaza & Sheffield Campus Coalition for Palestine",
      "score": 6,
@@ -2138,6 +2204,14 @@
      "score": 6,
      "matched_on": [
       "zad"
+     ]
+    },
+    {
+     "id": "c67ddfce",
+     "title": "WGD-Statement",
+     "score": 6,
+     "matched_on": [
+      "occupation"
      ]
     },
     {
@@ -2179,6 +2253,22 @@
      "matched_on": [
       "occupation"
      ]
+    },
+    {
+     "id": "a07c11b5",
+     "title": "The Mortgaged Loaf",
+     "score": 6,
+     "matched_on": [
+      "occupation"
+     ]
+    },
+    {
+     "id": "9f1055f3",
+     "title": "Télécharger le PDF",
+     "score": 6,
+     "matched_on": [
+      "occupation"
+     ]
     }
    ]
   },
@@ -2186,7 +2276,7 @@
    "slug": "sans-terre-reforme-agraire",
    "titre": "Sans-terre & réforme agraire",
    "chapo": "La terre à celles et ceux qui la travaillent. Mouvements de sans-terre, réformes agraires, occupations de latifundios, MST brésilien et Via Campesina : la redistribution foncière comme combat vivant.",
-   "doc_count": 477,
+   "doc_count": 519,
    "docs": [
     "5a9397e7",
     "8bfe460c",
@@ -2228,6 +2318,7 @@
     "8f2fc293",
     "b2d4d2ce",
     "75fe7394",
+    "1dfbe2cb",
     "5a26bb5f",
     "c9921379",
     "3ce78398",
@@ -2246,6 +2337,7 @@
     "ecbac40f",
     "f41d62fd",
     "71bf61b7",
+    "77b106bf",
     "bda2c8dd",
     "712ac4d4",
     "b30d5689",
@@ -2282,6 +2374,8 @@
     "d16a5da1",
     "1958fc06",
     "59b9dd0b",
+    "6dcf15e1",
+    "e8be8509",
     "c8842f31",
     "280a4ad1",
     "7543801f",
@@ -2319,6 +2413,7 @@
     "fc9728a8",
     "25ee141a",
     "10c49746",
+    "03f5e4d7",
     "21b4af5f",
     "b4d5004f",
     "3506e193",
@@ -2337,6 +2432,7 @@
     "b877caba",
     "38ce6806",
     "3edc59bf",
+    "c22687c4",
     "9da13ea1",
     "fb76b5a1",
     "940f15d7",
@@ -2358,6 +2454,11 @@
     "168140f0",
     "de2fe928",
     "f310c7b8",
+    "c8c07bb1",
+    "933dbf6f",
+    "63a91556",
+    "374d33ef",
+    "e54a1274",
     "fac367e2",
     "9e831a55",
     "c99e6da4",
@@ -2368,7 +2469,6 @@
     "46327ff6",
     "a91bd215",
     "1ce39b6d",
-    "ae302e09",
     "5c12100c",
     "08baa6d1",
     "b8b0bfd8",
@@ -2410,9 +2510,11 @@
     "d9dd0148",
     "14662b8d",
     "d7046f16",
+    "40220080",
     "c922a9c1",
     "4ad0bf52",
     "0c493ef3",
+    "51a0e206",
     "17bf0294",
     "0a8d8745",
     "6a254f46",
@@ -2438,8 +2540,12 @@
     "a510ca9b",
     "0ab0211d",
     "38f41251",
+    "c66ca6af",
+    "14c7952f",
     "b154e990",
     "abf822e4",
+    "2bc0887a",
+    "e1721583",
     "16c630c0",
     "f57050e5",
     "425ed458",
@@ -2493,7 +2599,15 @@
     "568f8778",
     "e8ee5514",
     "2b3dfe6d",
+    "236b68bc",
     "8a522aaf",
+    "14e0c2aa",
+    "222b7a7f",
+    "ab66fd6c",
+    "be945e68",
+    "c9142931",
+    "5f108808",
+    "919f5854",
     "2e5629b5",
     "6772ded1",
     "235a98fb",
@@ -2558,13 +2672,19 @@
     "c450b161",
     "9abcfde1",
     "38fb9e4e",
+    "95d0c69e",
     "18fb51a5",
+    "c444e29f",
     "29edc4c5",
+    "ad11865f",
     "e9a890fb",
     "55ec8164",
+    "a77ca6b6",
     "d273ba77",
     "e40b3977",
     "380ed988",
+    "ea64f00a",
+    "b39f19f3",
     "02b2b6df",
     "4bc13839",
     "e5341cc9",
@@ -2610,6 +2730,7 @@
     "39441dfc",
     "2a6a8489",
     "cede62b7",
+    "ccbb0fe5",
     "a4b0d3c1",
     "b5e00be0",
     "063632b1",
@@ -2628,7 +2749,9 @@
     "02fb09ea",
     "34b88e50",
     "65dc41a4",
+    "37470ff4",
     "c36e7612",
+    "5127b9b3",
     "466a50e7",
     "27c5e053",
     "efb06b34",
@@ -2639,8 +2762,10 @@
     "8c8e29f3",
     "ee4aabc3",
     "c1228895",
+    "e445b21d",
     "f7998c51",
     "33b352fe",
+    "c67ddfce",
     "68426262",
     "aba761bd",
     "db3c57d0",
@@ -2658,13 +2783,20 @@
     "85283063",
     "8e365250",
     "a8d6ce5c",
+    "6e13e9aa",
     "68742934",
     "7c1b5f0c",
     "439d316f",
     "5399ce07",
     "0211887d",
     "a9094a2b",
-    "108b91ac"
+    "108b91ac",
+    "a07c11b5",
+    "42cc6d95",
+    "5df9e663",
+    "959506bb",
+    "9f1055f3",
+    "83e62862"
    ],
    "docs_detail": [
     {
@@ -3070,6 +3202,15 @@
      ]
     },
     {
+     "id": "1dfbe2cb",
+     "title": "Land for Life, Livelihood and a Liveable Future for All",
+     "score": 9,
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
      "id": "5a26bb5f",
      "title": "Redistribution, Restitution, Recognition and Regulation as the Four Pillars of an Integral Reform",
      "score": 9,
@@ -3229,6 +3370,15 @@
      "matched_on": [
       "réforme agraire",
       "via campesina"
+     ]
+    },
+    {
+     "id": "77b106bf",
+     "title": "Intervención del GT CIP Territorios en el acto oficial de lanzamiento de la CIRADR+20",
+     "score": 9,
+     "matched_on": [
+      "réforme agraire",
+      "reforma agraria"
      ]
     },
     {
@@ -3562,6 +3712,27 @@
      "matched_on": [
       "sans-terre",
       "réforme agraire"
+     ]
+    },
+    {
+     "id": "6dcf15e1",
+     "title": "2007-DeclNyeleni-en",
+     "score": 9,
+     "matched_on": [
+      "sans-terre",
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
+     "id": "e8be8509",
+     "title": "THE RIGHT TO PRODUCE AND ACCESS TO LAND",
+     "score": 9,
+     "matched_on": [
+      "sans-terre",
+      "réforme agraire",
+      "via campesina",
+      "agrarian reform"
      ]
     },
     {
@@ -3924,6 +4095,17 @@
      ]
     },
     {
+     "id": "03f5e4d7",
+     "title": "La Via Campesina and the Struggle for Land",
+     "score": 9,
+     "matched_on": [
+      "sans-terre",
+      "réforme agraire",
+      "via campesina",
+      "agrarian reform"
+     ]
+    },
+    {
      "id": "21b4af5f",
      "title": "Agroecological Revolution",
      "score": 9,
@@ -4100,6 +4282,14 @@
      "matched_on": [
       "réforme agraire",
       "via campesina"
+     ]
+    },
+    {
+     "id": "c22687c4",
+     "title": "Télécharger le Rapport de Synthèse (format PDF)",
+     "score": 9,
+     "matched_on": [
+      "réforme agraire"
      ]
     },
     {
@@ -4285,6 +4475,54 @@
      ]
     },
     {
+     "id": "c8c07bb1",
+     "title": "FR_IPC_ICARRD_PP",
+     "score": 9,
+     "matched_on": [
+      "sans-terre",
+      "sans terre",
+      "réforme agraire"
+     ]
+    },
+    {
+     "id": "933dbf6f",
+     "title": "ES_IPC_ICARRD_PP",
+     "score": 9,
+     "matched_on": [
+      "sans-terre",
+      "sans terre",
+      "réforme agraire",
+      "reforma agraria"
+     ]
+    },
+    {
+     "id": "63a91556",
+     "title": "Lords_Land_Fian_ES_20250602_fin",
+     "score": 9,
+     "matched_on": [
+      "réforme agraire",
+      "reforma agraria"
+     ]
+    },
+    {
+     "id": "374d33ef",
+     "title": "Lords_Land_Fian_FR_20250602_fin",
+     "score": 9,
+     "matched_on": [
+      "réforme agraire",
+      "via campesina"
+     ]
+    },
+    {
+     "id": "e54a1274",
+     "title": "Extractivismo y despojo en Senegal – Los casos de Koudiadiène, Pambal y Diogo",
+     "score": 9,
+     "matched_on": [
+      "réforme agraire",
+      "reforma agraria"
+     ]
+    },
+    {
      "id": "fac367e2",
      "title": "Ricardo Flores Magón, — Regeneración 1910",
      "score": 8,
@@ -4363,14 +4601,6 @@
     {
      "id": "1ce39b6d",
      "title": "El poder de la propiedad. Élites y desamortización en la España interior (Madrid y Castilla-La Mancha)",
-     "score": 8,
-     "matched_on": [
-      "réforme agraire"
-     ]
-    },
-    {
-     "id": "ae302e09",
-     "title": "ASCAB, pérégrinations de trois saisonnières dans le pétrin",
      "score": 8,
      "matched_on": [
       "réforme agraire"
@@ -4765,6 +4995,16 @@
      ]
     },
     {
+     "id": "40220080",
+     "title": "Climate Justice: Insights from Peasant and Popular Feminism",
+     "score": 8,
+     "matched_on": [
+      "réforme agraire",
+      "via campesina",
+      "agrarian reform"
+     ]
+    },
+    {
      "id": "c922a9c1",
      "title": "CLOC expresses solidarity with UAWC in the face of attack on its seed bank",
      "score": 8,
@@ -4790,6 +5030,16 @@
       "via campesina",
       "latifundi",
       "landless",
+      "agrarian reform"
+     ]
+    },
+    {
+     "id": "51a0e206",
+     "title": "EN Posición de LVC COP16",
+     "score": 8,
+     "matched_on": [
+      "réforme agraire",
+      "via campesina",
       "agrarian reform"
      ]
     },
@@ -5025,6 +5275,29 @@
      ]
     },
     {
+     "id": "c66ca6af",
+     "title": "La Via Campesina Political Declaration: 30 years of collective struggle, hope and solidarity",
+     "score": 8,
+     "matched_on": [
+      "sans-terre",
+      "réforme agraire",
+      "via campesina",
+      "agrarian reform"
+     ]
+    },
+    {
+     "id": "14c7952f",
+     "title": "La Via Campesina - A movement of movements and the global voice of peasants who feed the world",
+     "score": 8,
+     "matched_on": [
+      "sans-terre",
+      "sans terre",
+      "réforme agraire",
+      "via campesina",
+      "agrarian reform"
+     ]
+    },
+    {
      "id": "b154e990",
      "title": "The walk of peasant and popular feminism in La Via Campesina",
      "score": 8,
@@ -5039,6 +5312,28 @@
      "score": 8,
      "matched_on": [
       "via campesina"
+     ]
+    },
+    {
+     "id": "2bc0887a",
+     "title": "FOOD SOVEREIGNTY, A MANIFESTO FOR THE FUTURE OF OUR PLANET",
+     "score": 8,
+     "matched_on": [
+      "sans terre",
+      "réforme agraire",
+      "via campesina",
+      "agrarian reform"
+     ]
+    },
+    {
+     "id": "e1721583",
+     "title": "FOOD SOVEREIGNTY, A MANIFESTO FOR THE FUTURE OF OUR PLANET",
+     "score": 8,
+     "matched_on": [
+      "sans terre",
+      "réforme agraire",
+      "via campesina",
+      "agrarian reform"
      ]
     },
     {
@@ -5540,10 +5835,81 @@
      ]
     },
     {
+     "id": "236b68bc",
+     "title": "Communs en conflit au Mexique. Reconfigurations des ressources de l'espace rural et de leur gouvernance dans un contexte néolibéral",
+     "score": 8,
+     "matched_on": [
+      "réforme agraire"
+     ]
+    },
+    {
      "id": "8a522aaf",
      "title": "My share in the Stolypin agrarian reforms",
      "score": 8,
      "matched_on": [
+      "agrarian reform"
+     ]
+    },
+    {
+     "id": "14e0c2aa",
+     "title": "Popular-Manual-FIAN-EN",
+     "score": 8,
+     "matched_on": [
+      "sans-terre"
+     ]
+    },
+    {
+     "id": "222b7a7f",
+     "title": "Télécharger le PDF",
+     "score": 8,
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
+     "id": "ab66fd6c",
+     "title": "Nyeleni_Newsletter_Num_62_FR",
+     "score": 8,
+     "matched_on": [
+      "réforme agraire",
+      "via campesina"
+     ]
+    },
+    {
+     "id": "be945e68",
+     "title": "Nyeleni_Newsletter_Num_62_ES",
+     "score": 8,
+     "matched_on": [
+      "réforme agraire",
+      "reforma agraria"
+     ]
+    },
+    {
+     "id": "c9142931",
+     "title": "Nyeleni_Newsletter_Num_62_EN",
+     "score": 8,
+     "matched_on": [
+      "réforme agraire",
+      "via campesina",
+      "agrarian reform"
+     ]
+    },
+    {
+     "id": "5f108808",
+     "title": "Final_CSO Statement to PaH",
+     "score": 8,
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
+     "id": "919f5854",
+     "title": "Briefing-paper_Climate-land-inequality_designed_final-rev",
+     "score": 8,
+     "matched_on": [
+      "réforme agraire",
       "agrarian reform"
      ]
     },
@@ -6139,6 +6505,15 @@
      ]
     },
     {
+     "id": "95d0c69e",
+     "title": "VIIth Conf Press Kit_EN_12May",
+     "score": 7,
+     "matched_on": [
+      "sans-terre",
+      "via campesina"
+     ]
+    },
+    {
      "id": "18fb51a5",
      "title": "2016_10_14_Sri_Lanka_Final_report_of_the_Tribunal",
      "score": 7,
@@ -6147,10 +6522,29 @@
      ]
     },
     {
+     "id": "c444e29f",
+     "title": "Small Scale Sustainable Farmers Are Cooling Down The Earth",
+     "score": 7,
+     "matched_on": [
+      "réforme agraire",
+      "via campesina",
+      "agrarian reform"
+     ]
+    },
+    {
      "id": "29edc4c5",
      "title": "ECVC Newsletter",
      "score": 7,
      "matched_on": [
+      "via campesina"
+     ]
+    },
+    {
+     "id": "ad11865f",
+     "title": "EN-notebook6",
+     "score": 7,
+     "matched_on": [
+      "sans terre",
       "via campesina"
      ]
     },
@@ -6177,6 +6571,17 @@
      ]
     },
     {
+     "id": "a77ca6b6",
+     "title": "POLICY DOCUMENTS",
+     "score": 7,
+     "matched_on": [
+      "sans terre",
+      "réforme agraire",
+      "via campesina",
+      "agrarian reform"
+     ]
+    },
+    {
      "id": "d273ba77",
      "title": "Bulletin Nyéléni n° 36 – L’Agroécologie, véritable innovation réalisée par et pour les peuples",
      "score": 7,
@@ -6199,6 +6604,23 @@
      "matched_on": [
       "sans-terre",
       "landless"
+     ]
+    },
+    {
+     "id": "ea64f00a",
+     "title": "ENGLISH REPORT",
+     "score": 7,
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
+     "id": "b39f19f3",
+     "title": "Nyeleni_Newsletter_Num_65_FR",
+     "score": 7,
+     "matched_on": [
+      "via campesina"
      ]
     },
     {
@@ -6598,6 +7020,15 @@
      ]
     },
     {
+     "id": "ccbb0fe5",
+     "title": "Batista N Silva Poem",
+     "score": 6,
+     "matched_on": [
+      "sans-terre",
+      "landless"
+     ]
+    },
+    {
      "id": "a4b0d3c1",
      "title": "SOON IN OUR FIELDS and our FOOD?",
      "score": 6,
@@ -6746,10 +7177,28 @@
      ]
     },
     {
+     "id": "37470ff4",
+     "title": "SUMMARY FOR THE GOVERNING COUNCIL OF IFAD",
+     "score": 6,
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
      "id": "c36e7612",
      "title": "24-02-08-Press-release-Vote-of-Conseil-and-Parliament-NGT-EN-final",
      "score": 6,
      "matched_on": [
+      "via campesina"
+     ]
+    },
+    {
+     "id": "5127b9b3",
+     "title": "EN-ES-FR-LVC-rejects-the-EU-Mercosur-Free-Trade-Agreement-because-it-violates-the-rights-of-peasants-and-threatens-nature",
+     "score": 6,
+     "matched_on": [
+      "sans-terre",
       "via campesina"
      ]
     },
@@ -6839,6 +7288,14 @@
      ]
     },
     {
+     "id": "e445b21d",
+     "title": "A manifesto for agricultural transition to address systemic climate crises",
+     "score": 6,
+     "matched_on": [
+      "via campesina"
+     ]
+    },
+    {
      "id": "f7998c51",
      "title": "Le \"programme de Genève 2022\" de l'OMC",
      "score": 6,
@@ -6852,6 +7309,15 @@
      "score": 6,
      "matched_on": [
       "via campesina"
+     ]
+    },
+    {
+     "id": "c67ddfce",
+     "title": "WGD-Statement",
+     "score": 6,
+     "matched_on": [
+      "sans terre",
+      "réforme agraire"
      ]
     },
     {
@@ -6996,6 +7462,15 @@
      ]
     },
     {
+     "id": "6e13e9aa",
+     "title": "Combatting Monsanto",
+     "score": 6,
+     "matched_on": [
+      "mst",
+      "via campesina"
+     ]
+    },
+    {
      "id": "68742934",
      "title": "Bulletin Nyéléni n° 23 – Justice et Souveraineté Alimentaire aux USA",
      "score": 6,
@@ -7053,6 +7528,57 @@
       "sans terre",
       "réforme agraire"
      ]
+    },
+    {
+     "id": "a07c11b5",
+     "title": "The Mortgaged Loaf",
+     "score": 6,
+     "matched_on": [
+      "via campesina"
+     ]
+    },
+    {
+     "id": "42cc6d95",
+     "title": "Nyeleni_Newsletter_Num_65_EN",
+     "score": 6,
+     "matched_on": [
+      "via campesina"
+     ]
+    },
+    {
+     "id": "5df9e663",
+     "title": "Nyeleni_Newsletter_Num_63_EN",
+     "score": 6,
+     "matched_on": [
+      "via campesina"
+     ]
+    },
+    {
+     "id": "959506bb",
+     "title": "v2 Supermarket watch bulletin Sept 2025_final with photos",
+     "score": 6,
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
+     "id": "9f1055f3",
+     "title": "Télécharger le PDF",
+     "score": 6,
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
+     "id": "83e62862",
+     "title": "fian-ar-2007-enpdf",
+     "score": 6,
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
+     ]
     }
    ]
   },
@@ -7060,7 +7586,7 @@
    "slug": "communs-fonciers-histoire",
    "titre": "Communs fonciers : une histoire",
    "chapo": "Communaux, biens communaux, terres collectives : une longue histoire des régimes fonciers partagés, de leur enclosure et de leurs résurgences. Pour penser les communs autrement qu'en nostalgie.",
-   "doc_count": 281,
+   "doc_count": 295,
    "docs": [
     "e7512d48",
     "d647480f",
@@ -7143,6 +7669,7 @@
     "effef8cb",
     "950381ec",
     "b877caba",
+    "c22687c4",
     "9da13ea1",
     "fb76b5a1",
     "940f15d7",
@@ -7173,6 +7700,7 @@
     "3f954335",
     "f310c7b8",
     "d3f34151",
+    "c8c07bb1",
     "9e831a55",
     "2db11a52",
     "7b89d6d1",
@@ -7181,12 +7709,10 @@
     "85a0da6c",
     "a91bd215",
     "1ce39b6d",
-    "ae302e09",
     "b0917bdf",
     "08baa6d1",
     "b8b0bfd8",
     "fe77002b",
-    "9b78288d",
     "c97fba28",
     "76ab1d39",
     "a5df1a9d",
@@ -7216,6 +7742,7 @@
     "87d237f9",
     "d7046f16",
     "4ad0bf52",
+    "51a0e206",
     "650ebb33",
     "12d55115",
     "7df2fd48",
@@ -7241,9 +7768,11 @@
     "8c5780d2",
     "1fbb30cf",
     "96fb51f1",
+    "0f2af602",
     "f95e7324",
     "cd72524b",
     "e153738e",
+    "236b68bc",
     "7ac00ce9",
     "3d180033",
     "8a522aaf",
@@ -7255,6 +7784,9 @@
     "5cd7bff3",
     "caf46bb3",
     "c28e65f0",
+    "222b7a7f",
+    "968153fd",
+    "919f5854",
     "28b7cb2c",
     "2175f7a3",
     "2e5629b5",
@@ -7286,10 +7818,12 @@
     "a5a01a97",
     "ddfa4463",
     "035d0b23",
+    "ad11865f",
     "8f25f5d2",
     "8ee3f263",
     "a705762f",
     "e40b3977",
+    "5d79cac8",
     "380ed988",
     "83e37da3",
     "4bc13839",
@@ -7334,15 +7868,21 @@
     "8c8e29f3",
     "aba761bd",
     "85283063",
+    "6e13e9aa",
     "7585c0aa",
     "7c1b5f0c",
     "f5977eb9",
     "6c062eda",
     "a4ef416a",
+    "17491f6d",
+    "f069fd66",
     "7dee7970",
     "0211887d",
     "a9094a2b",
-    "62078cc7"
+    "62078cc7",
+    "7335d14a",
+    "8a3c9731",
+    "d42d7a15"
    ],
    "docs_detail": [
     {
@@ -8049,6 +8589,14 @@
      ]
     },
     {
+     "id": "c22687c4",
+     "title": "Télécharger le Rapport de Synthèse (format PDF)",
+     "score": 9,
+     "matched_on": [
+      "communs fonciers"
+     ]
+    },
+    {
      "id": "9da13ea1",
      "title": "Télécharger le rapport complet Nyéléni 2007 (format PDF)",
      "score": 9,
@@ -8318,6 +8866,14 @@
      ]
     },
     {
+     "id": "c8c07bb1",
+     "title": "FR_IPC_ICARRD_PP",
+     "score": 9,
+     "matched_on": [
+      "communs fonciers"
+     ]
+    },
+    {
      "id": "9e831a55",
      "title": "The Tree, The Rock, and the Morrow",
      "score": 8,
@@ -8393,14 +8949,6 @@
      ]
     },
     {
-     "id": "ae302e09",
-     "title": "ASCAB, pérégrinations de trois saisonnières dans le pétrin",
-     "score": 8,
-     "matched_on": [
-      "communs fonciers"
-     ]
-    },
-    {
      "id": "b0917bdf",
      "title": "Integrating Customary Tenure into Formal Systems",
      "score": 8,
@@ -8434,14 +8982,6 @@
      "matched_on": [
       "communs fonciers",
       "terres collectives"
-     ]
-    },
-    {
-     "id": "9b78288d",
-     "title": "LE PROGRES, C'EST MAL!",
-     "score": 8,
-     "matched_on": [
-      "communs fonciers"
      ]
     },
     {
@@ -8693,6 +9233,14 @@
      ]
     },
     {
+     "id": "51a0e206",
+     "title": "EN Posición de LVC COP16",
+     "score": 8,
+     "matched_on": [
+      "enclosure"
+     ]
+    },
+    {
      "id": "650ebb33",
      "title": "Tanzania-landgrabs-EN-05",
      "score": 8,
@@ -8906,6 +9454,16 @@
      ]
     },
     {
+     "id": "0f2af602",
+     "title": "Le tailleur et l'ambiguïté de ses modèles : une illustration historique de la réduction contre nature des communs alpins ancestraux au gabarit de la tradition juridique romaniste",
+     "score": 8,
+     "matched_on": [
+      "communaux",
+      "communs fonciers",
+      "commons"
+     ]
+    },
+    {
      "id": "f95e7324",
      "title": "Les communs de la terre et des ressources naturelles, socles d'un développement économique apaisé?",
      "score": 8,
@@ -8931,6 +9489,14 @@
       "biens communaux",
       "communs fonciers",
       "terres collectives"
+     ]
+    },
+    {
+     "id": "236b68bc",
+     "title": "Communs en conflit au Mexique. Reconfigurations des ressources de l'espace rural et de leur gouvernance dans un contexte néolibéral",
+     "score": 8,
+     "matched_on": [
+      "communs fonciers"
      ]
     },
     {
@@ -9029,6 +9595,30 @@
       "communs fonciers",
       "enclosure",
       "commons"
+     ]
+    },
+    {
+     "id": "222b7a7f",
+     "title": "Télécharger le PDF",
+     "score": 8,
+     "matched_on": [
+      "communs fonciers"
+     ]
+    },
+    {
+     "id": "968153fd",
+     "title": "Nyeleni_Newsletter_Num_56_EN",
+     "score": 8,
+     "matched_on": [
+      "enclosure"
+     ]
+    },
+    {
+     "id": "919f5854",
+     "title": "Briefing-paper_Climate-land-inequality_designed_final-rev",
+     "score": 8,
+     "matched_on": [
+      "enclosure"
      ]
     },
     {
@@ -9297,6 +9887,14 @@
      ]
     },
     {
+     "id": "ad11865f",
+     "title": "EN-notebook6",
+     "score": 7,
+     "matched_on": [
+      "enclosure"
+     ]
+    },
+    {
      "id": "8f25f5d2",
      "title": "Horizontes comunitario-populares",
      "score": 7,
@@ -9324,6 +9922,14 @@
     {
      "id": "e40b3977",
      "title": "pdf",
+     "score": 7,
+     "matched_on": [
+      "communs fonciers"
+     ]
+    },
+    {
+     "id": "5d79cac8",
+     "title": "Les régimes de domanialité foncière dans le monde de l'Antiquité à nos jours : une proposition d'architecture juridique",
      "score": 7,
      "matched_on": [
       "communs fonciers"
@@ -9702,6 +10308,14 @@
      ]
     },
     {
+     "id": "6e13e9aa",
+     "title": "Combatting Monsanto",
+     "score": 6,
+     "matched_on": [
+      "enclosure"
+     ]
+    },
+    {
      "id": "7585c0aa",
      "title": "Ostrom, E. — El gobierno de los bienes comunes",
      "score": 6,
@@ -9746,6 +10360,23 @@
      ]
     },
     {
+     "id": "17491f6d",
+     "title": "Habitat et devenir des communs fonciers",
+     "score": 6,
+     "matched_on": [
+      "communs fonciers",
+      "commons"
+     ]
+    },
+    {
+     "id": "f069fd66",
+     "title": "Pour une écologisation du droit du développement durable",
+     "score": 6,
+     "matched_on": [
+      "communs fonciers"
+     ]
+    },
+    {
      "id": "7dee7970",
      "title": "La négociation dans la régulation foncière-environnementale au Bénin",
      "score": 6,
@@ -9779,6 +10410,30 @@
       "enclosure",
       "commons"
      ]
+    },
+    {
+     "id": "7335d14a",
+     "title": "Eng Gaza Lebanon v2",
+     "score": 6,
+     "matched_on": [
+      "communs fonciers"
+     ]
+    },
+    {
+     "id": "8a3c9731",
+     "title": "Nyeleni_Newsletter_Num_65_ES",
+     "score": 6,
+     "matched_on": [
+      "enclosure"
+     ]
+    },
+    {
+     "id": "d42d7a15",
+     "title": "Liste des questions au gouvernement burkinabé",
+     "score": 6,
+     "matched_on": [
+      "communs fonciers"
+     ]
     }
    ]
   },
@@ -9786,7 +10441,7 @@
    "slug": "habitat-collectif-cooperatif",
    "titre": "Habitat collectif & coopératif",
    "chapo": "Habiter la terre autrement : coopératives d'habitants, habitat groupé, communautés intentionnelles, squats ruraux. Des formes de logement sorties de la spéculation et ancrées dans un sol partagé.",
-   "doc_count": 41,
+   "doc_count": 42,
    "docs": [
     "5f5dadd2",
     "931fc89b",
@@ -9828,7 +10483,8 @@
     "360fd55b",
     "88dfd6e3",
     "d53c0a12",
-    "05f03781"
+    "05f03781",
+    "17491f6d"
    ],
    "docs_detail": [
     {
@@ -10191,6 +10847,14 @@
      "matched_on": [
       "logement collectif"
      ]
+    },
+    {
+     "id": "17491f6d",
+     "title": "Habitat et devenir des communs fonciers",
+     "score": 6,
+     "matched_on": [
+      "habitat coopératif"
+     ]
     }
    ]
   },
@@ -10198,7 +10862,7 @@
    "slug": "paysanneries-agroecologie",
    "titre": "Paysanneries & agroécologie politique",
    "chapo": "Les mondes paysans comme acteurs politiques : agricultures vivrières, savoirs paysans, agroécologie comme projet de société, souveraineté alimentaire. Loin de l'agro-industrie et du folklore rural.",
-   "doc_count": 611,
+   "doc_count": 677,
    "docs": [
     "5a9397e7",
     "8bfe460c",
@@ -10247,6 +10911,7 @@
     "8f2fc293",
     "b2d4d2ce",
     "75fe7394",
+    "1dfbe2cb",
     "5a26bb5f",
     "c9921379",
     "3ce78398",
@@ -10269,6 +10934,7 @@
     "ecbac40f",
     "f41d62fd",
     "71bf61b7",
+    "77b106bf",
     "bda2c8dd",
     "712ac4d4",
     "b30d5689",
@@ -10306,6 +10972,8 @@
     "d16a5da1",
     "1958fc06",
     "59b9dd0b",
+    "6dcf15e1",
+    "e8be8509",
     "c8842f31",
     "280a4ad1",
     "7543801f",
@@ -10346,6 +11014,7 @@
     "25ee141a",
     "10c49746",
     "f92a3135",
+    "03f5e4d7",
     "21b4af5f",
     "0c22b8ba",
     "b4d5004f",
@@ -10365,6 +11034,7 @@
     "b877caba",
     "38ce6806",
     "3edc59bf",
+    "c22687c4",
     "9da13ea1",
     "23558b3e",
     "fb76b5a1",
@@ -10388,6 +11058,10 @@
     "de2fe928",
     "f310c7b8",
     "6debdeb6",
+    "c8c07bb1",
+    "933dbf6f",
+    "63a91556",
+    "374d33ef",
     "fac367e2",
     "9e831a55",
     "c99e6da4",
@@ -10399,7 +11073,6 @@
     "46327ff6",
     "a91bd215",
     "1ce39b6d",
-    "ae302e09",
     "2bf90eb8",
     "5c12100c",
     "b4712d32",
@@ -10407,7 +11080,6 @@
     "b8b0bfd8",
     "fe77002b",
     "47c6599a",
-    "9b78288d",
     "c97fba28",
     "32ccb418",
     "16e8446d",
@@ -10455,10 +11127,9 @@
     "c922a9c1",
     "4ad0bf52",
     "0c493ef3",
+    "51a0e206",
     "17bf0294",
     "0a8d8745",
-    "832f1794",
-    "bcad0ce0",
     "6a254f46",
     "a3bc9099",
     "820f64ed",
@@ -10470,7 +11141,6 @@
     "e7078d7a",
     "650ebb33",
     "09fcb406",
-    "5127b9b3",
     "115993e5",
     "12d55115",
     "7df2fd48",
@@ -10487,10 +11157,13 @@
     "a510ca9b",
     "0ab0211d",
     "38f41251",
+    "c66ca6af",
+    "14c7952f",
     "b154e990",
     "8e62261e",
     "abf822e4",
-    "b4bbf636",
+    "2bc0887a",
+    "e1721583",
     "16c630c0",
     "f57050e5",
     "425ed458",
@@ -10561,11 +11234,22 @@
     "96fb51f1",
     "f95e7324",
     "e153738e",
+    "236b68bc",
     "e9dcfa72",
     "077224d1",
+    "250ad5aa",
     "3d180033",
     "89cbd89b",
     "f5be6d14",
+    "14e0c2aa",
+    "7b1d7b69",
+    "222b7a7f",
+    "968153fd",
+    "ab66fd6c",
+    "be945e68",
+    "c9142931",
+    "5f108808",
+    "919f5854",
     "581a53c8",
     "2e5629b5",
     "0861d0b3",
@@ -10656,12 +11340,16 @@
     "c450b161",
     "9abcfde1",
     "38fb9e4e",
+    "95d0c69e",
     "18fb51a5",
     "035d0b23",
     "1e9814f4",
+    "c444e29f",
     "29edc4c5",
+    "ad11865f",
     "e9a890fb",
     "55ec8164",
+    "a77ca6b6",
     "53b33470",
     "d273ba77",
     "8ee3f263",
@@ -10669,6 +11357,19 @@
     "92e188ba",
     "380ed988",
     "83e37da3",
+    "e624b425",
+    "ea64f00a",
+    "b39f19f3",
+    "e6dc3703",
+    "9cdafdf8",
+    "6d51799a",
+    "dd0037aa",
+    "76a290b1",
+    "332246c4",
+    "dc2d3b41",
+    "814cb4ca",
+    "37bd54df",
+    "8ccdc5f7",
     "02b2b6df",
     "4bc13839",
     "5ea6c0cc",
@@ -10733,8 +11434,10 @@
     "b8a9d650",
     "cede62b7",
     "f640d991",
+    "ccbb0fe5",
     "a4b0d3c1",
     "b5e00be0",
+    "65c76d04",
     "063632b1",
     "f1a99666",
     "ee14ffb8",
@@ -10755,7 +11458,9 @@
     "967470ff",
     "34b88e50",
     "65dc41a4",
+    "37470ff4",
     "c36e7612",
+    "5127b9b3",
     "466a50e7",
     "27c5e053",
     "efb06b34",
@@ -10767,9 +11472,11 @@
     "8c8e29f3",
     "ee4aabc3",
     "c1228895",
+    "e445b21d",
     "f7998c51",
     "fa4b5fd2",
     "33b352fe",
+    "c67ddfce",
     "812f9005",
     "7cbe27ff",
     "68426262",
@@ -10797,6 +11504,7 @@
     "85283063",
     "8e365250",
     "a8d6ce5c",
+    "6e13e9aa",
     "3ba4b54f",
     "68742934",
     "7585c0aa",
@@ -10810,7 +11518,29 @@
     "5399ce07",
     "a9094a2b",
     "62078cc7",
-    "108b91ac"
+    "108b91ac",
+    "a07c11b5",
+    "12331bfc",
+    "7335d14a",
+    "ec32d5cd",
+    "7cd3cb4b",
+    "5ce178c6",
+    "8a3c9731",
+    "42cc6d95",
+    "d42d7a15",
+    "5df9e663",
+    "c2fb7eb0",
+    "e4299d1e",
+    "42c5d25b",
+    "959506bb",
+    "9f1055f3",
+    "23da4080",
+    "d66df724",
+    "ec814adb",
+    "cd37af79",
+    "7b09b4da",
+    "fa136631",
+    "83e62862"
    ],
    "docs_detail": [
     {
@@ -11300,6 +12030,18 @@
      ]
     },
     {
+     "id": "1dfbe2cb",
+     "title": "Land for Life, Livelihood and a Liveable Future for All",
+     "score": 9,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "5a26bb5f",
      "title": "Redistribution, Restitution, Recognition and Regulation as the Four Pillars of an Integral Reform",
      "score": 9,
@@ -11565,6 +12307,16 @@
      "score": 9,
      "matched_on": [
       "paysannerie",
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "77b106bf",
+     "title": "Intervención del GT CIP Territorios en el acto oficial de lanzamiento de la CIRADR+20",
+     "score": 9,
+     "matched_on": [
       "paysan",
       "agroécologie",
       "souveraineté alimentaire"
@@ -12016,6 +12768,27 @@
       "paysan",
       "agroécologie",
       "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "6dcf15e1",
+     "title": "2007-DeclNyeleni-en",
+     "score": 9,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "agriculture paysanne",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "e8be8509",
+     "title": "THE RIGHT TO PRODUCE AND ACCESS TO LAND",
+     "score": 9,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "food sovereignty"
      ]
     },
     {
@@ -12524,6 +13297,18 @@
      ]
     },
     {
+     "id": "03f5e4d7",
+     "title": "La Via Campesina and the Struggle for Land",
+     "score": 9,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agriculture paysanne",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "21b4af5f",
      "title": "Agroecological Revolution",
      "score": 9,
@@ -12776,6 +13561,16 @@
      ]
     },
     {
+     "id": "c22687c4",
+     "title": "Télécharger le Rapport de Synthèse (format PDF)",
+     "score": 9,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
      "id": "9da13ea1",
      "title": "Télécharger le rapport complet Nyéléni 2007 (format PDF)",
      "score": 9,
@@ -13011,6 +13806,43 @@
      ]
     },
     {
+     "id": "c8c07bb1",
+     "title": "FR_IPC_ICARRD_PP",
+     "score": 9,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "933dbf6f",
+     "title": "ES_IPC_ICARRD_PP",
+     "score": 9,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "63a91556",
+     "title": "Lords_Land_Fian_ES_20250602_fin",
+     "score": 9,
+     "matched_on": [
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "374d33ef",
+     "title": "Lords_Land_Fian_FR_20250602_fin",
+     "score": 9,
+     "matched_on": [
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "fac367e2",
      "title": "Ricardo Flores Magón, — Regeneración 1910",
      "score": 8,
@@ -13122,15 +13954,6 @@
      ]
     },
     {
-     "id": "ae302e09",
-     "title": "ASCAB, pérégrinations de trois saisonnières dans le pétrin",
-     "score": 8,
-     "matched_on": [
-      "paysannerie",
-      "paysan"
-     ]
-    },
-    {
      "id": "2bf90eb8",
      "title": "Download",
      "score": 8,
@@ -13204,15 +14027,6 @@
     {
      "id": "47c6599a",
      "title": "Zomia ou l'art de ne pas être gouverné",
-     "score": 8,
-     "matched_on": [
-      "paysannerie",
-      "paysan"
-     ]
-    },
-    {
-     "id": "9b78288d",
-     "title": "LE PROGRES, C'EST MAL!",
      "score": 8,
      "matched_on": [
       "paysannerie",
@@ -13677,7 +14491,13 @@
      "title": "Climate Justice: Insights from Peasant and Popular Feminism",
      "score": 8,
      "matched_on": [
-      "peasant"
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agriculture paysanne",
+      "peasant",
+      "agroecology",
+      "food sovereignty"
      ]
     },
     {
@@ -13717,6 +14537,20 @@
      ]
     },
     {
+     "id": "51a0e206",
+     "title": "EN Posición de LVC COP16",
+     "score": 8,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agriculture paysanne",
+      "peasant",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "17bf0294",
      "title": "As the Strategic Dialogue ends, ECVC demands concrete steps forward on prices, farmers' incomes, right to land and generational renewal",
      "score": 8,
@@ -13740,22 +14574,6 @@
       "souveraineté alimentaire",
       "peasant",
       "food sovereignty"
-     ]
-    },
-    {
-     "id": "832f1794",
-     "title": "LVC Ground report Kenyan Peasants Revolution against IMF",
-     "score": 8,
-     "matched_on": [
-      "peasant"
-     ]
-    },
-    {
-     "id": "bcad0ce0",
-     "title": "LVC Ground report Kenyan Peasants Revolution against IMF",
-     "score": 8,
-     "matched_on": [
-      "peasant"
      ]
     },
     {
@@ -13866,14 +14684,6 @@
       "peasant",
       "agroecology",
       "food sovereignty"
-     ]
-    },
-    {
-     "id": "5127b9b3",
-     "title": "EN-ES-FR-LVC-rejects-the-EU-Mercosur-Free-Trade-Agreement-because-it-violates-the-rights-of-peasants-and-threatens-nature",
-     "score": 8,
-     "matched_on": [
-      "peasant"
      ]
     },
     {
@@ -14078,6 +14888,33 @@
      ]
     },
     {
+     "id": "c66ca6af",
+     "title": "La Via Campesina Political Declaration: 30 years of collective struggle, hope and solidarity",
+     "score": 8,
+     "matched_on": [
+      "paysannerie",
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "14c7952f",
+     "title": "La Via Campesina - A movement of movements and the global voice of peasants who feed the world",
+     "score": 8,
+     "matched_on": [
+      "paysannerie",
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "peasant",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "b154e990",
      "title": "The walk of peasant and popular feminism in La Via Campesina",
      "score": 8,
@@ -14113,11 +14950,27 @@
      ]
     },
     {
-     "id": "b4bbf636",
-     "title": "Peasant-and-Popular-Feminism-Publication-LVC-2021-EN",
+     "id": "2bc0887a",
+     "title": "FOOD SOVEREIGNTY, A MANIFESTO FOR THE FUTURE OF OUR PLANET",
      "score": 8,
      "matched_on": [
-      "peasant"
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "e1721583",
+     "title": "FOOD SOVEREIGNTY, A MANIFESTO FOR THE FUTURE OF OUR PLANET",
+     "score": 8,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
      ]
     },
     {
@@ -14949,6 +15802,14 @@
      ]
     },
     {
+     "id": "236b68bc",
+     "title": "Communs en conflit au Mexique. Reconfigurations des ressources de l'espace rural et de leur gouvernance dans un contexte néolibéral",
+     "score": 8,
+     "matched_on": [
+      "paysan"
+     ]
+    },
+    {
      "id": "e9dcfa72",
      "title": "France : Guadeloupe : Grande-Terre : Petit-Canal : Petite paysannerie de la section Campêche",
      "score": 8,
@@ -14961,6 +15822,16 @@
     {
      "id": "077224d1",
      "title": "Fallait que j' vinsse : paysannerie créée par Plébins aux Ambassadeurs [illustration Faria]",
+     "score": 8,
+     "matched_on": [
+      "paysannerie",
+      "paysan",
+      "agriculture vivrière"
+     ]
+    },
+    {
+     "id": "250ad5aa",
+     "title": "(In)Sécurités foncières en Afrique. Débat global et enjeux locaux",
      "score": 8,
      "matched_on": [
       "paysannerie",
@@ -14991,6 +15862,104 @@
      "matched_on": [
       "paysannerie",
       "paysan"
+     ]
+    },
+    {
+     "id": "14e0c2aa",
+     "title": "Popular-Manual-FIAN-EN",
+     "score": 8,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "peasant",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "7b1d7b69",
+     "title": "ENG_Layout_Strategic_Plan_short_version_proofed_ts_20250312 web",
+     "score": 8,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "222b7a7f",
+     "title": "Télécharger le PDF",
+     "score": 8,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "968153fd",
+     "title": "Nyeleni_Newsletter_Num_56_EN",
+     "score": 8,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "ab66fd6c",
+     "title": "Nyeleni_Newsletter_Num_62_FR",
+     "score": 8,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "be945e68",
+     "title": "Nyeleni_Newsletter_Num_62_ES",
+     "score": 8,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "c9142931",
+     "title": "Nyeleni_Newsletter_Num_62_EN",
+     "score": 8,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "5f108808",
+     "title": "Final_CSO Statement to PaH",
+     "score": 8,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "919f5854",
+     "title": "Briefing-paper_Climate-land-inequality_designed_final-rev",
+     "score": 8,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "food sovereignty"
      ]
     },
     {
@@ -15974,6 +16943,20 @@
      ]
     },
     {
+     "id": "95d0c69e",
+     "title": "VIIth Conf Press Kit_EN_12May",
+     "score": 7,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agriculture paysanne",
+      "peasant",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "18fb51a5",
      "title": "2016_10_14_Sri_Lanka_Final_report_of_the_Tribunal",
      "score": 7,
@@ -16009,6 +16992,19 @@
      ]
     },
     {
+     "id": "c444e29f",
+     "title": "Small Scale Sustainable Farmers Are Cooling Down The Earth",
+     "score": 7,
+     "matched_on": [
+      "paysannerie",
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agriculture paysanne",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "29edc4c5",
      "title": "ECVC Newsletter",
      "score": 7,
@@ -16019,6 +17015,19 @@
       "souveraineté alimentaire",
       "peasant",
       "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "ad11865f",
+     "title": "EN-notebook6",
+     "score": 7,
+     "matched_on": [
+      "paysannerie",
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agriculture paysanne",
       "food sovereignty"
      ]
     },
@@ -16046,6 +17055,17 @@
       "paysan",
       "souveraineté alimentaire",
       "agriculture paysanne"
+     ]
+    },
+    {
+     "id": "a77ca6b6",
+     "title": "POLICY DOCUMENTS",
+     "score": 7,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "agriculture paysanne",
+      "food sovereignty"
      ]
     },
     {
@@ -16125,6 +17145,127 @@
      "matched_on": [
       "paysan",
       "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "e624b425",
+     "title": "tni_democracy-not_for-sale-en",
+     "score": 7,
+     "matched_on": [
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "ea64f00a",
+     "title": "ENGLISH REPORT",
+     "score": 7,
+     "matched_on": [
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "b39f19f3",
+     "title": "Nyeleni_Newsletter_Num_65_FR",
+     "score": 7,
+     "matched_on": [
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "e6dc3703",
+     "title": "portada defensores",
+     "score": 7,
+     "matched_on": [
+      "paysan"
+     ]
+    },
+    {
+     "id": "9cdafdf8",
+     "title": "Download PDF",
+     "score": 7,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "6d51799a",
+     "title": "Download PDF",
+     "score": 7,
+     "matched_on": [
+      "paysan",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "dd0037aa",
+     "title": "Panama_HRC_oral_statement_20250918_89_18842478_47a03dce-5633-4577-84b9-b5773770b50b",
+     "score": 7,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "76a290b1",
+     "title": "Plan stratégique",
+     "score": 7,
+     "matched_on": [
+      "agroécologie",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "332246c4",
+     "title": "ESP_Layout_Strategic_Plan_short_version_proofed_ts_20250312 web 1",
+     "score": 7,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "dc2d3b41",
+     "title": "Tchad -Rapport parallèle",
+     "score": 7,
+     "matched_on": [
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "814cb4ca",
+     "title": "Télécharger le PDF",
+     "score": 7,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "37bd54df",
+     "title": "Télécharger le PDF",
+     "score": 7,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "agroecology"
+     ]
+    },
+    {
+     "id": "8ccdc5f7",
+     "title": "fian-ar-2017-enpdf",
+     "score": 7,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "food sovereignty"
      ]
     },
     {
@@ -16765,6 +17906,14 @@
      ]
     },
     {
+     "id": "ccbb0fe5",
+     "title": "Batista N Silva Poem",
+     "score": 6,
+     "matched_on": [
+      "paysan"
+     ]
+    },
+    {
      "id": "a4b0d3c1",
      "title": "SOON IN OUR FIELDS and our FOOD?",
      "score": 6,
@@ -16787,6 +17936,16 @@
       "souveraineté alimentaire",
       "agriculture paysanne",
       "food sovereignty"
+     ]
+    },
+    {
+     "id": "65c76d04",
+     "title": "Occupation du Ministère de l'agriculture : la colère des paysan·nes des DROM et de l'hexagone criminalisée par le gouvernement",
+     "score": 6,
+     "matched_on": [
+      "paysannerie",
+      "paysan",
+      "souveraineté alimentaire"
      ]
     },
     {
@@ -17006,6 +18165,16 @@
      ]
     },
     {
+     "id": "37470ff4",
+     "title": "SUMMARY FOR THE GOVERNING COUNCIL OF IFAD",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "agroecology"
+     ]
+    },
+    {
      "id": "c36e7612",
      "title": "24-02-08-Press-release-Vote-of-Conseil-and-Parliament-NGT-EN-final",
      "score": 6,
@@ -17013,6 +18182,19 @@
       "paysannerie",
       "paysan",
       "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "5127b9b3",
+     "title": "EN-ES-FR-LVC-rejects-the-EU-Mercosur-Free-Trade-Agreement-because-it-violates-the-rights-of-peasants-and-threatens-nature",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "peasant",
+      "agroecology",
+      "food sovereignty"
      ]
     },
     {
@@ -17148,6 +18330,18 @@
      ]
     },
     {
+     "id": "e445b21d",
+     "title": "A manifesto for agricultural transition to address systemic climate crises",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agriculture paysanne",
+      "agroecology"
+     ]
+    },
+    {
      "id": "f7998c51",
      "title": "Le \"programme de Genève 2022\" de l'OMC",
      "score": 6,
@@ -17177,6 +18371,14 @@
       "paysan",
       "souveraineté alimentaire",
       "food sovereignty"
+     ]
+    },
+    {
+     "id": "c67ddfce",
+     "title": "WGD-Statement",
+     "score": 6,
+     "matched_on": [
+      "paysan"
      ]
     },
     {
@@ -17484,6 +18686,18 @@
      ]
     },
     {
+     "id": "6e13e9aa",
+     "title": "Combatting Monsanto",
+     "score": 6,
+     "matched_on": [
+      "paysannerie",
+      "paysan",
+      "souveraineté alimentaire",
+      "agriculture paysanne",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "3ba4b54f",
      "title": "Bulletin Nyéléni n° 53 – Maladies émergentes et agriculture industrielle",
      "score": 6,
@@ -17613,6 +18827,225 @@
       "paysannerie",
       "paysan"
      ]
+    },
+    {
+     "id": "a07c11b5",
+     "title": "The Mortgaged Loaf",
+     "score": 6,
+     "matched_on": [
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "12331bfc",
+     "title": "Spa Gaza Lebanon v2",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "7335d14a",
+     "title": "Eng Gaza Lebanon v2",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "ec32d5cd",
+     "title": "The Watch 2026 [EN]",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "7cd3cb4b",
+     "title": "The Watch 2026 [ES]",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "5ce178c6",
+     "title": "FIAN International Strategic Plan 2024-2030_fin",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "8a3c9731",
+     "title": "Nyeleni_Newsletter_Num_65_ES",
+     "score": 6,
+     "matched_on": [
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "42cc6d95",
+     "title": "Nyeleni_Newsletter_Num_65_EN",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "d42d7a15",
+     "title": "Liste des questions au gouvernement burkinabé",
+     "score": 6,
+     "matched_on": [
+      "paysannerie",
+      "paysan",
+      "agroécologie",
+      "agriculture paysanne"
+     ]
+    },
+    {
+     "id": "5df9e663",
+     "title": "Nyeleni_Newsletter_Num_63_EN",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "c2fb7eb0",
+     "title": "Rural women care and agrochemicals",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "e4299d1e",
+     "title": "mujeres cuidado y agrotoxicos",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "42c5d25b",
+     "title": "Climate Crisis and Struggles of Fisher Peoples_Report_fin_Nov_2025",
+     "score": 6,
+     "matched_on": [
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "959506bb",
+     "title": "v2 Supermarket watch bulletin Sept 2025_final with photos",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "agriculture paysanne",
+      "peasant",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "9f1055f3",
+     "title": "Télécharger le PDF",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "agroécologie",
+      "souveraineté alimentaire",
+      "agroecology",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "23da4080",
+     "title": "Télécharger le PDF",
+     "score": 6,
+     "matched_on": [
+      "paysan"
+     ]
+    },
+    {
+     "id": "d66df724",
+     "title": "fian-ar-2017-sppdf",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "ec814adb",
+     "title": "fian-ar-2016-sppdf",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "cd37af79",
+     "title": "fian-ar-2016-enpdf",
+     "score": 6,
+     "matched_on": [
+      "paysan",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "7b09b4da",
+     "title": "fian-ar-2010-enpdf",
+     "score": 6,
+     "matched_on": [
+      "paysan"
+     ]
+    },
+    {
+     "id": "fa136631",
+     "title": "fian-ar-2009-sppdf",
+     "score": 6,
+     "matched_on": [
+      "paysan"
+     ]
+    },
+    {
+     "id": "83e62862",
+     "title": "fian-ar-2007-enpdf",
+     "score": 6,
+     "matched_on": [
+      "paysan"
+     ]
     }
    ]
   },
@@ -17620,7 +19053,7 @@
    "slug": "land-back-autochtones",
    "titre": "Land Back & souverainetés autochtones",
    "chapo": "Restituer la terre aux peuples premiers : Land Back en Amérique du Nord, terras indígenas, autonomies territoriales. La critique de la propriété coloniale et les luttes pour la souveraineté.",
-   "doc_count": 289,
+   "doc_count": 342,
    "docs": [
     "0b22d51b",
     "e41de87d",
@@ -17640,6 +19073,7 @@
     "8f2fc293",
     "b2d4d2ce",
     "75fe7394",
+    "1dfbe2cb",
     "5a26bb5f",
     "c9921379",
     "3ce78398",
@@ -17658,6 +19092,7 @@
     "c60f8414",
     "ecbac40f",
     "71bf61b7",
+    "77b106bf",
     "bda2c8dd",
     "b8250a9d",
     "4d2f1e8c",
@@ -17677,6 +19112,8 @@
     "72751dba",
     "d16a5da1",
     "59b9dd0b",
+    "6dcf15e1",
+    "e8be8509",
     "c8842f31",
     "7543801f",
     "41df6222",
@@ -17698,6 +19135,7 @@
     "e002b9c9",
     "92a7c4e9",
     "fc9728a8",
+    "03f5e4d7",
     "0c22b8ba",
     "b4d5004f",
     "2675e388",
@@ -17710,6 +19148,7 @@
     "b877caba",
     "38ce6806",
     "3edc59bf",
+    "c22687c4",
     "fb76b5a1",
     "940f15d7",
     "3d56fb12",
@@ -17719,6 +19158,11 @@
     "a7025fb3",
     "89b8836d",
     "f310c7b8",
+    "c8c07bb1",
+    "933dbf6f",
+    "63a91556",
+    "374d33ef",
+    "e54a1274",
     "9e831a55",
     "55db5001",
     "a91bd215",
@@ -17748,8 +19192,10 @@
     "800b6f06",
     "63caf67a",
     "d9dd0148",
+    "40220080",
     "4ad0bf52",
     "0c493ef3",
+    "51a0e206",
     "0a8d8745",
     "6a254f46",
     "a3bc9099",
@@ -17766,8 +19212,12 @@
     "56b08adf",
     "0ab0211d",
     "38f41251",
+    "c66ca6af",
+    "14c7952f",
     "8e62261e",
     "abf822e4",
+    "2bc0887a",
+    "e1721583",
     "16c630c0",
     "f57050e5",
     "425ed458",
@@ -17802,6 +19252,15 @@
     "e8ee5514",
     "2b3dfe6d",
     "f5be6d14",
+    "14e0c2aa",
+    "7b1d7b69",
+    "222b7a7f",
+    "968153fd",
+    "ab66fd6c",
+    "be945e68",
+    "c9142931",
+    "5f108808",
+    "919f5854",
     "581a53c8",
     "a54f94c8",
     "3fe8867b",
@@ -17840,11 +19299,20 @@
     "9edbd328",
     "ddfa4463",
     "9abcfde1",
+    "95d0c69e",
     "18fb51a5",
     "035d0b23",
+    "ad11865f",
     "e9a890fb",
+    "a77ca6b6",
     "53b33470",
     "e40b3977",
+    "b39f19f3",
+    "e6dc3703",
+    "dd0037aa",
+    "76a290b1",
+    "332246c4",
+    "37bd54df",
     "4bc13839",
     "5ea6c0cc",
     "e5341cc9",
@@ -17894,6 +19362,7 @@
     "f7998c51",
     "fa4b5fd2",
     "33b352fe",
+    "c67ddfce",
     "aba761bd",
     "db3c57d0",
     "ad195f76",
@@ -17907,10 +19376,27 @@
     "7585c0aa",
     "f5977eb9",
     "a4ef416a",
+    "f069fd66",
     "7dee7970",
     "a9094a2b",
     "3e56bb98",
-    "108b91ac"
+    "108b91ac",
+    "ec32d5cd",
+    "7cd3cb4b",
+    "5ce178c6",
+    "8a3c9731",
+    "42cc6d95",
+    "5df9e663",
+    "c2fb7eb0",
+    "e4299d1e",
+    "959506bb",
+    "9f1055f3",
+    "23da4080",
+    "ec814adb",
+    "cd37af79",
+    "7b09b4da",
+    "fa136631",
+    "83e62862"
    ],
    "docs_detail": [
     {
@@ -18065,6 +19551,14 @@
      ]
     },
     {
+     "id": "1dfbe2cb",
+     "title": "Land for Life, Livelihood and a Liveable Future for All",
+     "score": 9,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
      "id": "5a26bb5f",
      "title": "Redistribution, Restitution, Recognition and Regulation as the Four Pillars of an Integral Reform",
      "score": 9,
@@ -18215,6 +19709,14 @@
     {
      "id": "71bf61b7",
      "title": "EN-ES-Morgan speech_ICARRD Launching 28.04.2025",
+     "score": 9,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "77b106bf",
+     "title": "Intervención del GT CIP Territorios en el acto oficial de lanzamiento de la CIRADR+20",
      "score": 9,
      "matched_on": [
       "autochtone"
@@ -18384,6 +19886,22 @@
      "matched_on": [
       "autochtone",
       "indigène"
+     ]
+    },
+    {
+     "id": "6dcf15e1",
+     "title": "2007-DeclNyeleni-en",
+     "score": 9,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "e8be8509",
+     "title": "THE RIGHT TO PRODUCE AND ACCESS TO LAND",
+     "score": 9,
+     "matched_on": [
+      "autochtone"
      ]
     },
     {
@@ -18569,6 +20087,14 @@
      ]
     },
     {
+     "id": "03f5e4d7",
+     "title": "La Via Campesina and the Struggle for Land",
+     "score": 9,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
      "id": "0c22b8ba",
      "title": "5 Years of Agroecology in La Vía Campesina",
      "score": 9,
@@ -18673,6 +20199,14 @@
      ]
     },
     {
+     "id": "c22687c4",
+     "title": "Télécharger le Rapport de Synthèse (format PDF)",
+     "score": 9,
+     "matched_on": [
+      "indigène"
+     ]
+    },
+    {
      "id": "fb76b5a1",
      "title": "El Manifiesto de la Carta Magna",
      "score": 9,
@@ -18746,6 +20280,46 @@
      "score": 9,
      "matched_on": [
       "autochtone",
+      "droit coutumier"
+     ]
+    },
+    {
+     "id": "c8c07bb1",
+     "title": "FR_IPC_ICARRD_PP",
+     "score": 9,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "933dbf6f",
+     "title": "ES_IPC_ICARRD_PP",
+     "score": 9,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "63a91556",
+     "title": "Lords_Land_Fian_ES_20250602_fin",
+     "score": 9,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "374d33ef",
+     "title": "Lords_Land_Fian_FR_20250602_fin",
+     "score": 9,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "e54a1274",
+     "title": "Extractivismo y despojo en Senegal – Los casos de Koudiadiène, Pambal y Diogo",
+     "score": 9,
+     "matched_on": [
       "droit coutumier"
      ]
     },
@@ -19000,6 +20574,14 @@
      ]
     },
     {
+     "id": "40220080",
+     "title": "Climate Justice: Insights from Peasant and Popular Feminism",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
      "id": "4ad0bf52",
      "title": "ANC repudiates Israeli army attack on Hebron seed bank in Palestine",
      "score": 8,
@@ -19014,6 +20596,14 @@
      "matched_on": [
       "autochtone",
       "indigenous"
+     ]
+    },
+    {
+     "id": "51a0e206",
+     "title": "EN Posición de LVC COP16",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
      ]
     },
     {
@@ -19164,6 +20754,22 @@
      ]
     },
     {
+     "id": "c66ca6af",
+     "title": "La Via Campesina Political Declaration: 30 years of collective struggle, hope and solidarity",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "14c7952f",
+     "title": "La Via Campesina - A movement of movements and the global voice of peasants who feed the world",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
      "id": "8e62261e",
      "title": "ENG_IPC-declaration-green-development-seeds-industry_nov-2021-2",
      "score": 8,
@@ -19174,6 +20780,22 @@
     {
      "id": "abf822e4",
      "title": "COP26 COMMUNIQUÉ DE PRESSE- FR",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "2bc0887a",
+     "title": "FOOD SOVEREIGNTY, A MANIFESTO FOR THE FUTURE OF OUR PLANET",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "e1721583",
+     "title": "FOOD SOVEREIGNTY, A MANIFESTO FOR THE FUTURE OF OUR PLANET",
      "score": 8,
      "matched_on": [
       "autochtone"
@@ -19473,6 +21095,78 @@
       "land back",
       "autochtone",
       "indigenous"
+     ]
+    },
+    {
+     "id": "14e0c2aa",
+     "title": "Popular-Manual-FIAN-EN",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "7b1d7b69",
+     "title": "ENG_Layout_Strategic_Plan_short_version_proofed_ts_20250312 web",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "222b7a7f",
+     "title": "Télécharger le PDF",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "968153fd",
+     "title": "Nyeleni_Newsletter_Num_56_EN",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "ab66fd6c",
+     "title": "Nyeleni_Newsletter_Num_62_FR",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "be945e68",
+     "title": "Nyeleni_Newsletter_Num_62_ES",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "c9142931",
+     "title": "Nyeleni_Newsletter_Num_62_EN",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "5f108808",
+     "title": "Final_CSO Statement to PaH",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "919f5854",
+     "title": "Briefing-paper_Climate-land-inequality_designed_final-rev",
+     "score": 8,
+     "matched_on": [
+      "autochtone"
      ]
     },
     {
@@ -19801,6 +21495,14 @@
      ]
     },
     {
+     "id": "95d0c69e",
+     "title": "VIIth Conf Press Kit_EN_12May",
+     "score": 7,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
      "id": "18fb51a5",
      "title": "2016_10_14_Sri_Lanka_Final_report_of_the_Tribunal",
      "score": 7,
@@ -19818,12 +21520,28 @@
      ]
     },
     {
+     "id": "ad11865f",
+     "title": "EN-notebook6",
+     "score": 7,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
      "id": "e9a890fb",
      "title": "SIXTH INTERNATIONAL CONFERENCE OF LA VIA CAMPESINA",
      "score": 7,
      "matched_on": [
       "autochtone",
       "indigenous"
+     ]
+    },
+    {
+     "id": "a77ca6b6",
+     "title": "POLICY DOCUMENTS",
+     "score": 7,
+     "matched_on": [
+      "autochtone"
      ]
     },
     {
@@ -19837,6 +21555,54 @@
     {
      "id": "e40b3977",
      "title": "pdf",
+     "score": 7,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "b39f19f3",
+     "title": "Nyeleni_Newsletter_Num_65_FR",
+     "score": 7,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "e6dc3703",
+     "title": "portada defensores",
+     "score": 7,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "dd0037aa",
+     "title": "Panama_HRC_oral_statement_20250918_89_18842478_47a03dce-5633-4577-84b9-b5773770b50b",
+     "score": 7,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "76a290b1",
+     "title": "Plan stratégique",
+     "score": 7,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "332246c4",
+     "title": "ESP_Layout_Strategic_Plan_short_version_proofed_ts_20250312 web 1",
+     "score": 7,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "37bd54df",
+     "title": "Télécharger le PDF",
      "score": 7,
      "matched_on": [
       "autochtone"
@@ -20261,6 +22027,14 @@
      ]
     },
     {
+     "id": "c67ddfce",
+     "title": "WGD-Statement",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
      "id": "aba761bd",
      "title": "Access to Resources and Means of Production",
      "score": 6,
@@ -20373,6 +22147,14 @@
      ]
     },
     {
+     "id": "f069fd66",
+     "title": "Pour une écologisation du droit du développement durable",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
      "id": "7dee7970",
      "title": "La négociation dans la régulation foncière-environnementale au Bénin",
      "score": 6,
@@ -20405,6 +22187,135 @@
       "autochtone",
       "indigène"
      ]
+    },
+    {
+     "id": "ec32d5cd",
+     "title": "The Watch 2026 [EN]",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "7cd3cb4b",
+     "title": "The Watch 2026 [ES]",
+     "score": 6,
+     "matched_on": [
+      "autochtone",
+      "indigenous"
+     ]
+    },
+    {
+     "id": "5ce178c6",
+     "title": "FIAN International Strategic Plan 2024-2030_fin",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "8a3c9731",
+     "title": "Nyeleni_Newsletter_Num_65_ES",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "42cc6d95",
+     "title": "Nyeleni_Newsletter_Num_65_EN",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "5df9e663",
+     "title": "Nyeleni_Newsletter_Num_63_EN",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "c2fb7eb0",
+     "title": "Rural women care and agrochemicals",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "e4299d1e",
+     "title": "mujeres cuidado y agrotoxicos",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "959506bb",
+     "title": "v2 Supermarket watch bulletin Sept 2025_final with photos",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "9f1055f3",
+     "title": "Télécharger le PDF",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "23da4080",
+     "title": "Télécharger le PDF",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "ec814adb",
+     "title": "fian-ar-2016-sppdf",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "cd37af79",
+     "title": "fian-ar-2016-enpdf",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "7b09b4da",
+     "title": "fian-ar-2010-enpdf",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "fa136631",
+     "title": "fian-ar-2009-sppdf",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "83e62862",
+     "title": "fian-ar-2007-enpdf",
+     "score": 6,
+     "matched_on": [
+      "autochtone"
+     ]
     }
    ]
   },
@@ -20412,7 +22323,7 @@
    "slug": "feminismes-de-la-terre",
    "titre": "Féminismes de la terre",
    "chapo": "Le foncier a un genre. Place des femmes dans les luttes agraires, droits fonciers des femmes, écoféminisme rural, critique de la division genrée du travail de la terre.",
-   "doc_count": 140,
+   "doc_count": 153,
    "docs": [
     "e41de87d",
     "b225af88",
@@ -20426,6 +22337,7 @@
     "cc4597e5",
     "61797131",
     "75fe7394",
+    "1dfbe2cb",
     "5a26bb5f",
     "942d2c31",
     "713439dd",
@@ -20452,6 +22364,8 @@
     "d16a5da1",
     "1958fc06",
     "59b9dd0b",
+    "6dcf15e1",
+    "e8be8509",
     "41df6222",
     "5362046f",
     "01e6d4e7",
@@ -20496,6 +22410,7 @@
     "f873e704",
     "d4f9ca0a",
     "63caf67a",
+    "40220080",
     "0c493ef3",
     "0a8d8745",
     "12d55115",
@@ -20504,6 +22419,8 @@
     "d8acaea3",
     "0ab0211d",
     "38f41251",
+    "c66ca6af",
+    "14c7952f",
     "b154e990",
     "580cbbae",
     "b1383308",
@@ -20526,6 +22443,7 @@
     "3c83efe1",
     "155e1e25",
     "ec46400e",
+    "14e0c2aa",
     "581a53c8",
     "3fe8867b",
     "37eec026",
@@ -20543,9 +22461,12 @@
     "18fb51a5",
     "035d0b23",
     "d273ba77",
+    "dc2d3b41",
+    "37bd54df",
     "a1f23085",
     "b64d8099",
     "a2c763f2",
+    "c67ddfce",
     "812f9005",
     "aba761bd",
     "db3c57d0",
@@ -20553,7 +22474,10 @@
     "5fe86a39",
     "2be8a8c5",
     "439d316f",
-    "108b91ac"
+    "108b91ac",
+    "c2fb7eb0",
+    "e4299d1e",
+    "23da4080"
    ],
    "docs_detail": [
     {
@@ -20663,6 +22587,14 @@
       "droits fonciers des femmes",
       "femmes et terre",
       "agrarian feminism"
+     ]
+    },
+    {
+     "id": "1dfbe2cb",
+     "title": "Land for Life, Livelihood and a Liveable Future for All",
+     "score": 9,
+     "matched_on": [
+      "féminisme agraire"
      ]
     },
     {
@@ -20906,6 +22838,22 @@
       "féminisme agraire",
       "droits fonciers des femmes",
       "femmes et terre"
+     ]
+    },
+    {
+     "id": "6dcf15e1",
+     "title": "2007-DeclNyeleni-en",
+     "score": 9,
+     "matched_on": [
+      "féminisme paysan"
+     ]
+    },
+    {
+     "id": "e8be8509",
+     "title": "THE RIGHT TO PRODUCE AND ACCESS TO LAND",
+     "score": 9,
+     "matched_on": [
+      "droits fonciers des femmes"
      ]
     },
     {
@@ -21300,6 +23248,14 @@
      ]
     },
     {
+     "id": "40220080",
+     "title": "Climate Justice: Insights from Peasant and Popular Feminism",
+     "score": 8,
+     "matched_on": [
+      "féminisme paysan"
+     ]
+    },
+    {
      "id": "0c493ef3",
      "title": "brochure_EN",
      "score": 8,
@@ -21365,6 +23321,22 @@
     {
      "id": "38f41251",
      "title": "LVC-Slogan-Arguments-and-Proposals",
+     "score": 8,
+     "matched_on": [
+      "féminisme paysan"
+     ]
+    },
+    {
+     "id": "c66ca6af",
+     "title": "La Via Campesina Political Declaration: 30 years of collective struggle, hope and solidarity",
+     "score": 8,
+     "matched_on": [
+      "féminisme paysan"
+     ]
+    },
+    {
+     "id": "14c7952f",
+     "title": "La Via Campesina - A movement of movements and the global voice of peasants who feed the world",
      "score": 8,
      "matched_on": [
       "féminisme paysan"
@@ -21563,6 +23535,14 @@
      ]
     },
     {
+     "id": "14e0c2aa",
+     "title": "Popular-Manual-FIAN-EN",
+     "score": 8,
+     "matched_on": [
+      "féminisme paysan"
+     ]
+    },
+    {
      "id": "581a53c8",
      "title": "ILC — Cartes des constituencies (2025)",
      "score": 7,
@@ -21712,6 +23692,22 @@
      ]
     },
     {
+     "id": "dc2d3b41",
+     "title": "Tchad -Rapport parallèle",
+     "score": 7,
+     "matched_on": [
+      "droits fonciers des femmes"
+     ]
+    },
+    {
+     "id": "37bd54df",
+     "title": "Télécharger le PDF",
+     "score": 7,
+     "matched_on": [
+      "droits fonciers des femmes"
+     ]
+    },
+    {
      "id": "a1f23085",
      "title": "The status of land tenure and governance",
      "score": 6,
@@ -21730,6 +23726,14 @@
     {
      "id": "a2c763f2",
      "title": "Carta Aberta — Apoio a Rodrigo de Medeiros Para Ouvidoria da DPE/RS",
+     "score": 6,
+     "matched_on": [
+      "féminisme paysan"
+     ]
+    },
+    {
+     "id": "c67ddfce",
+     "title": "WGD-Statement",
      "score": 6,
      "matched_on": [
       "féminisme paysan"
@@ -21800,6 +23804,30 @@
       "féminisme paysan",
       "féminisme agraire"
      ]
+    },
+    {
+     "id": "c2fb7eb0",
+     "title": "Rural women care and agrochemicals",
+     "score": 6,
+     "matched_on": [
+      "féminisme paysan"
+     ]
+    },
+    {
+     "id": "e4299d1e",
+     "title": "mujeres cuidado y agrotoxicos",
+     "score": 6,
+     "matched_on": [
+      "féminisme paysan"
+     ]
+    },
+    {
+     "id": "23da4080",
+     "title": "Télécharger le PDF",
+     "score": 6,
+     "matched_on": [
+      "droits fonciers des femmes"
+     ]
     }
    ]
   },
@@ -21807,7 +23835,7 @@
    "slug": "accaparements-resistances",
    "titre": "Accaparements & résistances",
    "chapo": "L'autre face du foncier : land grabbing, concessions, accaparements au Sud comme au Nord, et les résistances qui s'y opposent. Enquêtes et contre-cartographies.",
-   "doc_count": 402,
+   "doc_count": 442,
    "docs": [
     "5a9397e7",
     "d647480f",
@@ -21842,6 +23870,7 @@
     "8f2fc293",
     "b2d4d2ce",
     "75fe7394",
+    "1dfbe2cb",
     "5a26bb5f",
     "c9921379",
     "3ce78398",
@@ -21861,6 +23890,7 @@
     "c8529968",
     "f41d62fd",
     "71bf61b7",
+    "77b106bf",
     "712ac4d4",
     "b30d5689",
     "fba3ee51",
@@ -21922,6 +23952,7 @@
     "25ee141a",
     "10c49746",
     "f92a3135",
+    "03f5e4d7",
     "0c22b8ba",
     "478bdaa1",
     "f1162587",
@@ -21967,6 +23998,11 @@
     "de2fe928",
     "f310c7b8",
     "d3f34151",
+    "c8c07bb1",
+    "933dbf6f",
+    "63a91556",
+    "374d33ef",
+    "e54a1274",
     "c99e6da4",
     "55db5001",
     "2db11a52",
@@ -22006,8 +24042,10 @@
     "800b6f06",
     "d9dd0148",
     "d7046f16",
+    "40220080",
     "c922a9c1",
     "4ad0bf52",
+    "51a0e206",
     "6a254f46",
     "af6ef51f",
     "2224ddf4",
@@ -22071,6 +24109,7 @@
     "2b3dfe6d",
     "1fbb30cf",
     "96fb51f1",
+    "250ad5aa",
     "3d180033",
     "8a522aaf",
     "89cbd89b",
@@ -22080,8 +24119,14 @@
     "5cd7bff3",
     "caf46bb3",
     "c28e65f0",
-    "e54a1274",
+    "7b1d7b69",
+    "968153fd",
+    "ab66fd6c",
+    "be945e68",
+    "c9142931",
     "55b9b512",
+    "5f108808",
+    "919f5854",
     "581a53c8",
     "79cc5801",
     "a54f94c8",
@@ -22137,7 +24182,9 @@
     "38fb9e4e",
     "18fb51a5",
     "1e9814f4",
+    "c444e29f",
     "29edc4c5",
+    "ad11865f",
     "e9a890fb",
     "55ec8164",
     "53b33470",
@@ -22145,6 +24192,16 @@
     "e40b3977",
     "380ed988",
     "83e37da3",
+    "eb38f50a",
+    "ea64f00a",
+    "b39f19f3",
+    "e6dc3703",
+    "76a290b1",
+    "332246c4",
+    "dc2d3b41",
+    "814cb4ca",
+    "37bd54df",
+    "8ccdc5f7",
     "e5341cc9",
     "7cf86983",
     "d992c836",
@@ -22205,12 +24262,23 @@
     "28704038",
     "8e365250",
     "a8d6ce5c",
+    "6e13e9aa",
     "3ba4b54f",
     "34a95a5f",
     "f5977eb9",
     "a4ef416a",
     "a9094a2b",
-    "62078cc7"
+    "62078cc7",
+    "ec32d5cd",
+    "7cd3cb4b",
+    "5ce178c6",
+    "8a3c9731",
+    "42cc6d95",
+    "e4299d1e",
+    "d66df724",
+    "7b09b4da",
+    "fa136631",
+    "83e62862"
    ],
    "docs_detail": [
     {
@@ -22488,6 +24556,15 @@
      ]
     },
     {
+     "id": "1dfbe2cb",
+     "title": "Land for Life, Livelihood and a Liveable Future for All",
+     "score": 9,
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
      "id": "5a26bb5f",
      "title": "Redistribution, Restitution, Recognition and Regulation as the Four Pillars of an Integral Reform",
      "score": 9,
@@ -22649,6 +24726,15 @@
      "score": 9,
      "matched_on": [
       "accaparement"
+     ]
+    },
+    {
+     "id": "77b106bf",
+     "title": "Intervención del GT CIP Territorios en el acto oficial de lanzamiento de la CIRADR+20",
+     "score": 9,
+     "matched_on": [
+      "accaparement",
+      "acaparamiento"
      ]
     },
     {
@@ -23182,6 +25268,15 @@
      ]
     },
     {
+     "id": "03f5e4d7",
+     "title": "La Via Campesina and the Struggle for Land",
+     "score": 9,
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
      "id": "0c22b8ba",
      "title": "5 Years of Agroecology in La Vía Campesina",
      "score": 9,
@@ -23556,6 +25651,50 @@
      ]
     },
     {
+     "id": "c8c07bb1",
+     "title": "FR_IPC_ICARRD_PP",
+     "score": 9,
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "933dbf6f",
+     "title": "ES_IPC_ICARRD_PP",
+     "score": 9,
+     "matched_on": [
+      "accaparement",
+      "acaparamiento"
+     ]
+    },
+    {
+     "id": "63a91556",
+     "title": "Lords_Land_Fian_ES_20250602_fin",
+     "score": 9,
+     "matched_on": [
+      "accaparement",
+      "acaparamiento"
+     ]
+    },
+    {
+     "id": "374d33ef",
+     "title": "Lords_Land_Fian_FR_20250602_fin",
+     "score": 9,
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "e54a1274",
+     "title": "Extractivismo y despojo en Senegal – Los casos de Koudiadiène, Pambal y Diogo",
+     "score": 9,
+     "matched_on": [
+      "accaparement",
+      "acaparamiento",
+      "extractivis"
+     ]
+    },
+    {
      "id": "c99e6da4",
      "title": "PAMBANSA-DEMOKRATIKONG PAARALAN",
      "score": 8,
@@ -23888,6 +26027,16 @@
      ]
     },
     {
+     "id": "40220080",
+     "title": "Climate Justice: Insights from Peasant and Popular Feminism",
+     "score": 8,
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "extractivis"
+     ]
+    },
+    {
      "id": "c922a9c1",
      "title": "CLOC expresses solidarity with UAWC in the face of attack on its seed bank",
      "score": 8,
@@ -23901,6 +26050,16 @@
      "score": 8,
      "matched_on": [
       "accaparement"
+     ]
+    },
+    {
+     "id": "51a0e206",
+     "title": "EN Posición de LVC COP16",
+     "score": 8,
+     "matched_on": [
+      "accaparement",
+      "enclosure",
+      "extractivis"
      ]
     },
     {
@@ -24440,6 +26599,14 @@
      ]
     },
     {
+     "id": "250ad5aa",
+     "title": "(In)Sécurités foncières en Afrique. Débat global et enjeux locaux",
+     "score": 8,
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
      "id": "3d180033",
      "title": "Fanshen; a documentary of revolution in a Chinese village",
      "score": 8,
@@ -24512,11 +26679,46 @@
      ]
     },
     {
-     "id": "e54a1274",
-     "title": "Extractivismo y despojo en Senegal – Los casos de Koudiadiène, Pambal y Diogo",
+     "id": "7b1d7b69",
+     "title": "ENG_Layout_Strategic_Plan_short_version_proofed_ts_20250312 web",
      "score": 8,
      "matched_on": [
+      "accaparement",
       "extractivis"
+     ]
+    },
+    {
+     "id": "968153fd",
+     "title": "Nyeleni_Newsletter_Num_56_EN",
+     "score": 8,
+     "matched_on": [
+      "accaparement",
+      "enclosure"
+     ]
+    },
+    {
+     "id": "ab66fd6c",
+     "title": "Nyeleni_Newsletter_Num_62_FR",
+     "score": 8,
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "be945e68",
+     "title": "Nyeleni_Newsletter_Num_62_ES",
+     "score": 8,
+     "matched_on": [
+      "accaparement",
+      "acaparamiento"
+     ]
+    },
+    {
+     "id": "c9142931",
+     "title": "Nyeleni_Newsletter_Num_62_EN",
+     "score": 8,
+     "matched_on": [
+      "accaparement"
      ]
     },
     {
@@ -24525,6 +26727,25 @@
      "score": 8,
      "matched_on": [
       "extractivis"
+     ]
+    },
+    {
+     "id": "5f108808",
+     "title": "Final_CSO Statement to PaH",
+     "score": 8,
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "919f5854",
+     "title": "Briefing-paper_Climate-land-inequality_designed_final-rev",
+     "score": 8,
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "enclosure"
      ]
     },
     {
@@ -24996,12 +27217,29 @@
      ]
     },
     {
+     "id": "c444e29f",
+     "title": "Small Scale Sustainable Farmers Are Cooling Down The Earth",
+     "score": 7,
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
      "id": "29edc4c5",
      "title": "ECVC Newsletter",
      "score": 7,
      "matched_on": [
       "accaparement",
       "land grab"
+     ]
+    },
+    {
+     "id": "ad11865f",
+     "title": "EN-notebook6",
+     "score": 7,
+     "matched_on": [
+      "accaparement",
+      "enclosure"
      ]
     },
     {
@@ -25062,6 +27300,91 @@
      "matched_on": [
       "accaparement",
       "enclosure"
+     ]
+    },
+    {
+     "id": "eb38f50a",
+     "title": "List of issues-CESCR-Uganda",
+     "score": 7,
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "ea64f00a",
+     "title": "ENGLISH REPORT",
+     "score": 7,
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "b39f19f3",
+     "title": "Nyeleni_Newsletter_Num_65_FR",
+     "score": 7,
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "e6dc3703",
+     "title": "portada defensores",
+     "score": 7,
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "76a290b1",
+     "title": "Plan stratégique",
+     "score": 7,
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "332246c4",
+     "title": "ESP_Layout_Strategic_Plan_short_version_proofed_ts_20250312 web 1",
+     "score": 7,
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "dc2d3b41",
+     "title": "Tchad -Rapport parallèle",
+     "score": 7,
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "814cb4ca",
+     "title": "Télécharger le PDF",
+     "score": 7,
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "37bd54df",
+     "title": "Télécharger le PDF",
+     "score": 7,
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "8ccdc5f7",
+     "title": "fian-ar-2017-enpdf",
+     "score": 7,
+     "matched_on": [
+      "accaparement",
+      "land grab"
      ]
     },
     {
@@ -25577,6 +27900,14 @@
      ]
     },
     {
+     "id": "6e13e9aa",
+     "title": "Combatting Monsanto",
+     "score": 6,
+     "matched_on": [
+      "enclosure"
+     ]
+    },
+    {
      "id": "3ba4b54f",
      "title": "Bulletin Nyéléni n° 53 – Maladies émergentes et agriculture industrielle",
      "score": 6,
@@ -25625,6 +27956,92 @@
      "matched_on": [
       "enclosure"
      ]
+    },
+    {
+     "id": "ec32d5cd",
+     "title": "The Watch 2026 [EN]",
+     "score": 6,
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "7cd3cb4b",
+     "title": "The Watch 2026 [ES]",
+     "score": 6,
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "5ce178c6",
+     "title": "FIAN International Strategic Plan 2024-2030_fin",
+     "score": 6,
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "8a3c9731",
+     "title": "Nyeleni_Newsletter_Num_65_ES",
+     "score": 6,
+     "matched_on": [
+      "enclosure"
+     ]
+    },
+    {
+     "id": "42cc6d95",
+     "title": "Nyeleni_Newsletter_Num_65_EN",
+     "score": 6,
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "e4299d1e",
+     "title": "mujeres cuidado y agrotoxicos",
+     "score": 6,
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "d66df724",
+     "title": "fian-ar-2017-sppdf",
+     "score": 6,
+     "matched_on": [
+      "accaparement",
+      "acaparamiento"
+     ]
+    },
+    {
+     "id": "7b09b4da",
+     "title": "fian-ar-2010-enpdf",
+     "score": 6,
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "fa136631",
+     "title": "fian-ar-2009-sppdf",
+     "score": 6,
+     "matched_on": [
+      "accaparement",
+      "acaparamiento"
+     ]
+    },
+    {
+     "id": "83e62862",
+     "title": "fian-ar-2007-enpdf",
+     "score": 6,
+     "matched_on": [
+      "accaparement"
+     ]
     }
    ]
   },
@@ -25632,7 +28049,7 @@
    "slug": "cooperatives-mutualisme",
    "titre": "Coopératives & mutualisme foncier",
    "chapo": "S'associer pour la terre : coopératives agricoles, GFA mutuels, foncières solidaires, mutuelles. Une économie de la terre fondée sur l'entraide plutôt que sur la rente.",
-   "doc_count": 33,
+   "doc_count": 34,
    "docs": [
     "7361abcf",
     "c0bf3206",
@@ -25666,7 +28083,8 @@
     "6a9cba09",
     "65dc41a4",
     "bd18d74a",
-    "7c1b5f0c"
+    "7c1b5f0c",
+    "959506bb"
    ],
    "docs_detail": [
     {
@@ -25932,6 +28350,14 @@
      "score": 6,
      "matched_on": [
       "cooperativa"
+     ]
+    },
+    {
+     "id": "959506bb",
+     "title": "v2 Supermarket watch bulletin Sept 2025_final with photos",
+     "score": 6,
+     "matched_on": [
+      "mutuelle"
      ]
     }
    ]

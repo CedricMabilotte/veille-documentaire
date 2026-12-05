@@ -501,12 +501,6 @@
     "keyword": "occupation, habitat, paysans, agriculteurs, Confédération paysanne, libération des terres, accaparement, terre, collectif"
   },
   {
-    "id": "ae302e09",
-    "type": "document",
-    "title": "ascab-cahier.pdf",
-    "URL": "https://infokiosques.net/IMG/pdf/ascab-cahier.pdf"
-  },
-  {
     "id": "5517ea32",
     "type": "document",
     "title": "ni_ici_ni_ailleurs-couleur-recale_pour_massicot-v2_.pdf",
@@ -1386,12 +1380,6 @@
     },
     "abstract": "Version intégrale de la déclaration de René Riesel au tribunal de Montpellier (2001), publiée par les Schizoïdes Associés et diffusée via les infokiosques francophones. Contient le même texte que la version page par page (cbb3d138) ainsi qu'une liste des brochures disponibles sur infokiosques.net. Riesel y revendique la destruction de riz transgénique au CIRAD comme acte politique contre l'éradica",
     "keyword": "OGM, paysannerie, sabotage, autonomie paysanne, génie génétique, action directe"
-  },
-  {
-    "id": "9b78288d",
-    "type": "document",
-    "title": "brochure_progres-2.pdf",
-    "URL": "https://infokiosques.net/IMG/pdf/brochure_progres-2.pdf"
   },
   {
     "id": "3486835f",
@@ -6167,7 +6155,8 @@
     "URL": "https://pastres.files.wordpress.com/2021/09/climate-livestock-full-report-en-web-2.pdf",
     "author": [
       {
-        "literal": "Download"
+        "given": "Are Livestock",
+        "family": "Always"
       }
     ],
     "issued": {
@@ -6176,7 +6165,9 @@
           2021
         ]
       ]
-    }
+    },
+    "abstract": "Ce rapport, signé par Ella Houzer et Ian Scoones et publié en 2021 par le programme de recherche PASTRES (Pastoralism, Uncertainty, Resilience: Global Lessons from the Margins), basé à l'Institute of Development Studies de l'université du Sussex et à l'European University Institute, interroge le récit dominant selon lequel « la viande et le lait sont mauvais » pour le climat. Le texte disponible e",
+    "keyword": "smallholder"
   },
   {
     "id": "b8a9d650",
@@ -6349,7 +6340,8 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est un poème signé Batista N. Silva, écrit pour le trentième anniversaire du massacre d'Eldorado, le 17 avril. Il commémore la tuerie du 17 avril 1996, survenue dans un virage de route, la « Curva » ou « S-bend », où des forces en uniforme ont ouvert le feu sur une marche. Le texte avance un bilan précis : dix-neuf martyrs tués sur le coup et soixante-neuf corps mutilés, tout en rappel"
   },
   {
     "id": "8f2fc293",
@@ -6572,13 +6564,20 @@
     "type": "document",
     "title": "EN-ICARRD20-Forum-Declaration-FINAL.pdf",
     "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/02/EN-ICARRD20-Forum-Declaration-FINAL.pdf",
+    "author": [
+      {
+        "literal": "Land"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Cette déclaration, adoptée à Carthagène (Colombie) le 23 février 2026, émane d'organisations paysannes, de peuples autochtones, de communautés afrodescendantes, de pêcheurs, de pasteurs, de travailleurs ruraux et urbains, de femmes, de personnes de genre divers et de jeunes réunis au sein de l'International Planning Committee for Food Sovereignty. Elle a été rédigée en amont de la deuxième Confére",
+    "keyword": "agrarian reform, food sovereignty, agroecology, land grabbing, customary tenure"
   },
   {
     "id": "5a26bb5f",
@@ -6678,13 +6677,20 @@
     "type": "document",
     "title": "CP_Occupation_Ministere.pdf",
     "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/01/CP_Occupation_Ministere.pdf",
+    "author": [
+      {
+        "literal": "Occupation"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est un communiqué de presse de la Confédération paysanne, daté de Bagnolet le 14 janvier 2026. Il rend compte d'une action syndicale menée le jour même : plus de 150 paysan·nes venu·es de toute la France, dont une importante délégation des départements et régions d'outre-mer (DROM), ont pénétré dans le Ministère de l'agriculture pour l'occuper. Le communiqué indique qu'à pied et sans v",
+    "keyword": "souveraineté alimentaire"
   },
   {
     "id": "063632b1",
@@ -6776,8 +6782,8 @@
     "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2025/11/Climate-Justice-Insights-from-Peasant-and-Popular-Feminism-EN-digital_compressed.pdf",
     "author": [
       {
-        "given": "Climate Justice",
-        "family": "Insights"
+        "given": "Climate",
+        "family": "Justice"
       }
     ],
     "issued": {
@@ -6786,7 +6792,9 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce livret publié par La Via Campesina, intitulé « Climate Justice: Insights from Peasant and Popular Feminism », illustré et mis en page par Femgarabat, se veut un outil de formation interne au mouvement et de dialogue avec la société, à utiliser à la campagne comme en ville. Le texte disponible est tronqué : il comprend le sommaire, l'introduction et le début du premier chapitre consacré à l'agro",
+    "keyword": "land grabbing, agroecology, food sovereignty, agrarian reform, buen vivir, peasant agriculture"
   },
   {
     "id": "3ce78398",
@@ -7325,7 +7333,7 @@
     "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2025/05/Puntos_Lanzamiento_CIRADR20_28-abril-2025.pdf",
     "author": [
       {
-        "literal": "Puntos"
+        "literal": "Intervención"
       }
     ],
     "issued": {
@@ -7334,7 +7342,9 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le texte de l'intervention du GT CIP Territorios lors de l'acte officiel de lancement de la CIRADR+20, la deuxième Conférence internationale sur la réforme agraire et le développement rural, que la Colombie a annoncé vouloir organiser en 2026. Il s'agit d'une prise de position collective, rédigée en espagnol, qui exprime le soutien du groupe à cette conférence et formule ses attent",
+    "keyword": "acaparamiento de tierras, acaparamiento, reforma agraria, soberanía alimentaria, agroecología"
   },
   {
     "id": "5a9397e7",
@@ -7572,7 +7582,9 @@
           2024
         ]
       ]
-    }
+    },
+    "abstract": "Ce texte est la prise de position officielle de La Via Campesina (LVC), datée de Bagnolet le 14 octobre 2024, en vue de la seizième Conférence des Parties (COP 16) de la Convention des Nations unies sur la diversité biologique (CBD). Le mouvement s'y présente comme une organisation internationale de 200 millions de personnes, issues de 180 organisations dans 81 pays, dont la vision politique est d",
+    "keyword": "food sovereignty, agrarian reform, agroecology, peasant agriculture"
   },
   {
     "id": "5d460c05",
@@ -7743,7 +7755,8 @@
           2024
         ]
       ]
-    }
+    },
+    "abstract": "Ce « Ground report » de La Via Campesina, daté d'août 2024, revient sur la révolte menée au Kenya par la jeunesse dite « Gen Z » contre la loi de finances 2024, que le texte présente comme largement inspirée par le programme de réformes du Fonds monétaire international (FMI). Il s'ouvre sur une coïncidence : le 25 juin 2024, plus de 400 policiers kényans arrivaient à Port-au-Prince dans le cadre d"
   },
   {
     "id": "bcad0ce0",
@@ -7756,7 +7769,8 @@
           2024
         ]
       ]
-    }
+    },
+    "abstract": "Ce « Ground report » de La Via Campesina (LVC), daté d'août 2024, analyse la révolte de la jeunesse kenyane contre le Finance Bill 2024 du point de vue du mouvement paysan, et plus précisément de son organisation membre au Kenya, la Kenyan Peasant League. Le texte s'ouvre sur une coïncidence lourde de sens : le 25 juin 2024, plus de 400 policiers kenyans arrivaient à Port-au-Prince dans le cadre d"
   },
   {
     "id": "1fc9c68b",
@@ -7815,19 +7829,6 @@
     },
     "abstract": "Cette lettre de solidarité, datée du 24 juin 2024, émise par La Via Campesina et l'Union of Agricultural Work Committees (UAWC), s'adresse aux étudiants du campement de Sheffield pour Gaza. Elle articule explicitement la lutte pour la Palestine avec celle des paysans et des peuples autochtones pour la terre et les droits fonciers. Le texte positionne les fermiers palestiniens au cœur de la résista",
     "keyword": "farmers, paysans, land, terre, occupation, settler colonialism, colonialisme de peuplement, land theft, vol de terres, Palestinian, Palestinien, Indigenous people, peuples autochtones, liberation, libération, land rights, droits à la terre, agricultural, agricole, collective, collectif, resistance, résistance, resources, ressources"
-  },
-  {
-    "id": "90230173",
-    "type": "document",
-    "title": "EN-Free-University-of-Berlin.pdf",
-    "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2024/07/EN-Free-University-of-Berlin.pdf",
-    "issued": {
-      "date-parts": [
-        [
-          2024
-        ]
-      ]
-    }
   },
   {
     "id": "da9a6ce4",
@@ -8374,7 +8375,8 @@
           2024
         ]
       ]
-    }
+    },
+    "abstract": "Ce texte est une déclaration adoptée lors de la 8e Conférence internationale de La Vía Campesina, tenue à Bogotá, en Colombie, en décembre 2023. Il exprime la préoccupation et la tristesse du mouvement face à l'escalade de violence qui frappe l'État de Manipur, en Inde, depuis le 3 mai 2023. Le conflit oppose les communautés Meitei et Kuki-Zo ; selon le texte, il a causé la mort de plus de 175 per"
   },
   {
     "id": "a71cfdcb",
@@ -8544,7 +8546,9 @@
           2024
         ]
       ]
-    }
+    },
+    "abstract": "Ce court document de deux pages est une synthèse adressée aux gouverneurs du Fonds international de développement agricole (FIDA, IFAD en anglais), issue d'une rencontre mondiale du Forum paysan (Farmers' Forum, désigné par le sigle FAFO). Il prend la forme d'un plaidoyer institutionnel : les auteurs, qui s'expriment au nom d'organisations désignées par le sigle « FOs », jamais développé dans le t",
+    "keyword": "agrarian reform, agroecology"
   },
   {
     "id": "c36e7612",
@@ -8606,24 +8610,6 @@
     },
     "abstract": "Ce rapport décrit comment la Tanzanie, après les crises alimentaire et financière de 2008, s'est transformée en champ d'expérimentation pour les « block farms » — fermes de dizaines de milliers d'hectares vouées à la production d'exportation. Entre 2006 et 2015, sous Jakaya Kikwete, des programmes comme Kilimo Kwanza, SAGCOT et Big Results Now ont monopolisé des terres considérables au profit d'in",
     "keyword": "land grabbing, land grabs, small farmers, petits paysans, farmland, foncier, agriculture, agribusiness, export crops, cultures d'exportation, local communities, communautés locales, access to land, accès à la terre, foreign investment, investissement étranger, food security, sécurité alimentaire, investment, land conflict, conflit foncier"
-  },
-  {
-    "id": "1ac2875f",
-    "type": "document",
-    "title": "Updated-Briefing-Report-UAWCs-Stop-Gaza-Starvation-Campaign-4.pdf",
-    "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2024/02/Updated-Briefing-Report-UAWCs-Stop-Gaza-Starvation-Campaign-4.pdf",
-    "author": [
-      {
-        "literal": "Updated-"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          2024
-        ]
-      ]
-    }
   },
   {
     "id": "375a3bc1",
@@ -8696,7 +8682,9 @@
           2024
         ]
       ]
-    }
+    },
+    "abstract": "Ce court document est une déclaration élaborée par la CLOC et l'ECVC et portée par la VIIIe Conférence internationale de La Via Campesina, réunie à Bogota. Il est publié en trois versions successives, en anglais, en espagnol et en français, qui reprennent le même contenu ; la version espagnole emploie une écriture inclusive en « x » (« campesinxs », « pequeñxs agricultorxs »), et la version frança",
+    "keyword": "food sovereignty, agroecology, soberanía alimentaria, agroecología, sin tierra, souveraineté alimentaire, agroécologie, sans-terre"
   },
   {
     "id": "e5c971ba",
@@ -9527,7 +9515,9 @@
           2022
         ]
       ]
-    }
+    },
+    "abstract": "Publié en novembre 2022, ce manifeste est porté par la Coordination européenne Via Campesina (ECVC), avec la contribution de plusieurs organisations de la société civile, et s'adresse aux institutions de l'Union européenne. Son objet est la transition agricole face à des crises climatiques désormais jugées systémiques et inévitables. Il formule treize actions urgentes, présentées non comme des mes",
+    "keyword": "agroecology"
   },
   {
     "id": "899e341b",
@@ -9629,7 +9619,8 @@
           2022
         ]
       ]
-    }
+    },
+    "abstract": "Ce texte est une déclaration du groupe de travail « Femmes et diversités de genre » du Mécanisme de la société civile et des peuples autochtones (CSIPM) auprès du Comité de la sécurité alimentaire mondiale des Nations unies (CFS). Il intervient au cours du processus de négociation des Directives volontaires sur l'égalité des genres et l'autonomisation des femmes et des filles (GEWGE), engagé depui"
   },
   {
     "id": "d8acaea3",
@@ -9895,13 +9886,21 @@
     "type": "document",
     "title": "EN-Final-April-17th-Declaration-14-04-2022.pdf",
     "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2022/04/EN-Final-April-17th-Declaration-14-04-2022.pdf",
+    "author": [
+      {
+        "given": "La Via",
+        "family": "Campesina"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
           2022
         ]
       ]
-    }
+    },
+    "abstract": "Cette déclaration politique de La Via Campesina, publiée à l'occasion du 17 avril, Journée internationale des luttes paysannes, ouvre la célébration des trente ans du mouvement paysan international. Elle s'inscrit d'emblée dans une mémoire de la violence agraire : le texte commémore les 26 ans du massacre d'Eldorado dos Carajás, au Brésil, et dénonce la criminalisation, l'oppression et la répressi",
+    "keyword": "food sovereignty, agroecology, agrarian reform, family farming"
   },
   {
     "id": "db3c57d0",
@@ -10054,13 +10053,21 @@
     "type": "document",
     "title": "LVC-EN-Brochure-2021-03F.pdf",
     "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2021/12/LVC-EN-Brochure-2021-03F.pdf",
+    "author": [
+      {
+        "given": "La Via",
+        "family": "Campesina"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
           2021
         ]
       ]
-    }
+    },
+    "abstract": "Ce document de présentation institutionnelle décrit La Via Campesina, mouvement international fondé en 1993 lors d'une rencontre à Mons, en Belgique, qui rassemble des millions de paysans, travailleurs sans terre, peuples autochtones, pasteurs, pêcheurs, ouvriers agricoles migrants, petits et moyens producteurs, femmes rurales et jeunes paysans. Une note précise que la définition des « paysans » r",
+    "keyword": "food sovereignty, agrarian reform, agroecology, peasant agriculture, family farming"
   },
   {
     "id": "b154e990",
@@ -10184,7 +10191,9 @@
           2021
         ]
       ]
-    }
+    },
+    "abstract": "Ce texte est la déclaration officielle publiée par La Via Campesina à l'occasion des vingt-cinq ans de ses luttes collectives pour la souveraineté alimentaire. Il se présente comme un manifeste : la souveraineté alimentaire y est définie d'emblée comme une « philosophie de vie », une vision du futur commun qui organise la vie quotidienne et la coexistence avec la Terre mère, héritée d'ancêtres qui",
+    "keyword": "food sovereignty, agrarian reform, collective ownership, agroecology"
   },
   {
     "id": "e1721583",
@@ -10197,7 +10206,9 @@
           2021
         ]
       ]
-    }
+    },
+    "abstract": "Ce texte est la déclaration officielle publiée par La Via Campesina pour marquer les vingt-cinq ans de ses luttes collectives pour la souveraineté alimentaire. Il se présente comme un manifeste : la souveraineté alimentaire y est définie d'emblée comme une « philosophie de vie », une vision du futur commun et un ensemble de principes pour organiser la vie quotidienne et la coexistence avec la Terr",
+    "keyword": "food sovereignty, agrarian reform, collective ownership, agroecology"
   },
   {
     "id": "1958fc06",
@@ -10311,7 +10322,9 @@
           2021
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est la Déclaration du Forum pour la souveraineté alimentaire, dite Déclaration de Nyéléni, dans sa version finale éditée du 27 mars 2007. Elle émane de plus de 500 représentant·es venu·es de plus de 80 pays, issu·es d'organisations de paysan·nes et d'agriculteurs familiaux, de pêcheurs artisanaux, de peuples autochtones, de sans-terre, de travailleur·ses ruraux, de migrant·es, de paste",
+    "keyword": "food sovereignty, agrarian reform"
   },
   {
     "id": "e8be8509",
@@ -10324,25 +10337,9 @@
           2021
         ]
       ]
-    }
-  },
-  {
-    "id": "b4bbf636",
-    "type": "document",
-    "title": "Peasant-and-Popular-Feminism-Publication-LVC-2021-EN.pdf",
-    "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2021/06/Peasant-and-Popular-Feminism-Publication-LVC-2021-EN.pdf",
-    "author": [
-      {
-        "literal": "Peasant-and-"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          2021
-        ]
-      ]
-    }
+    },
+    "abstract": "Ce texte est la déclaration de La Via Campesina adoptée à Rome du 11 au 17 novembre 1996, en marge du Sommet mondial de l'alimentation de la FAO dont le mouvement dit avoir été exclu. Intitulée « Le droit de produire et l'accès à la terre » et sous-titrée « Souveraineté alimentaire : un avenir sans faim », elle constitue l'un des textes fondateurs de la notion de souveraineté alimentaire. La Via C",
+    "keyword": "food sovereignty, agrarian reform"
   },
   {
     "id": "5ab070fc",
@@ -12610,7 +12607,9 @@
           2017
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le dossier de presse en anglais de la VIIe Conférence internationale de La Via Campesina, organisée du 16 au 24 juillet 2017 à Derio, en Biscaye, au Pays basque. Le texte extrait est tronqué : il couvre le sommaire et les premières pages de présentation, jusqu'à la chronologie des conférences internationales. Le sommaire annonce toutefois d'autres parties non reproduites ici : info",
+    "keyword": "food sovereignty, peasant agriculture, agroecology"
   },
   {
     "id": "800beb3c",
@@ -13104,13 +13103,21 @@
     "type": "document",
     "title": "EN-paper5.pdf",
     "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2015/12/EN-paper5.pdf",
+    "author": [
+      {
+        "given": "Small Scale",
+        "family": "Sustainable"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
           2015
         ]
       ]
-    }
+    },
+    "abstract": "Cette brochure de La Via Campesina, publiée à Jakarta en décembre 2009 sous le titre « Small Scale Sustainable Farmers Are Cooling Down The Earth », expose la position du mouvement paysan international sur le changement climatique. Son argument central est double : l'agriculture industrielle et le modèle de développement néolibéral sont parmi les principales causes du réchauffement, tandis que l'a",
+    "keyword": "food sovereignty, agrarian reform"
   },
   {
     "id": "75295aaf",
@@ -13278,13 +13285,21 @@
     "type": "document",
     "title": "EN-notebook5.pdf",
     "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2013/06/EN-notebook5.pdf",
+    "author": [
+      {
+        "given": "La Via",
+        "family": "Campesina"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
           2014
         ]
       ]
-    }
+    },
+    "abstract": "Publié en mai 2013 à Jakarta par le secrétariat opérationnel de La Via Campesina, ce rapport rassemble des récits et des analyses des luttes paysannes pour la terre à travers le monde, ainsi que les appels à l'action du mouvement contre l'accaparement des terres et pour la réforme agraire. Placé sous l'exergue « Land is everything for us » de Ndiakhate Fall (CNCR), il se présente comme un simple f",
+    "keyword": "land grabbing, land grabs, agrarian reform, food sovereignty"
   },
   {
     "id": "ad11865f",
@@ -13297,7 +13312,9 @@
           2014
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le sixième « carnet » (Notebook n° 6) de La Via Campesina, publié à Jakarta en juin 2013 pour la VIe Conférence internationale du mouvement. Il est consacré aux semences paysannes, présentées comme un enjeu central de la lutte pour la souveraineté alimentaire. L'extrait disponible comprend les crédits, l'introduction, le sommaire et le début du texte d'ouverture de La Via Campesina",
+    "keyword": "food sovereignty, family farming, subsistence farming, bäuerliche Landwirtschaft"
   },
   {
     "id": "21b4af5f",
@@ -13708,7 +13725,8 @@
     "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2012/04/Monsanto-Publication-EN-Final-Version.pdf",
     "author": [
       {
-        "literal": "Monsanto-"
+        "given": "Combatting",
+        "family": "Monsanto"
       }
     ],
     "issued": {
@@ -13717,7 +13735,9 @@
           2012
         ]
       ]
-    }
+    },
+    "abstract": "Publié en mars 2012 par La Via Campesina, Friends of the Earth International et Combat Monsanto, ce rapport rédigé par Joseph Zacune, avec des contributions de militants du monde entier, dresse un panorama des résistances de terrain contre Monsanto et les autres firmes de biotechnologie qui promeuvent les cultures génétiquement modifiées (OGM). Le texte disponible est tronqué : il comprend le somm",
+    "keyword": "food sovereignty, MST"
   },
   {
     "id": "9495d98c",
@@ -13832,7 +13852,9 @@
           2008
         ]
       ]
-    }
+    },
+    "abstract": "Ce recueil, publié à Jakarta en mai 2009 par le Secrétariat opérationnel international de La Via Campesina, rassemble les documents de fond et de position discutés lors de la Ve Conférence du mouvement, tenue à Maputo, au Mozambique, du 16 au 23 octobre 2008. L'extrait disponible couvre les crédits, la préface, le sommaire et le début de l'analyse du contexte international ; le corps des documents",
+    "keyword": "food sovereignty, agrarian reform"
   },
   {
     "id": "16c17fe6",
@@ -14176,7 +14198,9 @@
           2007
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le rapport de synthèse du Forum pour la souveraineté alimentaire Nyéléni 2007, tenu à Selingué au Mali, dans une « traduction militante » d'un original anglais. Le forum tire son nom de Nyéléni, paysanne malienne devenue légendaire pour avoir nourri les siens, figure qui incarne la souveraineté alimentaire par son travail, son inventivité et son attention aux autres. Le texte parle",
+    "keyword": "souveraineté alimentaire, réforme agraire"
   },
   {
     "id": "9da13ea1",
@@ -15160,6 +15184,51 @@
     "keyword": "communs fonciers, propriété d'usage, droit coutumier, foncier coutumier, terres collectives, propriété collective, pluralisme juridique, régimes de propriété, accès à la terre, libération des terres, décolonisation, usufruit, biens communs, terres communales, mouvements autochtones"
   },
   {
+    "id": "0f2af602",
+    "type": "document",
+    "title": "Le tailleur et l'ambiguïté de ses modèles: une illustration historique de la réduction contre nature des communs alpins ancestraux au gabarit de la tradition juridique romaniste",
+    "URL": "https://hal.science/hal-03558774/document",
+    "author": [
+      {
+        "given": "Bruno",
+        "family": "Berthier"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive_location": "hal-03558774",
+    "abstract": "Ce document est une communication de l'historien du droit Bruno Berthier, présentée aux Secondes Rencontres internationales Roger Decottignies, organisées en avril 2019 à Dakar par la Faculté de droit de l'Université Savoie Mont Blanc et la Faculté des sciences juridiques et politiques de l'Université Cheikh Anta Diop, sur le thème du « tailleur » et de ses modèles dans une approche croisée France",
+    "keyword": "communs fonciers, communaux"
+  },
+  {
+    "id": "17491f6d",
+    "type": "document",
+    "title": "Habitat et devenir des communs fonciers",
+    "URL": "https://hal.science/hal-04467920/document",
+    "author": [
+      {
+        "given": "Claire Simonneau, Bérénice Bon, Eric Denis, Stéphanie Leyronas, Issa",
+        "family": "Sory"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "ISBN": "9782379020209",
+    "archive_location": "hal-04467920",
+    "abstract": "Le document est le chapitre « Habitat et devenir des communs fonciers », signé par Claire Simonneau, Bérénice Bon, Eric Denis, Stéphanie Leyronas et Issa Sory, publié en 2023 dans l'ouvrage collectif « L'Afrique en communs. Tensions, mutations, perspectives », dirigé par Stéphanie Leyronas, Benjamin Coriat et Kako Nubukpo (pages 77 à 105). Le livre est coédité par l'Agence française de développeme",
+    "keyword": "communs fonciers"
+  },
+  {
     "id": "31db543c",
     "type": "document",
     "title": "Communs fonciers : 200 ans de déni d'État",
@@ -15204,6 +15273,48 @@
     "keyword": "communs fonciers, terre et ressources naturelles, accès à la terre, propriété exclusive (en critique), marchandisation, gestion collective, règles locales, tenure collective, arrangements fonciers, usages multiples, agriculture, paysannerie, pâturages, gouvernance collective, organisations sociales, foncier, ressources naturelles partagées, développement économique, durabilité, sécurité alimentaire, paix sociale, résilience, flexibilité, Afrique subsaharienne, communs africains, foncier coutumier (implicite), agroécologie (implicite, ressources naturelles extensives)"
   },
   {
+    "id": "5d79cac8",
+    "type": "document",
+    "title": "Les régimes de domanialité foncière dans le monde de l'Antiquité à nos jours: une proposition d'architecture juridique",
+    "URL": "https://shs.hal.science/halshs-03836767/document",
+    "author": [
+      {
+        "given": "Gérard",
+        "family": "Chouquer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive_location": "halshs-03836767",
+    "abstract": "Ce document est l'introduction d'un ouvrage de Gérard Chouquer, directeur de recherches honoraire au CNRS et membre de l'Académie d'Agriculture de France, intitulé « Les régimes de domanialité foncière dans le monde de l'Antiquité à nos jours : une proposition d'architecture juridique » (2022, déposé sur HAL). L'auteur y retrace le cheminement intellectuel qui l'a conduit à proposer une classifica"
+  },
+  {
+    "id": "f069fd66",
+    "type": "document",
+    "title": "Pour une écologisation du droit du développement durable",
+    "URL": "https://hal.science/hal-03917067/document",
+    "author": [
+      {
+        "given": "Florence",
+        "family": "Brunois-Pasina"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive_location": "hal-03917067",
+    "abstract": "Ce texte de l'anthropologue Florence Brunois (Brunois-Pasina), publié dans le volume thématique du programme européen APFT « Les Peuples des Forêts Tropicales Aujourd'hui » (Bruxelles, APFT-ULB, sous la direction de S. Bahuchet, rapport thématique RT 24 consacré aux domaines juridiques), plaide pour une « écologisation » du droit du développement durable. Seules les premières pages sont disponible"
+  },
+  {
     "id": "cd72524b",
     "type": "document",
     "title": "hal_hal-01864386v1.pdf",
@@ -15245,6 +15356,49 @@
     "archive_location": "hal-03913494v1",
     "abstract": "Ce texte juridique de Jean-François Joye et Adrienne Le Roy porte sur les sections de commune en France, définies comme des « communs fonciers » — propriétés collectives ancestrales constituant une alternative historique au droit de propriété individuel. Les sections préexistent aux communes et ont permis pendant des siècles aux communautés villageoises de subsister via l'usage de terres approprié",
     "keyword": "communs fonciers, propriétés collectives, biens communaux, communaux, propriété d'usage, droits d'usage, jouissance collective, terres agricoles, terres collectives, souveraineté alimentaire, alimentation durable, relocalisation des systèmes alimentaires, communautés villageoises, collectif d'habitants, paysannerie, agriculture, accès à la terre, marché foncier, spéculation foncière, gestion prudente des terres"
+  },
+  {
+    "id": "236b68bc",
+    "type": "document",
+    "title": "Communs en conflit au Mexique. Reconfigurations des ressources de l'espace rural et de leur gouvernance dans un contexte néolibéral",
+    "URL": "https://hal.science/hal-04808527/document",
+    "author": [
+      {
+        "given": "Kelly",
+        "family": "Redouté"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive_location": "hal-04808527",
+    "abstract": "Ce document est un rapport de recherche de Kelly Redouté, doctorante à l'EHESS (UMR 8504 Géographie-cités, associée à l'UMR 268 SENS), intitulé « Communs en conflit au Mexique. Reconfigurations des ressources de l'espace rural et de leur gouvernance dans un contexte néolibéral ». Réalisée en 2023 et publiée en 2024 dans la collection Recherche du Comité technique « Foncier & développement » (CTFD)",
+    "keyword": "réforme agraire, ejidos"
+  },
+  {
+    "id": "4a4143db",
+    "type": "document",
+    "title": "Extensions de l'habitat: flexibilité urbaine et fabrications d'espaces communs",
+    "URL": "https://dumas.ccsd.cnrs.fr/dumas-01922916/document",
+    "author": [
+      {
+        "given": "Arianna",
+        "family": "Ceccato"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive_location": "dumas-01922916v1",
+    "abstract": "Ce mémoire de Master 2 Recherche en design (spécialité Design Arts Médias, UFR d'Arts plastiques et sciences de l'art, Université Paris 1 Panthéon-Sorbonne, 2017-2018), signé Arianna Ceccato et déposé sur HAL, s'intitule « Extensions de l'habitat : flexibilité urbaine et fabrications d'espaces communs ». Le texte extrait couvre la page de garde, les remerciements, le résumé, la table des matières "
   },
   {
     "id": "7ac00ce9",
@@ -15393,6 +15547,28 @@
     "keyword": "paysannerie, résilience, accès aux ressources naturelles, accès à la terre, gestion communautaire, conflits fonciers, agriculture familiale, femmes, jeunes, ressources naturelles, terres, parcelles, transhumance, foncier coutumier, mécanismes de gestion des conflits, réforme agraire, éleveurs, agriculteurs, pêcheurs, communautés paysannes"
   },
   {
+    "id": "250ad5aa",
+    "type": "document",
+    "title": "(In)Sécurités foncières en Afrique. Débat global et enjeux locaux",
+    "URL": "https://sciencespo.hal.science/hal-01024407/document",
+    "author": [
+      {
+        "given": "Sandrine",
+        "family": "Perrot"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "archive_location": "hal-01024407",
+    "abstract": "Ce texte est l'introduction, signée par Sandrine Perrot (Sciences Po, CERI), d'un dossier consacré aux « (In)Sécurités foncières en Afrique ». L'en-tête porte la date de juin 2001, mais le texte évoque la chute du président Moubarak et cite des travaux de 2010, ce qui laisse penser à une coquille. Court et dense, il pose le cadre d'ensemble du dossier et en présente les contributions.\n\nLe point de",
+    "keyword": "accès à la terre, agriculture vivrière, land rights"
+  },
+  {
     "id": "30d6f9c9",
     "type": "document",
     "title": "Un mode de garde écologiquement correct: le chien de protection",
@@ -15482,6 +15658,28 @@
     "keyword": "peasantry, farmers, small farmers, subsistence farming, agriculture, rural households, agricultural economy"
   },
   {
+    "id": "9dc7bfcd",
+    "type": "document",
+    "title": "Lluis To Figueras. - Familia i hereu a la Catalunya Nord-Oriental (segles X-XII). [Préface de Pierre Bonnassie]. Barcelone, Publ. Abadia de Montserrat, 1997 (Biblioteca Abat Oliba, 185)",
+    "URL": "https://shs.hal.science/halshs-01333260/document",
+    "author": [
+      {
+        "given": "Martin",
+        "family": "Aurell"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive_location": "halshs-01333260",
+    "abstract": "Ce document est un compte rendu critique, signé par Martin Aurell et paru dans les Cahiers de civilisation médiévale (2000), de la thèse de Lluís To Figueras, Familia i hereu a la Catalunya Nord-Oriental (segles X-XII), préfacée par Pierre Bonnassie et publiée en 1997 aux Publications de l'Abbaye de Montserrat. Le fichier contient aussi la fin d'une recension consacrée à l'Église anglaise et le dé",
+    "keyword": "paysannerie"
+  },
+  {
     "id": "92e188ba",
     "type": "document",
     "title": "Les collectifs de néo-paysans, de la contestation à la fabrication des paysages, détection des méthodes d'actions: expériences personnelles et bricolages",
@@ -15502,6 +15700,29 @@
     "archive_location": "dumas-04112458v1",
     "abstract": "Ce mémoire de recherche en paysage (Louis Camus, 2023) analyse comment les collectifs de néo-paysans — des personnes installées en groupe à la campagne pour pratiquer une agriculture autonome et émancipatrice — façonnent les paysages par des méthodes d'action alternantes au modèle capitaliste. L'auteur inscrit ce phénomène dans une généalogie longue : après deux siècles de destruction de la paysan",
     "keyword": "paysannerie, néo-paysans, paysans libres, collectifs d'habitants, collectif, autonomie, autonomie territoriale, agroécologie, agriculture vivrière, organisation horizontale, habitat groupé, libération des terres, rupture avec le système, agriculture familiale, agriculture paysanne"
+  },
+  {
+    "id": "4f785d36",
+    "type": "document",
+    "title": "Retrouver les paysans",
+    "URL": "https://hal.science/hal-03051269/document",
+    "author": [
+      {
+        "given": "Pierre Casado, Frédéric",
+        "family": "Rousseau"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "ISBN": "9782367812397",
+    "archive_location": "hal-03051269",
+    "abstract": "Ce document est un volume collectif d'histoire, « Retrouver les paysans », dirigé par Pierre Casado et Frédéric Rousseau et publié en 2017 aux Presses universitaires de la Méditerranée dans la collection « Histoire et sociétés », déposé sur l'archive ouverte HAL sous licence CC BY-NC-ND 4.0. Il s'agit de Mélanges offerts à l'historien Élie Pélaquier, issus d'une journée d'étude organisée en son ho",
+    "keyword": "paysannerie"
   },
   {
     "id": "88044fce",
@@ -16316,13 +16537,14 @@
     "keyword": "agua, semillas, tierras, despojo, accaparement, accaparement des terres, campesinos, agricultura, privatización, propiedad privada, patentes, enclosure, comida ultraprocesada, monopolio"
   },
   {
-    "id": "eb38f50a",
+    "id": "a07c11b5",
     "type": "document",
-    "title": "List-of-issues-CESCR-Uganda.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2026/11/List-of-issues-CESCR-Uganda.pdf",
+    "title": "The Mortgaged Loaf",
+    "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/11/Download-the-Full-version_The-Mortgaged-Loaf.pdf",
     "author": [
       {
-        "literal": "List"
+        "given": "Dr Fouad Abu",
+        "family": "Saif"
       }
     ],
     "issued": {
@@ -16331,7 +16553,67 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "« The Mortgaged Loaf » (« Le pain hypothéqué ») est un essai analytique daté de septembre 2026, signé par Fuad Abu Saif, chercheur palestinien en économie politique de l'alimentation et du climat et directeur régional fondateur de l'Arab Institute for Land and Climate, à Ramallah. Il est publié à l'occasion de la Journée internationale d'action pour la souveraineté alimentaire des peuples du 16 oc",
+    "keyword": "food sovereignty"
+  },
+  {
+    "id": "a3529546",
+    "type": "document",
+    "title": "Karnataka_Sugarcane_Crisis_Fact-Sheet.pdf",
+    "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/11/Karnataka_Sugarcane_Crisis_Fact-Sheet.pdf",
+    "author": [
+      {
+        "literal": "python-docx"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "Ce document en anglais est une fiche d’information détaillée sur la crise de la canne à sucre dans l’État indien du Karnataka. Il décrit le mécanisme du « Fair and Remunerative Price » (FRP, prix plancher fixé par le gouvernement de l’Union), les retenues pour la récolte et le transport, l’économie des sous-produits des sucreries, la politique commerciale, la formule de partage des revenus 70:30 d"
+  },
+  {
+    "id": "8689e793",
+    "type": "document",
+    "title": "Colombian-Peace-Agreement-English-Translation.pdf",
+    "URL": "https://viacampesina.org/en/wp-content/uploads/sites/2/2026/11/Colombian-Peace-Agreement-English-Translation.pdf",
+    "author": [
+      {
+        "literal": "Colombian-"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "abstract": "Ce document est la traduction anglaise de l'Accord final pour mettre fin au conflit armé et construire une paix stable et durable, conclu entre le gouvernement colombien du président Juan Manuel Santos et les Forces armées révolutionnaires de Colombie – Armée du peuple (FARC-EP). Le texte disponible se limite au préambule, le reste étant tronqué.\n\nLe préambule retrace la genèse du processus. Des d"
+  },
+  {
+    "id": "eb38f50a",
+    "type": "document",
+    "title": "List-of-issues-CESCR-Uganda.pdf",
+    "URL": "https://www.fian.org/wp-content/uploads/2026/11/List-of-issues-CESCR-Uganda.pdf",
+    "author": [
+      {
+        "literal": "Shafic"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "abstract": "Ce document, daté de novembre 2026, est une contribution de la société civile proposant une « liste de points » (list of issues) que le Comité des droits économiques, sociaux et culturels des Nations unies (CESCR) devrait adresser au gouvernement ougandais lors de l'examen du deuxième rapport périodique du pays. Il est anonyme dans l'extrait disponible, qui est tronqué au milieu de la partie consa",
+    "keyword": "land grabbing"
   },
   {
     "id": "4e95c6c9",
@@ -16341,10 +16623,12 @@
     "issued": {
       "date-parts": [
         [
-          2026
+          2018
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le résumé exécutif du rapport « Democracy Not For Sale: The Struggle for Food Sovereignty in the Age of Austerity in Greece », publié en novembre 2018 par le Transnational Institute, FIAN International et Agroecopolis. Il est issu d'une recherche collective menée entre octobre 2017 et septembre 2018, fondée sur du terrain, des entretiens dans toute la Grèce (y compris avec de hauts",
+    "keyword": "food sovereignty"
   },
   {
     "id": "e624b425",
@@ -16354,10 +16638,12 @@
     "issued": {
       "date-parts": [
         [
-          2026
+          2018
         ]
       ]
-    }
+    },
+    "abstract": "Ce document en anglais est le rapport « Democracy Not For Sale: The Struggle for Food Sovereignty in the Age of Austerity in Greece », publié en novembre 2018 par le Transnational Institute (TNI), FIAN International et Agroecopolis. Il résulte d’une recherche collective menée entre octobre 2017 et septembre 2018 par Stephan Backes, Jenny Gkiougki, Sylvia Kay, Charalampos Konstantinidis, Emily Matt",
+    "keyword": "food sovereignty"
   },
   {
     "id": "12331bfc",
@@ -16376,7 +16662,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est la version espagnole d'un article d'introduction publié dans un « Observatorio » (une note éditoriale renvoie à un second article, « Mesa redonda: Alimentación, poder y la política de sostener la vida »). Intitulé « Les aliments ne sont jamais seulement des aliments : droits, résistance et survie à Gaza et au Liban », il s'appuie sur deux témoignages : celui d'Ahmad Surani, cofonda",
+    "keyword": "soberanía alimentaria, agricultura urbana"
   },
   {
     "id": "7335d14a",
@@ -16395,20 +16683,29 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce texte, présenté comme l'article d'ouverture d'une publication de type « Watch » (une note éditoriale renvoie à un second article intitulé « Food, Power, and the Politics of Sustaining Life »), rassemble deux témoignages venus de territoires en guerre : celui d'Ahmad Surani, cofondateur et coordinateur général de la Gaza Urban and Peri-urban Agriculture Platform (GUPAP), et celui de Zeinab, memb",
+    "keyword": "food sovereignty"
   },
   {
     "id": "de6589e1",
     "type": "document",
-    "title": "EN-SOFI-white-Report.pdf",
+    "title": " [EN] SOFI white Report",
     "URL": "https://www.fian.org/wp-content/uploads/2026/10/EN-SOFI-white-Report.pdf",
+    "author": [
+      {
+        "literal": "Amanda"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce « livre blanc » propose une lecture critique du rapport SOFI 2026 (L'état de la sécurité alimentaire et de la nutrition dans le monde), publication annuelle phare de la FAO, du FIDA, de l'UNICEF, du PAM et de l'OMS, parue en juillet 2026. Les auteurs, qui ne se nomment pas dans l'extrait disponible, partent du constat que ce rapport oriente les mandats des institutions multilatérales, les polit",
+    "keyword": "agroecology, food sovereignty, land grabs"
   },
   {
     "id": "14e0c2aa",
@@ -16426,7 +16723,10 @@
           2026
         ]
       ]
-    }
+    },
+    "ISBN": "1625272731",
+    "abstract": "« Dismantling Oppression, Growing Self-Determination. A Popular Manual for Gender Justice and Food Sovereignty » est un manuel d'éducation populaire publié en juin 2026 par FIAN International. Il a été produit par les groupes de travail « Femmes et diversités de genre » du Mécanisme de la société civile et des peuples autochtones (CSIPM) et du Comité international de planification pour la souverai",
+    "keyword": "food sovereignty, peasant feminism"
   },
   {
     "id": "953902d2",
@@ -16463,7 +16763,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est l'édition 2026 du Right to Food and Nutrition Watch, publication phare du Global Network for the Right to Food and Nutrition, coordonnée par FIAN International avec Brot für die Welt et HEKS/EPER. Le texte extrait est tronqué : il ne couvre que les pages de crédits, la liste des organisations membres du réseau, le sommaire, le prologue du comité éditorial et l'ouverture d'un premie",
+    "keyword": "food sovereignty, accaparement, accaparement des terres, land grabbing, land rights, agroecology"
   },
   {
     "id": "7cd3cb4b",
@@ -16482,20 +16784,30 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Le texte extrait correspond aux premières pages de l'édition 2026 en espagnol de l'Observatorio del Derecho a la Alimentación y a la Nutrición (The Watch), publication phare de la Red Mundial por el Derecho a la Alimentación y a la Nutrición, datée d'octobre 2026. L'extrait s'arrête au début du prologue : il comprend l'ours (comité éditorial, équipe de l'observatoire, traduction, conception), la l",
+    "keyword": "soberanía alimentaria, poder popular, accaparement, accaparement des terres, land grabbing, land rights, agroecology, food sovereignty"
   },
   {
     "id": "5ce178c6",
     "type": "document",
     "title": "FIAN-International-Strategic-Plan-2024-2030_fin.pdf",
     "URL": "https://www.fian.org/wp-content/uploads/2026/09/FIAN-International-Strategic-Plan-2024-2030_fin.pdf",
+    "author": [
+      {
+        "given": "Yifang",
+        "family": "Slot-Tang"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
-          2026
+          2024
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le plan stratégique 2024-2030 de FIAN International, rédigé en anglais. L’extrait disponible couvre la vision de l’organisation et ses quatre piliers, le diagnostic des défis pour le droit à l’alimentation et à la nutrition, ainsi que le début de la première des six « luttes » qui structurent le plan.\n\nLa vision est celle d’un monde libéré de la faim et de la malnutrition, dans leq",
+    "keyword": "food sovereignty, land grabbing, agroecology"
   },
   {
     "id": "7b1d7b69",
@@ -16505,23 +16817,32 @@
     "issued": {
       "date-parts": [
         [
-          2026
+          2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est la version courte du plan stratégique de FIAN International, organisation de défense du droit humain à une alimentation et une nutrition adéquates (RtFN). L'extrait disponible couvre les pages 2 à 6 et le tout début de la page 7 : vision, piliers, méthodes de travail et présentation des premières « luttes » prioritaires.\n\nFIAN y affirme travailler avec ses sections nationales et se",
+    "keyword": "food sovereignty, agroecology, smallholder"
   },
   {
     "id": "ea64f00a",
     "type": "document",
-    "title": "EN-FINAL-REPORT.pdf",
+    "title": "ENGLISH REPORT ",
     "URL": "https://www.fian.org/wp-content/uploads/2026/09/EN-FINAL-REPORT.pdf",
+    "author": [
+      {
+        "literal": "NAMA_Canva"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce rapport du Forum mondial des peuples pêcheurs (World Forum of Fisher Peoples, WFFP), publié en 2026 sous le titre « Industrial Aquaculture: Better Production, Better Nutrition, Better Environment, and Better Life? », examine de manière critique le programme « Blue Transformation » de l'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO). Ce programme promeut l'expansion et",
+    "keyword": "agrarian reform, food sovereignty"
   },
   {
     "id": "b39f19f3",
@@ -16539,7 +16860,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce numéro 65 du bulletin Nyéléni, en français, est consacré à la critique de l'aquaculture industrielle, sous le titre « à contre-courant de l'aquaculture industrielle ». Il rassemble des travaux d'une campagne mondiale lancée par le Forum mondial Nyéléni en 2025. L'extrait disponible couvre l'éditorial, une page sur les écosystèmes avec un encadré, et le début d'un article sur la « révolution » g",
+    "keyword": "souveraineté alimentaire"
   },
   {
     "id": "8a3c9731",
@@ -16557,7 +16880,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce numéro 65 du bulletin Nyéléni, en espagnol, est consacré à la critique de l'aquaculture industrielle. Le bulletin est la voix du mouvement international pour la souveraineté alimentaire issu du Forum de Nyéléni de 2007 ; ce numéro est coordonné par le Groupe ETC, FIAN, GRAIN, TNI et le WFFP. L'extrait couvre l'éditorial, une section sur l'aquaculture responsable, un encadré sur la farine de poi",
+    "keyword": "soberanía alimentaria"
   },
   {
     "id": "42cc6d95",
@@ -16575,12 +16900,14 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce numéro 65 de la lettre Nyéléni (septembre 2026), porte-voix du mouvement international pour la souveraineté alimentaire, est consacré à l'aquaculture industrielle et à la campagne mondiale lancée contre elle par le Forum mondial Nyéléni de 2025. L'éditorial, signé par ETC Group, FIAN, GRAIN, TNI et WFFP, conteste le récit des gouvernements et des entreprises qui présentent l'élevage de poissons",
+    "keyword": "food sovereignty"
   },
   {
     "id": "e6dc3703",
     "type": "document",
-    "title": "Defending-HR-Ecuador.pdf",
+    "title": "portada defensores",
     "URL": "https://www.fian.org/wp-content/uploads/2026/08/Defending-HR-Ecuador.pdf",
     "author": [
       {
@@ -16593,7 +16920,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document en anglais présente les résultats d’un diagnostic participatif mené en 2024 par Pastoral Social Cáritas Ecuador et FIAN Ecuador sur la situation des défenseurs et défenseuses des droits humains en Équateur. Le texte disponible va jusqu’à la page 7 et s’interrompt ensuite.\n\nIl décrit d’abord le contexte. En Équateur, la défense des droits humains, des droits collectifs, des droits paysa",
+    "keyword": "land grabbing, buen vivir"
   },
   {
     "id": "d42d7a15",
@@ -16602,7 +16931,8 @@
     "URL": "https://www.fian.org/wp-content/uploads/2026/08/Liste-des-questions-au-gouvernement-burkinabe.pdf",
     "author": [
       {
-        "literal": "Liste"
+        "given": "SILGA",
+        "family": "Omer"
       }
     ],
     "issued": {
@@ -16611,20 +16941,28 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est une liste de questions destinée au Comité des droits économiques, sociaux et culturels des Nations unies (Comité DESC), dans le cadre de l'examen du rapport périodique du Burkina Faso (référencé E/C.12/BFA/2). Il fait le suivi des recommandations adressées à l'État burkinabè lors de l'examen de son rapport initial (E/C.12/BFA/CO/1) et propose, pour chacune, les questions que le Com"
   },
   {
     "id": "276c7541",
     "type": "document",
     "title": "FIAN-Uganda-UPR-Parallel-Report-Uganda.pdf",
     "URL": "https://www.fian.org/wp-content/uploads/2026/07/FIAN-Uganda-UPR-Parallel-Report-Uganda.pdf",
+    "author": [
+      {
+        "literal": "Acidri"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est un rapport parallèle soumis par FIAN Uganda, avec le Secrétariat international de FIAN, au quatrième cycle de l'Examen périodique universel (EPU) de l'Ouganda devant le Conseil des droits de l'homme. Il porte sur la situation des communautés de pêche artisanale, et plus précisément sur les pêcheurs et travailleuses de la filière du « silverfish » (Mukene) du lac Victoria, aujourd'h",
+    "keyword": "smallholder"
   },
   {
     "id": "222b7a7f",
@@ -16642,7 +16980,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le rapport annuel 2025 de FIAN International, organisation internationale de défense du droit à l'alimentation et à la nutrition basée à Heidelberg. L'extrait disponible est tronqué : il couvre le sommaire, l'avant-propos, la présentation de l'organisation, de son conseil et de son équipe, puis le début de la section « What we do » qui expose les grandes luttes prioritaires. Le res",
+    "keyword": "food sovereignty, agrarian reform, agroecology"
   },
   {
     "id": "9cdafdf8",
@@ -16660,7 +17000,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est la version espagnole d'une note d'information (« briefing ») consacrée aux communautés de pêche artisanale et à la gouvernance communautaire des biens communs marins et côtiers, illustrée par le cas des communautés du golfe de Fonseca, au sud du Honduras. Il vise à rendre visible une dimension de la Déclaration des Nations unies sur les droits des paysans et des autres personnes tr",
+    "keyword": "bienes comunes, soberanía alimentaria"
   },
   {
     "id": "6d51799a",
@@ -16678,7 +17020,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est une note d'information (« Briefing ») consacrée aux communautés de pêche artisanale et à la gouvernance communautaire des ressources marines et côtières, à partir du cas des communautés du golfe de Fonseca, au sud du Honduras. Il s'inscrit dans la promotion de la Déclaration des Nations unies sur les droits des paysans et des autres personnes travaillant dans les zones rurales (UND",
+    "keyword": "food sovereignty, customary tenure"
   },
   {
     "id": "968153fd",
@@ -16693,10 +17037,12 @@
     "issued": {
       "date-parts": [
         [
-          2026
+          2024
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le numéro 56 (juin 2024) de la lettre d'information Nyéléni, voix du mouvement international pour la souveraineté alimentaire, dont le numéro est consacré à l'accaparement « vert » et « bleu » (green and blue grabbing). L'éditorial est signé par Friends of the Earth International, ETC Group et le Transnational Institute. L'extrait disponible est tronqué après le début de la troisiè",
+    "keyword": "food sovereignty"
   },
   {
     "id": "6992ed30",
@@ -16727,7 +17073,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le numéro 63 du bulletin Nyéléni, publication du mouvement pour la souveraineté alimentaire, consacré à la refonte du commerce mondial dans un contexte de tensions géopolitiques. L'extrait disponible comprend l'éditorial, signé par Focus on the Global South et La Via Campesina, un premier article de fond et un encadré.\n\nL'éditorial soutient que le système multilatéral né après la S",
+    "keyword": "souveraineté alimentaire"
   },
   {
     "id": "c33fa1b2",
@@ -16745,7 +17093,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le numéro 63 du bulletin Nyéléni, en version espagnole, consacré au commerce mondial en période de tensions géopolitiques. L'éditorial, signé par Focus on the Global South et La Via Campesina, part d'un constat : un groupe de nations riches, emmené par les États-Unis, a détourné le système multilatéral né après la Seconde Guerre mondiale et impose désormais des décisions unilatéral",
+    "keyword": "soberanía alimentaria"
   },
   {
     "id": "5df9e663",
@@ -16763,7 +17113,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le numéro 63 (avril 2026) de la Nyéléni Newsletter, bulletin du mouvement international pour la souveraineté alimentaire, en version anglaise. Le texte disponible, tronqué, comprend l'éditorial signé par Focus on the Global South et La Via Campesina, le début d'un article de fond sur la démolition de l'ordre mondial d'après-guerre par les États-Unis, et un encadré sur un cadre mond",
+    "keyword": "food sovereignty"
   },
   {
     "id": "b402aeb8",
@@ -16781,7 +17133,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est la synthèse d'une étude intitulée « Seeing Everything from Nowhere », issue d'une collaboration de recherche entre IT for Change et FIAN. Elle examine de manière critique le cadre de gouvernance des données de l'Organisation des Nations unies pour l'alimentation et l'agriculture (FAO) et ses principales initiatives numériques, du point de vue des droits humains et de l'intérêt publ",
+    "keyword": "food sovereignty"
   },
   {
     "id": "3949fcb0",
@@ -16800,7 +17154,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce rapport, publié en 2026 par IT for Change sous licence CC BY-SA 4.0, s'intitule « Seeing Everything from Nowhere ». Il s'inscrit dans le projet « Centering Equity and Justice in Global Data Governance », mené avec FIAN International et soutenu par la Fair Green and Global Alliance et le Centre for Global Digital Justice. Le projet vise à formuler des principes de justice des données ancrés dans",
+    "keyword": "food sovereignty"
   },
   {
     "id": "a8254901",
@@ -16813,7 +17169,8 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est une note d'information en espagnol, datée de septembre 2025, coordonnée par FIAN Internacional avec le soutien du bureau de Genève de la Friedrich-Ebert-Stiftung, et nourrie par les contributions du Centre pour le droit international de l'environnement (CIEL), de Franciscans International, du réseau ESCR-Net (Red-DESC) et du Service international pour les droits de l'homme (ISHR). "
   },
   {
     "id": "dd8cd698",
@@ -16826,7 +17183,8 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document de synthèse, publié en mars 2026 par FIAN International avec le soutien du bureau de Genève de la Friedrich-Ebert-Stiftung, plaide pour l'instrument juridiquement contraignant des Nations unies visant à réglementer les activités des sociétés transnationales et autres entreprises, présenté comme un levier structurel de justice environnementale. Il a bénéficié de contributions du CIEL, d"
   },
   {
     "id": "62fedeff",
@@ -16839,7 +17197,8 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est une note d'analyse (briefing paper) publiée en mars 2026 par FIAN International avec le soutien du bureau genevois de la Friedrich-Ebert-Stiftung, et avec des contributions du Center for International Environmental Law (CIEL), de Franciscans International, d'ESCR-Net et de l'International Service for Human Rights (ISHR). Elle porte sur l'instrument juridiquement contraignant des Na"
   },
   {
     "id": "c8c07bb1",
@@ -16852,7 +17211,9 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document de positionnement, daté de février 2026, émane du Groupe de travail sur les terres, les forêts, l’eau et les territoires du Comité international de planification pour la souveraineté alimentaire (CIP). Il a été rédigé en vue de la deuxième Conférence internationale sur la réforme agraire et le développement rural (CIRADR+20), annoncée par la Colombie avec l’appui du Brésil et prévue à ",
+    "keyword": "sans-terre, réforme agraire, souveraineté alimentaire, agroécologie, accaparement"
   },
   {
     "id": "933dbf6f",
@@ -16865,71 +17226,15 @@
           2026
         ]
       ]
-    }
+    },
+    "abstract": "Ce document de position, daté de février 2026, est rédigé par le Groupe de travail sur la terre, les forêts, l'eau et les territoires du Comité international de planification pour la souveraineté alimentaire (CIP). Intitulé « Control popular sobre la tierra, el agua y los territorios: reforma agraria para la alimentación, la vida y la dignidad », il prépare la participation des mouvements sociaux ",
+    "keyword": "bienes comunes, sin tierra, soberanía alimentaria, reforma agraria, agroecología, acaparamiento"
   },
   {
     "id": "cdc8e5cc",
     "type": "document",
     "title": "EN_IPC_ICARRD_PP.pdf",
     "URL": "https://www.fian.org/wp-content/uploads/2026/02/EN_IPC_ICARRD_PP.pdf",
-    "issued": {
-      "date-parts": [
-        [
-          2026
-        ]
-      ]
-    }
-  },
-  {
-    "id": "bec85c28",
-    "type": "document",
-    "title": "Vacancy-Announcement-Communications-Specialist-FIAN-International.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2026/02/Vacancy-Announcement-Communications-Specialist-FIAN-International.pdf",
-    "author": [
-      {
-        "given": "Vacancy Announcement",
-        "family": "Communications"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          2026
-        ]
-      ]
-    }
-  },
-  {
-    "id": "2020c1bf",
-    "type": "document",
-    "title": "SPA_Layout-Environmental-Analysis-of-LBI_3.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2026/01/SPA_Layout-Environmental-Analysis-of-LBI_3.pdf",
-    "issued": {
-      "date-parts": [
-        [
-          2026
-        ]
-      ]
-    }
-  },
-  {
-    "id": "2df78037",
-    "type": "document",
-    "title": "FR_Layout-Environmental-Analysis-of-LBI_4.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2026/01/FR_Layout-Environmental-Analysis-of-LBI_4.pdf",
-    "issued": {
-      "date-parts": [
-        [
-          2026
-        ]
-      ]
-    }
-  },
-  {
-    "id": "5873f4b8",
-    "type": "document",
-    "title": "ENG_Layout-Environmental-Analysis-of-LBI_5.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2026/01/ENG_Layout-Environmental-Analysis-of-LBI_5.pdf",
     "issued": {
       "date-parts": [
         [
@@ -16954,7 +17259,9 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce numéro 62 du bulletin Nyéléni, dans sa version française, rend compte du 3e Forum Global Nyéléni, tenu du 6 au 13 septembre 2025 à Kandy, au Sri Lanka, à l'Institut national de développement coopératif (NICD). L'extrait disponible couvre l'éditorial, un article de présentation du processus Nyéléni et l'amorce d'un témoignage sri-lankais ; le texte s'interrompt au début de la page 3.\n\nL'éditoria",
+    "keyword": "souveraineté alimentaire, agroécologie, accaparement, accaparement des terres"
   },
   {
     "id": "be945e68",
@@ -16972,7 +17279,9 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce numéro 62 du boletín Nyéléni, dans sa version espagnole, est consacré au 3e Forum Global Nyéléni, qui s'est tenu du 6 au 13 septembre 2025 à Kandy, au Sri Lanka, dans le complexe de l'Institut national de développement coopératif. L'extrait disponible comprend l'éditorial, un article de synthèse sur le processus Nyéléni et le tout début d'un témoignage sri-lankais, interrompu en page 3.\n\nL'édit",
+    "keyword": "soberanía alimentaria, reforma agraria, agroecología, acaparamiento de tierras, acaparamiento"
   },
   {
     "id": "c9142931",
@@ -16990,12 +17299,14 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le numéro 62 (décembre 2025) de la lettre d'information Nyéléni, consacré au troisième Forum mondial Nyéléni, qui s'est tenu du 6 au 13 septembre 2025 à Kandy, au Sri Lanka. L'éditorial est signé par le Comité international de planification pour la souveraineté alimentaire (IPC) et le Transnational Institute (TNI). L'extrait disponible est tronqué au milieu de la troisième page.\n\nL",
+    "keyword": "food sovereignty, agrarian reform, agroecology"
   },
   {
     "id": "c2fb7eb0",
     "type": "document",
-    "title": "Rural-women-care-and-agrochemicals-1.pdf",
+    "title": "brief ingles.indd",
     "URL": "https://www.fian.org/wp-content/uploads/2025/12/Rural-women-care-and-agrochemicals-1.pdf",
     "author": [
       {
@@ -17008,12 +17319,14 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce document, intitulé « Rural women care and agrochemicals », est une publication en anglais consacrée aux effets des agrochimiques sur les femmes rurales et sur le travail de soin lié à l'alimentation. L'extrait transmis correspond à l'introduction générale et à une section « Agrochemicals and care », avant la présentation d'expériences de communautés paysannes et de pêcheurs (en Équateur notamme",
+    "keyword": "food sovereignty, agroecology"
   },
   {
     "id": "e4299d1e",
     "type": "document",
-    "title": "mujeres-cuidado-y-agrotoxicos-1.pdf",
+    "title": "brief es.indd",
     "URL": "https://www.fian.org/wp-content/uploads/2025/12/mujeres-cuidado-y-agrotoxicos-1.pdf",
     "issued": {
       "date-parts": [
@@ -17021,7 +17334,9 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce texte en espagnol, intitulé d’après son fichier « Mujeres, cuidado y agrotóxicos », est une note de plaidoyer qui croise trois questions : les effets des agrotoxiques (pesticides et engrais de synthèse), le travail de soin alimentaire assuré par les femmes rurales et les résistances agroécologiques. L’extrait disponible couvre les quatre premières pages et s’appuie sur des rapports des rapporte",
+    "keyword": "bienes comunes, soberanía alimentaria, agroecología"
   },
   {
     "id": "86d3086a",
@@ -17071,7 +17386,9 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "« Rising Tides, Shrinking Coasts, and Sinking Rights: Climate Crisis and the Struggles of Fisher Peoples » est un rapport conjoint du Forum mondial des peuples pêcheurs (World Forum of Fisher Peoples, WFFP) et de FIAN International, publié en novembre 2025 avec le soutien de Grassroots International. La recherche a été dirigée par Yifang Tang (FIAN International) et la relecture assurée par Michel",
+    "keyword": "food sovereignty"
   },
   {
     "id": "6b1b7c54",
@@ -17080,7 +17397,8 @@
     "URL": "https://www.fian.org/wp-content/uploads/2025/10/Fakhri_CorpPower_PresUN_20251017_A_80_213-EN-1.pdf",
     "author": [
       {
-        "literal": "Fakhri"
+        "given": "Lucas",
+        "family": "Mansell"
       }
     ],
     "issued": {
@@ -17089,7 +17407,8 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est un rapport présenté à la 80e session de l'Assemblée générale des Nations unies par Michael Fakhri, Rapporteur spécial sur le droit à l'alimentation, transmis par une note du Secrétaire général. Intitulé « Corporate power and human rights in food systems », il examine comment un petit nombre de grandes entreprises a concentré un pouvoir considérable sur les systèmes alimentaires mon"
   },
   {
     "id": "12723048",
@@ -17122,42 +17441,6 @@
     "type": "document",
     "title": "LBI_Environmental-Analysis_FIAN_Oct_2025.pdf",
     "URL": "https://www.fian.org/wp-content/uploads/2025/10/LBI_Environmental-Analysis_FIAN_Oct_2025.pdf",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    }
-  },
-  {
-    "id": "49b066b6",
-    "type": "document",
-    "title": "Letter-UNHLMNCD2025_Final-24_Sep_25_abfinrev2.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2025/09/Letter-UNHLMNCD2025_Final-24_Sep_25_abfinrev2.pdf",
-    "author": [
-      {
-        "literal": "Letter"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    }
-  },
-  {
-    "id": "410d2694",
-    "type": "document",
-    "title": "Letter-UNHLMNCD2025_Final-24_Sep_25_abfinrev1.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2025/09/Letter-UNHLMNCD2025_Final-24_Sep_25_abfinrev1.pdf",
-    "author": [
-      {
-        "literal": "Letter"
-      }
-    ],
     "issued": {
       "date-parts": [
         [
@@ -17203,31 +17486,14 @@
     }
   },
   {
-    "id": "d32c19d9",
-    "type": "document",
-    "title": "Letter-UNHLMNCD2025_Final-24_Sep_25_fin.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2025/09/Letter-UNHLMNCD2025_Final-24_Sep_25_fin.pdf",
-    "author": [
-      {
-        "literal": "Letter"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    }
-  },
-  {
     "id": "dd0037aa",
     "type": "document",
     "title": "Panama_HRC_oral_statement_20250918_89_18842478_47a03dce-5633-4577-84b9-b5773770b50b.pdf",
     "URL": "https://www.fian.org/wp-content/uploads/2025/09/Panama_HRC_oral_statement_20250918_89_18842478_47a03dce-5633-4577-84b9-b5773770b50b.pdf",
     "author": [
       {
-        "literal": "Panama"
+        "given": "Ayushi",
+        "family": "Kalyan"
       }
     ],
     "issued": {
@@ -17236,7 +17502,9 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est une déclaration orale de FIAN International prononcée par Alfonso Simon Raylan, pêcheur panaméen, au nom du Forum mondial des peuples pêcheurs (World Forum of Fisher Peoples) et de FIAN International, lors du dialogue interactif du Conseil des droits de l'homme de l'ONU avec le Groupe de travail sur les droits des paysans et des autres personnes travaillant dans les zones rurales (",
+    "keyword": "food sovereignty, soberanía alimentaria"
   },
   {
     "id": "63a91556",
@@ -17254,7 +17522,9 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "« Los señores de la tierra » (version espagnole de Lords of the Land) est un rapport de FIAN Internacional et Focus on the Global South consacré à la concentration croissante de la propriété et du contrôle de la terre entre les mains d'un petit groupe d'entreprises transnationales et d'acteurs financiers. Il a été élaboré dans le cadre du projet « Organizing Rural Communities and Movements for Acc",
+    "keyword": "acaparamiento, acaparamiento de tierras, agroecología, food sovereignty, reforma agraria, soberanía alimentaria"
   },
   {
     "id": "374d33ef",
@@ -17272,20 +17542,30 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "« Les seigneurs de la terre : propriétaires fonciers transnationaux, inégalités et plaidoyer pour la redistribution » est un rapport de FIAN International et Focus on the Global South, élaboré dans le cadre du projet « Organizing Rural Communities and Movements for Accountability of Financial Actors », mené avec Galaxias-UNICAM SURI (Argentine), MiradaRumiant (MiRu) et La Via Campesina, en collabo",
+    "keyword": "réforme agraire, souveraineté alimentaire, accaparement, accaparement des terres, food sovereignty, agroecología"
   },
   {
     "id": "959506bb",
     "type": "document",
     "title": "v2-Supermarket-watch-bulletin-Sept-2025_final-with-photos.pdf",
     "URL": "https://www.fian.org/wp-content/uploads/2025/09/v2-Supermarket-watch-bulletin-Sept-2025_final-with-photos.pdf",
+    "author": [
+      {
+        "given": "Kartini",
+        "family": "Samon"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est un bulletin de veille sur les supermarchés (« Supermarket watch bulletin », septembre 2025), qui rassemble un éditorial et plusieurs contributions régionales sur l'expansion de la grande distribution et ses effets sur les systèmes alimentaires. L'extrait transmis comprend l'éditorial, un article de FIAN Brésil sur le Programme national d'alimentation scolaire et le début d'un artic",
+    "keyword": "food sovereignty, agrarian reform, peasant agriculture"
   },
   {
     "id": "e54a1274",
@@ -17303,7 +17583,9 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "« Extractivismo y despojo en Senegal: los casos de Koudiadiène, Pambal y Diogo » est un rapport de FIAN International publié à Heidelberg en octobre 2024, ici dans sa version espagnole. Il documente trois cas où des entreprises minières s’emparent des terres de communautés rurales sénégalaises : SEPHOS Sénégal S.A., liée à l’Espagne, à Koudiadiène, Lam-Lam et Pambal, et Grande Côte Operations (GCO",
+    "keyword": "reforma agraria, acaparamiento de tierras, acaparamiento"
   },
   {
     "id": "55b9b512",
@@ -17339,7 +17621,9 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est un extrait du plan stratégique de FIAN International, organisation internationale de défense du droit humain à une alimentation et à une nutrition adéquates (DHANA). Le texte disponible, tronqué, présente la vision de l'organisation, ses quatre piliers, ses méthodes de travail et le début de ses « luttes » prioritaires. Il s'agit d'un texte programmatique et militant, rédigé dans u",
+    "keyword": "souveraineté alimentaire, agroécologie"
   },
   {
     "id": "332246c4",
@@ -17352,7 +17636,9 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est la version courte, en espagnol, du plan stratégique de FIAN International (fichier daté de mars 2025). L'extrait disponible couvre la vision de l'organisation, ses quatre piliers, ses méthodes de travail et le début de la présentation de ses « luttes » prioritaires ; il s'interrompt au milieu de la troisième lutte, au moment où il commence à évoquer la redistribution des ressources",
+    "keyword": "soberanía alimentaria, agroecología"
   },
   {
     "id": "63e7abec",
@@ -17368,26 +17654,14 @@
     }
   },
   {
-    "id": "c54d15f1",
-    "type": "document",
-    "title": "fian_website_Integrity_advisors_20250818_EN_pdf.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2025/08/fian_website_Integrity_advisors_20250818_EN_pdf.pdf",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    }
-  },
-  {
     "id": "dc2d3b41",
     "type": "document",
     "title": "Tchad-Rapport-parallele.pdf",
     "URL": "https://www.fian.org/wp-content/uploads/2025/08/Tchad-Rapport-parallele.pdf",
     "author": [
       {
-        "literal": "Tchad"
+        "given": "ABDERAMANE ALI",
+        "family": "GOSSOUMIAN"
       }
     ],
     "issued": {
@@ -17396,20 +17670,30 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est un rapport parallèle adressé au Comité pour l'élimination de la discrimination à l'égard des femmes (référence CEDAW/C/TCD/5), dans le cadre de l'examen du Tchad. Il est intitulé « Violation des droits des femmes au Tchad : le cas de l'accaparement de la terre à Badila, province du Logone Oriental ». L'organisation auteure, basée à N'Djamena, n'est identifiée que par ses coordonnée",
+    "keyword": "accès à la terre, souveraineté alimentaire, accaparement, accaparement des terres"
   },
   {
     "id": "6b722467",
     "type": "document",
     "title": "FIAN-International-Fact-sheet-Fisheries-case.pdf",
     "URL": "https://www.fian.org/wp-content/uploads/2025/08/FIAN-International-Fact-sheet-Fisheries-case.pdf",
+    "author": [
+      {
+        "given": "Valentin",
+        "family": "Hategekimana"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Cette fiche de cas de FIAN International, rédigée en anglais, documente la situation de quelque 37 000 pêcheurs et pêcheuses artisanaux de sept communautés de pêche du lac Victoria, dans les districts de Mukono, Wakiso et Kalangala, dans la région centrale de l'Ouganda (sites de débarquement de Mpunge, Nangoma, Kiziru, Koome, Kavenyanja, Kinywante et Lutoboka).\n\nEn novembre 2017, le président Yowe",
+    "keyword": "land grabbing"
   },
   {
     "id": "74e0be78",
@@ -17436,7 +17720,8 @@
     "URL": "https://www.fian.org/wp-content/uploads/2025/07/Final_CSO-Statement-to-PaH.pdf",
     "author": [
       {
-        "literal": "Final"
+        "given": "Jan",
+        "family": "Dreier"
       }
     ],
     "issued": {
@@ -17445,34 +17730,19 @@
           2025
         ]
       ]
-    }
-  },
-  {
-    "id": "6701d979",
-    "type": "document",
-    "title": "LordsLand_map4.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2025/07/LordsLand_map4.pdf",
-    "author": [
-      {
-        "literal": "Lords"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    }
+    },
+    "abstract": "Ce texte est la déclaration commune des organisations de la société civile (OSC) à l'issue de la conférence « Policies against Hunger 2025 », organisée à Berlin du 23 au 25 juin 2025 par le ministère allemand de l'Agriculture, de l'Alimentation et de l'Identité régionale. Datée du 3 juillet 2025, elle rassemble des représentant·es de paysan·nes, de peuples autochtones, d'organisations de femmes, d",
+    "keyword": "agrarian reform, land rights, land grabbing, agroecology, food sovereignty"
   },
   {
     "id": "919f5854",
     "type": "document",
-    "title": "Briefing-paper_Climate-land-inequality_designed_final-rev.pdf",
+    "title": "Microsoft Word - Briefing-paper_Climate-land-inequality_designed_final_rev1.docx",
     "URL": "https://www.fian.org/wp-content/uploads/2025/06/Briefing-paper_Climate-land-inequality_designed_final-rev.pdf",
     "author": [
       {
-        "literal": "Briefing-paper"
+        "given": "Philip",
+        "family": "Seufert"
       }
     ],
     "issued": {
@@ -17481,7 +17751,9 @@
           2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est une note d'analyse (briefing paper) rédigée par Philip Seufert et datée de juin 2025. Elle s'appuie sur le rapport « Lords of the Land: Transnational Landowners, Inequality and the Case for Redistribution », publié par FIAN International et Focus on the Global South. Son propos est clair : la question foncière doit être placée au cœur des politiques climatiques, et la réforme agrai",
+    "keyword": "food sovereignty, agrarian reform, land grabbing, land grabs"
   },
   {
     "id": "814cb4ca",
@@ -17496,10 +17768,12 @@
     "issued": {
       "date-parts": [
         [
-          2024
+          2025
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le rapport annuel 2024 de FIAN International, ONG fondée en 1986 et consacrée au droit à l'alimentation et à la nutrition. Le texte extrait couvre le sommaire, l'éditorial, la présentation de l'organisation et de ses équipes, et le début de la section sur ses priorités. Le sommaire annonce des chapitres sur les marchés carbone comme « fausse solution » nuisible aux petits producteu",
+    "keyword": "agroecology, food sovereignty, land grabbing"
   },
   {
     "id": "9f1055f3",
@@ -17514,10 +17788,12 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2024
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le rapport annuel 2023 de FIAN International, organisation fondée en 1986 et présentée comme la première organisation internationale de droits humains à défendre le droit à l'alimentation et à la nutrition. L'extrait disponible couvre le sommaire, l'avant-propos signé par la présidente Priscilla Claeys et la secrétaire générale Sofía Monsalve, la présentation de l'organisation et d",
+    "keyword": "land rights, food sovereignty, agrarian reform, agroecology"
   },
   {
     "id": "23da4080",
@@ -17532,10 +17808,11 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2023
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le rapport annuel 2022 de FIAN International, organisation fondée en 1986 et première ONG internationale de défense des droits humains consacrée au droit à l'alimentation et à la nutrition. Le texte extrait couvre le sommaire, l'éditorial, la présentation de l'organisation et de ses équipes, et le début de la section consacrée à ses priorités.\n\nL'éditorial, signé par la présidente "
   },
   {
     "id": "37bd54df",
@@ -17550,10 +17827,12 @@
     "issued": {
       "date-parts": [
         [
-          2021
+          2022
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le rapport annuel 2021 de FIAN International, organisation de défense du droit humain à l'alimentation et à la nutrition, publié depuis son secrétariat de Heidelberg. L'extrait disponible couvre le sommaire, l'avant-propos, la présentation de l'organisation et de ses équipes, et le début de la partie « What we do » ; il s'interrompt à la page 8, avant les chapitres annoncés sur les",
+    "keyword": "land grabbing, agroecology"
   },
   {
     "id": "99968284",
@@ -17568,10 +17847,13 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2021
         ]
       ]
-    }
+    },
+    "ISBN": "9783943202601",
+    "abstract": "Ce document est le rapport annuel 2020 de FIAN International, organisation basée à Heidelberg qui défend depuis 1986 le droit à l'alimentation et à la nutrition et dit travailler dans plus de cinquante pays. L'extrait disponible, tronqué, couvre la présentation de l'organisation, le sommaire, l'avant-propos de la présidente Alicia Carriqiriborde Avila et de la secrétaire générale Sofía Monsalve, p",
+    "keyword": "food sovereignty, agroecology, family farming"
   },
   {
     "id": "477bd505",
@@ -17581,23 +17863,13 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2020
         ]
       ]
-    }
-  },
-  {
-    "id": "d859707a",
-    "type": "document",
-    "title": "fian-annual-report-light-versionpdf.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2025/06/fian-annual-report-light-versionpdf.pdf",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    }
+    },
+    "ISBN": "9783943202243",
+    "abstract": "Ce document est le rapport annuel 2019 de FIAN International, organisation basée à Heidelberg (Allemagne) qui défend depuis 1986 le droit à l'alimentation et à la nutrition. Le texte disponible est partiel : il couvre la présentation de l'organisation, le sommaire, l'avant-propos signé par la présidente Sarba Khadka et la secrétaire générale Sofía Monsalve, ainsi que les premières pages de la part",
+    "keyword": "agroecology"
   },
   {
     "id": "d66df724",
@@ -17607,10 +17879,13 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2018
         ]
       ]
-    }
+    },
+    "ISBN": "9783943202441",
+    "abstract": "Ce document est le rapport annuel 2017 de FIAN Internacional, publié en espagnol en février 2018. L’extrait disponible comprend la présentation de l’organisation, le sommaire, le message du président de FIAN Internacional, qui n’est pas nommé dans l’extrait, et le début d’un second texte introductif. Malgré son caractère institutionnel, il aborde directement un sujet central pour la veille : la fi",
+    "keyword": "soberanía alimentaria, acaparamiento de tierras, acaparamiento"
   },
   {
     "id": "8ccdc5f7",
@@ -17620,10 +17895,13 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2018
         ]
       ]
-    }
+    },
+    "ISBN": "9783943202243",
+    "abstract": "Ce document est le rapport annuel 2017 de FIAN International, publié en février 2018 à Heidelberg. FIAN, fondée en 1986, se présente comme la première organisation internationale de droits humains consacrée au droit à l’alimentation et à la nutrition. Elle est active dans plus de 50 pays et dispose d’un statut consultatif auprès du Conseil économique et social des Nations Unies. Le texte disponibl",
+    "keyword": "food sovereignty, land grabbing"
   },
   {
     "id": "ec814adb",
@@ -17633,10 +17911,13 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2017
         ]
       ]
-    }
+    },
+    "ISBN": "9783943202243",
+    "abstract": "Ce document est le rapport annuel 2016 de FIAN Internacional, en version espagnole, publié en mars 2017 à Heidelberg. L'extrait disponible est tronqué : il comprend les crédits, la présentation de l'organisation, la table des matières et deux textes d'ouverture. Les chapitres de fond, dont l'un est intitulé « Accès et contrôle sur les ressources naturelles », ne sont connus que par leur titre.\n\nLa",
+    "keyword": "soberanía alimentaria"
   },
   {
     "id": "cd37af79",
@@ -17646,10 +17927,13 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2017
         ]
       ]
-    }
+    },
+    "ISBN": "9783943202243",
+    "abstract": "Ce document est l'ouverture du rapport annuel 2016 de FIAN International, publié en mars 2017 à Heidelberg. Le texte disponible, tronqué, comprend la présentation de l'organisation, la table des matières et deux textes d'introduction ; les chapitres thématiques annoncés, dont un consacré à « l'accès aux ressources naturelles et leur contrôle », ne figurent pas dans l'extrait.\n\nLa présentation rapp",
+    "keyword": "food sovereignty"
   },
   {
     "id": "1f67389c",
@@ -17659,10 +17943,12 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2016
         ]
       ]
-    }
+    },
+    "ISBN": "9783943202311",
+    "abstract": "Ce document est la version espagnole du rapport annuel 2015 de FIAN International, organisation internationale de défense du droit à l'alimentation et à la nutrition, publié en mai 2016. Le texte transmis est tronqué : il comprend la page des remerciements et la liste des bailleurs, le sommaire, la présentation de l'organisation et une grande partie de l'avant-propos, mais pas les chapitres thémat"
   },
   {
     "id": "37925367",
@@ -17672,10 +17958,12 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2016
         ]
       ]
-    }
+    },
+    "ISBN": "9783943202311",
+    "abstract": "Ce document correspond aux premières pages du rapport annuel 2015 de FIAN International, organisation internationale de défense des droits humains qui milite depuis 1986 pour la réalisation du droit à l'alimentation et à la nutrition. L'extrait disponible est tronqué : il comprend les mentions de publication (rapport publié en mai 2016), les remerciements aux bailleurs, la table des matières, la p"
   },
   {
     "id": "0c8968e4",
@@ -17685,10 +17973,13 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2015
         ]
       ]
-    }
+    },
+    "ISBN": "9783943202243",
+    "abstract": "Ce document est le rapport annuel 2014 de FIAN International, publié en mai 2015. Le texte disponible ne couvre que les premières pages : remerciements aux bailleurs, sommaire, présentation de l'organisation, avant-propos et le début de la présentation des programmes de travail. FIAN y est décrite comme une organisation internationale de défense des droits humains qui milite depuis 1986 pour le dr",
+    "keyword": "agrarian reform"
   },
   {
     "id": "5696ed0a",
@@ -17698,10 +17989,12 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2014
         ]
       ]
-    }
+    },
+    "ISBN": "9783943202205",
+    "abstract": "Ce document est le rapport annuel 2013 de FIAN Internacional, publié en espagnol en mai 2014. Le texte disponible ne couvre que les premières pages : crédits et liste des bailleurs, sommaire, présentation de l’organisation et début du message d’introduction de l’année. Il s’agit donc d’un document institutionnel, centré sur le droit humain à une alimentation adéquate, et non d’une analyse des ques"
   },
   {
     "id": "87cdaba8",
@@ -17711,23 +18004,12 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2014
         ]
       ]
-    }
-  },
-  {
-    "id": "376d3d71",
-    "type": "document",
-    "title": "fian-ar-2012-sppdf.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2025/06/fian-ar-2012-sppdf.pdf",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    }
+    },
+    "ISBN": "9783943202199",
+    "abstract": "Ce document est le rapport annuel 2013 de FIAN International, publié en mai 2014. Le texte disponible est tronqué : il comprend les remerciements et la liste des bailleurs, le sommaire, la présentation de l'organisation, des légendes de photographies, un premier avant-propos institutionnel et le début d'un second avant-propos plus politique. Les programmes de travail eux-mêmes, dont une section an"
   },
   {
     "id": "646bb35f",
@@ -17737,10 +18019,12 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2013
         ]
       ]
-    }
+    },
+    "ISBN": "9783943202144",
+    "abstract": "Ce document est le rapport annuel 2012 de FIAN International, publié en mai 2013. L'extrait couvre les remerciements aux bailleurs, le sommaire, la présentation de l'organisation, le mot du président du comité exécutif international et le début de l'éditorial de contexte. Les sections thématiques annoncées au sommaire, dont une consacrée à l'accès aux ressources naturelles, ne figurent pas dans l'"
   },
   {
     "id": "632e57e2",
@@ -17750,10 +18034,12 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2012
         ]
       ]
-    }
+    },
+    "ISBN": "9783943202069",
+    "abstract": "Ce document est le rapport annuel 2011 de FIAN Internacional, publié en espagnol en avril 2012 sous la coordination d’Ana María Suárez Franco. Le texte disponible se limite aux pages d’ouverture : crédits et liste des bailleurs, sommaire, présentation de l’organisation, message pour les 25 ans de FIAN et première page de l’analyse de contexte. C’est un document institutionnel centré sur le droit h"
   },
   {
     "id": "af5a19d1",
@@ -17763,10 +18049,13 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2012
         ]
       ]
-    }
+    },
+    "ISBN": "9783943202052",
+    "abstract": "Ce document est le rapport annuel 2011 de FIAN International, organisation de défense des droits humains consacrée au droit à une alimentation adéquate, publié à Heidelberg en avril 2012. Il s'ouvre sur la liste des soutiens institutionnels de l'année (Action Aid, Amnesty International Pays-Bas, Brot für die Welt, Misereor, la Commission européenne, la FAO, la Fondation Ford, le Transnational Inst",
+    "keyword": "land grabbing"
   },
   {
     "id": "7b09b4da",
@@ -17776,36 +18065,42 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2011
         ]
       ]
-    }
+    },
+    "abstract": "Ce document correspond aux premières pages du rapport annuel 2010 de FIAN International, réseau international de défense du droit à une alimentation adéquate. Le texte disponible, tronqué, comprend la table des matières, une présentation de l'organisation, l'avant-propos de son président, Irio Conti, et le message de son secrétaire général, Flavio Valente. Les chapitres thématiques annoncés (accès",
+    "keyword": "land grabbing"
   },
   {
     "id": "fa136631",
     "type": "document",
-    "title": "fian-ar-2009-sppdf.pdf",
+    "title": "AnnR2009_100531.indd",
     "URL": "https://www.fian.org/wp-content/uploads/2025/06/fian-ar-2009-sppdf.pdf",
     "issued": {
       "date-parts": [
         [
-          2025
+          2010
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est la Memoria Anual 2009 (rapport annuel) de FIAN, organisation internationale de défense du droit humain à l’alimentation, rédigée en espagnol. Le texte disponible couvre le sommaire et les premières pages (jusqu’à la page 7) ; il est tronqué ensuite. Le sommaire annonce des chapitres sur les « visions de notre travail », les programmes, la campagne européenne « Face It Act Now », FI",
+    "keyword": "acaparamiento de tierras, acaparamiento"
   },
   {
     "id": "02ce9be3",
     "type": "document",
-    "title": "fian-ar-2009-enpdf.pdf",
+    "title": "AnnR2009_100531.indd",
     "URL": "https://www.fian.org/wp-content/uploads/2025/06/fian-ar-2009-enpdf.pdf",
     "issued": {
       "date-parts": [
         [
-          2025
+          2010
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est le rapport annuel 2009 de FIAN, organisation internationale de défense du droit humain à une alimentation adéquate. Le texte disponible, tronqué, couvre le sommaire, la présentation générale, les avant-propos du président Irio Conti et du secrétaire général Flavio Valente, puis le début de la section consacrée à la réponse de FIAN à la crise alimentaire mondiale. Le rapport annonce",
+    "keyword": "land grabbing"
   },
   {
     "id": "c10e9cfa",
@@ -17815,10 +18110,11 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2009
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est l'extrait d'ouverture du rapport annuel 2008 de FIAN Internacional, en version espagnole. Le texte disponible est tronqué : il ne couvre que le sommaire, la présentation du rapport, deux éditoriaux et le début de la section « Visiones de nuestro trabajo ». Il s'agit d'un rapport institutionnel d'organisation de défense des droits humains, centré sur le droit humain à une alimentati"
   },
   {
     "id": "2d7a8d28",
@@ -17828,75 +18124,57 @@
     "issued": {
       "date-parts": [
         [
-          2025
+          2009
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est l'ouverture du rapport annuel 2008 de FIAN International, en version anglaise. Le texte, tronqué, comprend le sommaire, la présentation du rapport, l'avant-propos du président, l'éditorial du secrétaire général et le début de la section consacrée à la réponse de FIAN à la crise alimentaire mondiale. C'est un rapport institutionnel d'organisation de droits humains centré sur le droi",
+    "keyword": "land grabbing, smallholder"
   },
   {
     "id": "496c71e7",
     "type": "document",
-    "title": "fian-ar-2007-sppdf.pdf",
+    "title": "untitled",
     "URL": "https://www.fian.org/wp-content/uploads/2025/06/fian-ar-2007-sppdf.pdf",
     "issued": {
       "date-parts": [
         [
-          2025
+          2008
         ]
       ]
-    }
+    },
+    "abstract": "Ce document est la version espagnole du rapport annuel 2007 de FIAN Internacional (Foodfirst Information & Action Network), organisation internationale de défense des droits humains fondée en 1986, première à plaider pour la réalisation du droit à une alimentation adéquate tel que le prévoient la Déclaration universelle des droits de l'homme et les autres instruments internationaux. Le texte trans",
+    "keyword": "reforma agraria"
   },
   {
     "id": "83e62862",
     "type": "document",
-    "title": "fian-ar-2007-enpdf.pdf",
+    "title": "untitled",
     "URL": "https://www.fian.org/wp-content/uploads/2025/06/fian-ar-2007-enpdf.pdf",
     "issued": {
       "date-parts": [
         [
-          2025
+          2008
         ]
       ]
-    }
-  },
-  {
-    "id": "c608e3d1",
-    "type": "document",
-    "title": "fian-ar-2006-sppdf.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2025/06/fian-ar-2006-sppdf.pdf",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    }
+    },
+    "abstract": "Ce document est le rapport annuel 2007 de FIAN International (FoodFirst Information and Action Network), organisation internationale de défense des droits humains fondée en 1986, qui fut la première à faire campagne pour la réalisation du droit à une alimentation adéquate tel qu'il figure dans la Déclaration universelle des droits de l'homme. L'extrait disponible est partiel : il comprend le somma",
+    "keyword": "agrarian reform"
   },
   {
     "id": "c19380fc",
     "type": "document",
-    "title": "fian-ar-2006-frpdf.pdf",
+    "title": "untitled",
     "URL": "https://www.fian.org/wp-content/uploads/2025/06/fian-ar-2006-frpdf.pdf",
     "issued": {
       "date-parts": [
         [
-          2025
+          2007
         ]
       ]
-    }
-  },
-  {
-    "id": "fcdf80e8",
-    "type": "document",
-    "title": "fian-ar-2006-enpdf.pdf",
-    "URL": "https://www.fian.org/wp-content/uploads/2025/06/fian-ar-2006-enpdf.pdf",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    }
+    },
+    "abstract": "Ce document est le rapport annuel 2006 de FIAN, organisation internationale pour le droit à l’alimentation, publié en 2007 en anglais, en français et en espagnol, l’année de ses vingt ans. Le texte disponible est court et tronqué : il comprend la page de crédits, une page d’introduction trilingue dont l’extraction a produit un texte codé (chaque lettre est décalée d’un rang, sans doute à cause de ",
+    "keyword": "réforme agraire"
   },
   {
     "id": "4b27e3d9",
