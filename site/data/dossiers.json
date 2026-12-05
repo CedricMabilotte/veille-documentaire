@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T15:29:57Z",
+ "generated_at": "2026-12-05T15:58:32Z",
  "total_dossiers": 10,
  "dossiers": [
   {
    "slug": "sortir-une-terre-du-marche",
    "titre": "Sortir une terre du marché",
    "chapo": "Comment des collectifs arrachent durablement des terres à la spéculation : fonds de dotation, fiducies foncières, baux emphytéotiques militants, propriété d'usage. Les outils juridiques et financiers de l'inaliénabilité, racontés par celles et ceux qui les forgent.",
-   "doc_count": 32,
+   "doc_count": 34,
    "docs": [
     "5bb4d01f",
     "9c49c870",
@@ -28,9 +28,11 @@
     "59b9dd0b",
     "c3bb4444",
     "3cd2f9c2",
+    "17491f6d",
     "d53c0a12",
     "0211887d",
     "095f8db9",
+    "8689e793",
     "6259875f",
     "ff069338",
     "88dfd6e3",
@@ -268,6 +270,17 @@
      ]
     },
     {
+     "id": "17491f6d",
+     "title": "Habitat et devenir des communs fonciers",
+     "score": 8,
+     "weight": 4,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "anti-spéculat",
+      "community land trust"
+     ]
+    },
+    {
      "id": "d53c0a12",
      "title": "De l’intérêt de la Convention de Faro pour protéger et développer les communs fonciers",
      "score": 6,
@@ -296,6 +309,17 @@
      "source": "Infokiosques.net — Paysannerie & ruralité",
      "matched_on": [
       "fonds de dotation"
+     ]
+    },
+    {
+     "id": "8689e793",
+     "title": "Colombian-Peace-Agreement-English-Translation",
+     "score": 8,
+     "weight": 3,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "propriété d'usage",
+      "inaliénab"
      ]
     },
     {
@@ -403,7 +427,7 @@
    "slug": "zad-defense-de-territoires",
    "titre": "ZAD & défense de territoires",
    "chapo": "Occuper pour défendre : ZAD, luttes contre les grands projets inutiles, résistances à l'artificialisation. Des récits de territoires habités contre l'aménagement, et ce qu'ils inventent en commun.",
-   "doc_count": 65,
+   "doc_count": 66,
    "docs": [
     "02b2b6df",
     "4bc13839",
@@ -412,6 +436,7 @@
     "75aa847d",
     "71126e0c",
     "568f8778",
+    "5d79cac8",
     "a54f94c8",
     "df13538a",
     "1e70bd7f",
@@ -544,6 +569,18 @@
      "weight": 4,
      "source": "Nyéléni — documents finaux",
      "matched_on": [
+      "occupation"
+     ]
+    },
+    {
+     "id": "5d79cac8",
+     "title": "Les régimes de domanialité foncière dans le monde de l'Antiquité à nos jours : une proposition d'architecture juridique",
+     "score": 8,
+     "weight": 4,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "zad",
+      "notre-dame-des-landes",
       "occupation"
      ]
     },
@@ -1171,7 +1208,7 @@
    "slug": "sans-terre-reforme-agraire",
    "titre": "Sans-terre & réforme agraire",
    "chapo": "La terre à celles et ceux qui la travaillent. Mouvements de sans-terre, réformes agraires, occupations de latifundios, MST brésilien et Via Campesina : la redistribution foncière comme combat vivant.",
-   "doc_count": 283,
+   "doc_count": 305,
    "docs": [
     "cc218f22",
     "fba04469",
@@ -1181,16 +1218,18 @@
     "c8c07bb1",
     "2a6a8489",
     "b225af88",
+    "5d79cac8",
     "35641d6d",
     "516df9d1",
+    "55506440",
+    "21b48d3a",
     "931fc89b",
     "c99e6da4",
     "ec46400e",
     "df840ff3",
     "e8ee5514",
-    "236b68bc",
+    "4f785d36",
     "a91bd215",
-    "55506440",
     "7c1b5f0c",
     "2224ddf4",
     "89cbd89b",
@@ -1199,73 +1238,76 @@
     "95ced9d7",
     "933dbf6f",
     "16fe173f",
+    "236b68bc",
     "03b9d287",
+    "5eab2b55",
     "55db5001",
     "16c17fe6",
-    "0b22d51b",
     "41df6222",
     "915b8d79",
     "d676a13b",
     "54f18780",
-    "919f5854",
+    "fcdf80e8",
     "0bf022d5",
+    "0b22d51b",
+    "28363a4c",
     "6cf221ce",
     "0a8d8745",
     "380ed988",
     "09bc2eef",
     "ba64641a",
     "5a759db6",
-    "e54a1274",
+    "376d3d71",
     "d7fd21ca",
     "effef8cb",
     "7543801f",
     "1ef49d91",
     "b8b0bfd8",
     "f6ebd39c",
-    "be945e68",
+    "646bb35f",
     "f873e704",
     "b877caba",
     "0c493ef3",
     "9c49c870",
     "dd858578",
-    "c9142931",
+    "83e62862",
     "59028c2b",
     "c22687c4",
     "6090cf45",
     "8741a8e6",
     "2e5629b5",
     "3d56fb12",
-    "374d33ef",
+    "c10e9cfa",
     "a78347a3",
     "568f8778",
     "c8067272",
     "c0bf3206",
     "7f6bdc89",
-    "ea64f00a",
+    "919f5854",
     "79ba213c",
     "950381ec",
     "36acdcd4",
     "4e21a9fa",
     "40e17ce3",
     "496c1d78",
-    "959506bb",
+    "496c71e7",
     "b54759fb",
     "38ce6806",
     "20d3c68f",
     "4b864db9",
     "0a0fa2cf",
     "e0571d65",
-    "9f1055f3",
+    "2d7a8d28",
     "3edc59bf",
     "710fa08a",
     "7782b24b",
     "f7775b72",
-    "83e62862",
+    "be945e68",
     "9da13ea1",
     "bda2c8dd",
     "324cb730",
     "072566be",
-    "63a91556",
+    "c9142931",
     "73da28ae",
     "d793c1b9",
     "3fd40433",
@@ -1273,41 +1315,57 @@
     "c281d375",
     "1797c391",
     "3c4b9738",
-    "5f108808",
+    "7b09b4da",
     "7f2e2b9c",
     "168140f0",
     "a67a0833",
+    "37925367",
     "478bdaa1",
     "8a522aaf",
     "9db8fd72",
+    "ea64f00a",
     "8368f2e7",
     "0d195b90",
+    "63a91556",
     "9fec3f40",
     "3b4f90d7",
+    "1f67389c",
     "64c638f4",
     "daaa0f43",
+    "5696ed0a",
     "f8d54f16",
     "a7ab5077",
+    "87cdaba8",
     "330c44e0",
     "78c719f9",
+    "632e57e2",
     "8f2fc293",
     "c476dd12",
+    "af5a19d1",
     "ecbac40f",
     "7b1c2ace",
+    "959506bb",
     "f1162587",
     "ac638fb6",
+    "9f1055f3",
     "c7903c6a",
     "37eec026",
+    "02ce9be3",
     "6bbe59d1",
     "e7cfb983",
+    "374d33ef",
     "6d24e5bf",
     "3b4d10ec",
+    "e54a1274",
     "38fdc6a7",
     "7361abcf",
+    "5f108808",
     "e9a890fb",
     "7a9b512f",
+    "fa136631",
     "5a26bb5f",
     "95b490c8",
+    "0c8968e4",
     "c9921379",
     "334c8921",
     "302ff4ec",
@@ -1448,6 +1506,7 @@
     "b1383308",
     "9fdec837",
     "0cefefbc",
+    "8689e793",
     "e5c971ba",
     "0183b615",
     "7da5dacd",
@@ -1567,6 +1626,19 @@
      ]
     },
     {
+     "id": "5d79cac8",
+     "title": "Les régimes de domanialité foncière dans le monde de l'Antiquité à nos jours : une proposition d'architecture juridique",
+     "score": 8,
+     "weight": 9,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "sans-terre",
+      "sans terre",
+      "réforme agraire",
+      "latifundi"
+     ]
+    },
+    {
      "id": "35641d6d",
      "title": "Lunes de Revolución, N°1, 18 de Mayo de 1959",
      "score": 9,
@@ -1588,6 +1660,31 @@
       "réforme agraire",
       "agrarian reform",
       "land reform"
+     ]
+    },
+    {
+     "id": "55506440",
+     "title": "FLORESCER DOS FEMINISMOS NA LUTA DAS MULHERES INDÍGENAS E CAMPONESAS DA AMÉRICA LATINA",
+     "score": 8,
+     "weight": 7,
+     "source": "discovery (openalex)",
+     "matched_on": [
+      "réforme agraire",
+      "reforma agraria",
+      "reforma agrária"
+     ]
+    },
+    {
+     "id": "21b48d3a",
+     "title": "The United Nations Declaration on the rights of peasants and other people working in rural areas",
+     "score": 7,
+     "weight": 7,
+     "source": "discovery (footnote)",
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform",
+      "land reform",
+      "landless"
      ]
     },
     {
@@ -1649,13 +1746,14 @@
      ]
     },
     {
-     "id": "236b68bc",
-     "title": "Communs en conflit au Mexique. Reconfigurations des ressources de l'espace rural et de leur gouvernance dans un contexte néolibéral",
-     "score": 8,
+     "id": "4f785d36",
+     "title": "Retrouver les paysans",
+     "score": 6,
      "weight": 5,
-     "source": "HAL — communs fonciers",
+     "source": "HAL — paysannerie / agriculture vivrière",
      "matched_on": [
-      "réforme agraire"
+      "sans terre",
+      "latifundi"
      ]
     },
     {
@@ -1667,17 +1765,6 @@
      "matched_on": [
       "sans-terre",
       "réforme agraire"
-     ]
-    },
-    {
-     "id": "55506440",
-     "title": "FLORESCER DOS FEMINISMOS NA LUTA DAS MULHERES INDÍGENAS E CAMPONESAS DA AMÉRICA LATINA",
-     "score": 9,
-     "weight": 3,
-     "source": "discovery (openalex)",
-     "matched_on": [
-      "réforme agraire",
-      "reforma agrária"
      ]
     },
     {
@@ -1783,12 +1870,35 @@
      ]
     },
     {
+     "id": "236b68bc",
+     "title": "Communs en conflit au Mexique. Reconfigurations des ressources de l'espace rural et de leur gouvernance dans un contexte néolibéral",
+     "score": 8,
+     "weight": 5,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "sans terre",
+      "réforme agraire"
+     ]
+    },
+    {
      "id": "03b9d287",
      "title": "Combate, Año 3, N°29, 18 de Abril de 1959",
      "score": 9,
      "weight": 5,
      "source": "Archive.org — Cuba (ES, réforme agraire & coopératives)",
      "matched_on": [
+      "réforme agraire",
+      "reforma agraria"
+     ]
+    },
+    {
+     "id": "5eab2b55",
+     "title": "Efectos de la formalización de la propiedad de la tierra en el desarrollo rural el caso de Leiva, Nariño",
+     "score": 8,
+     "weight": 5,
+     "source": "discovery (openalex)",
+     "matched_on": [
+      "sans terre",
       "réforme agraire",
       "reforma agraria"
      ]
@@ -1812,17 +1922,6 @@
      "source": "Nyéléni — documents finaux",
      "matched_on": [
       "sans terre",
-      "réforme agraire"
-     ]
-    },
-    {
-     "id": "0b22d51b",
-     "title": "Communs fonciers en conflit au Mexique: les ejidos dans l'économie mondialisée",
-     "score": 9,
-     "weight": 4,
-     "source": "HAL — communs fonciers",
-     "matched_on": [
-      "sans-terre",
       "réforme agraire"
      ]
     },
@@ -1881,12 +1980,14 @@
      ]
     },
     {
-     "id": "919f5854",
-     "title": "Land, Climate and Inequality — Redistributive Agrarian Reform at the Heart of Climate Policy",
+     "id": "fcdf80e8",
+     "title": "FIAN International — Annual Report 2006",
      "score": 8,
-     "weight": 6,
+     "weight": 7,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
+      "sans-terre",
+      "sans terre",
       "réforme agraire",
       "agrarian reform"
      ]
@@ -1902,6 +2003,28 @@
       "sem terra",
       "réforme agraire",
       "reforma agrária"
+     ]
+    },
+    {
+     "id": "0b22d51b",
+     "title": "Communs fonciers en conflit au Mexique: les ejidos dans l'économie mondialisée",
+     "score": 9,
+     "weight": 4,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "sans-terre",
+      "réforme agraire"
+     ]
+    },
+    {
+     "id": "28363a4c",
+     "title": "Feminismos ecoterritoriales en América Latina. Entre la violencia patriarcal y extractivista y la interconexión con la naturaleza",
+     "score": 8,
+     "weight": 3,
+     "source": "discovery (openalex)",
+     "matched_on": [
+      "réforme agraire",
+      "reforma agraria"
      ]
     },
     {
@@ -1978,12 +2101,13 @@
      ]
     },
     {
-     "id": "e54a1274",
-     "title": "Extractivismo y despojo en Senegal – Los casos de Koudiadiène, Pambal y Diogo",
-     "score": 9,
-     "weight": 5,
+     "id": "376d3d71",
+     "title": "FIAN Internacional — Informe anual 2012",
+     "score": 7,
+     "weight": 7,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
+      "sans terre",
       "réforme agraire",
       "reforma agraria"
      ]
@@ -2063,14 +2187,15 @@
      ]
     },
     {
-     "id": "be945e68",
-     "title": "Nyéléni Newsletter n° 62 — 3er Foro Nyéléni: construyendo la solidaridad mundial para una transformación sistémica",
-     "score": 8,
-     "weight": 5,
+     "id": "646bb35f",
+     "title": "FIAN International — Annual Report 2012",
+     "score": 7,
+     "weight": 7,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
+      "sans terre",
       "réforme agraire",
-      "reforma agraria"
+      "agrarian reform"
      ]
     },
     {
@@ -2138,13 +2263,14 @@
      ]
     },
     {
-     "id": "c9142931",
-     "title": "Nyéléni Newsletter n° 62 — Building global solidarity for systemic transformation",
-     "score": 8,
-     "weight": 5,
+     "id": "83e62862",
+     "title": "FIAN International — Annual Report 2007",
+     "score": 7,
+     "weight": 7,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "réforme agraire",
+      "reforma agraria",
       "agrarian reform"
      ]
     },
@@ -2221,13 +2347,15 @@
      ]
     },
     {
-     "id": "374d33ef",
-     "title": "Les seigneurs de la terre : propriétaires fonciers transnationaux, inégalités et plaidoyer pour la redistribution",
-     "score": 9,
-     "weight": 4,
+     "id": "c10e9cfa",
+     "title": "FIAN Internacional — Informe anual 2008",
+     "score": 6,
+     "weight": 7,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "réforme agraire"
+      "sans terre",
+      "réforme agraire",
+      "reforma agraria"
      ]
     },
     {
@@ -2291,10 +2419,10 @@
      ]
     },
     {
-     "id": "ea64f00a",
-     "title": "Industrial Aquaculture: Better Production, Better Nutrition, Better Environment, and Better Life?",
-     "score": 7,
-     "weight": 4,
+     "id": "919f5854",
+     "title": "Land, Climate and Inequality — Redistributive Agrarian Reform at the Heart of Climate Policy",
+     "score": 8,
+     "weight": 6,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "réforme agraire",
@@ -2373,14 +2501,15 @@
      ]
     },
     {
-     "id": "959506bb",
-     "title": "Supermarket Watch Bulletin, September 2025 — The health and nutritional costs of supermarkets",
-     "score": 6,
-     "weight": 4,
+     "id": "496c71e7",
+     "title": "FIAN Internacional — Informe anual 2007",
+     "score": 7,
+     "weight": 6,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
+      "sans-terre",
       "réforme agraire",
-      "agrarian reform"
+      "reforma agraria"
      ]
     },
     {
@@ -2455,12 +2584,13 @@
      ]
     },
     {
-     "id": "9f1055f3",
-     "title": "Télécharger le PDF",
+     "id": "2d7a8d28",
+     "title": "FIAN International — Annual Report 2008",
      "score": 6,
-     "weight": 4,
+     "weight": 6,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
+      "sans terre",
       "réforme agraire",
       "agrarian reform"
      ]
@@ -2514,14 +2644,14 @@
      ]
     },
     {
-     "id": "83e62862",
-     "title": "fian-ar-2007-enpdf",
-     "score": 6,
-     "weight": 4,
+     "id": "be945e68",
+     "title": "Nyéléni Newsletter n° 62 — 3er Foro Nyéléni: construyendo la solidaridad mundial para una transformación sistémica",
+     "score": 8,
+     "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "réforme agraire",
-      "agrarian reform"
+      "reforma agraria"
      ]
     },
     {
@@ -2572,14 +2702,14 @@
      ]
     },
     {
-     "id": "63a91556",
-     "title": "Los señores de la tierra: terratenientes transnacionales, desigualdad y el imperativo de la redistribución",
-     "score": 9,
-     "weight": 3,
+     "id": "c9142931",
+     "title": "Nyéléni Newsletter n° 62 — Building global solidarity for systemic transformation",
+     "score": 8,
+     "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "réforme agraire",
-      "reforma agraria"
+      "agrarian reform"
      ]
     },
     {
@@ -2621,9 +2751,9 @@
     },
     {
      "id": "222b7a7f",
-     "title": "Télécharger le PDF",
-     "score": 8,
-     "weight": 3,
+     "title": "FIAN International — Annual Report 2025",
+     "score": 7,
+     "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "réforme agraire",
@@ -2670,10 +2800,10 @@
      ]
     },
     {
-     "id": "5f108808",
-     "title": "Ensure the right to food for all and everywhere! — CSO statement on the conference “Policies against Hunger 2025”",
-     "score": 8,
-     "weight": 3,
+     "id": "7b09b4da",
+     "title": "FIAN International — Annual Report 2010",
+     "score": 7,
+     "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "réforme agraire",
@@ -2719,6 +2849,18 @@
      ]
     },
     {
+     "id": "37925367",
+     "title": "FIAN International — Annual Report 2015",
+     "score": 6,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "sans terre",
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
      "id": "478bdaa1",
      "title": "La Via Campesina's Open Book: Celebrating 20 Years of Struggle and Hope",
      "score": 9,
@@ -2757,6 +2899,17 @@
      ]
     },
     {
+     "id": "ea64f00a",
+     "title": "Industrial Aquaculture: Better Production, Better Nutrition, Better Environment, and Better Life?",
+     "score": 8,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
      "id": "8368f2e7",
      "title": "brochure_EN",
      "score": 9,
@@ -2781,6 +2934,18 @@
       "réforme agraire",
       "reforma agraria",
       "landless"
+     ]
+    },
+    {
+     "id": "63a91556",
+     "title": "Los señores de la tierra: terratenientes transnacionales, desigualdad y el imperativo de la redistribución",
+     "score": 8,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "sans terre",
+      "réforme agraire",
+      "reforma agraria"
      ]
     },
     {
@@ -2811,6 +2976,18 @@
      ]
     },
     {
+     "id": "1f67389c",
+     "title": "FIAN Internacional — Informe anual 2015",
+     "score": 7,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "sans terre",
+      "réforme agraire",
+      "reforma agraria"
+     ]
+    },
+    {
      "id": "64c638f4",
      "title": "La Via Campesina e-newsletter June - July 2020",
      "score": 8,
@@ -2834,6 +3011,17 @@
       "sans terre",
       "sem terra",
       "réforme agraire"
+     ]
+    },
+    {
+     "id": "5696ed0a",
+     "title": "FIAN Internacional — Informe anual 2013",
+     "score": 7,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "réforme agraire",
+      "reforma agraria"
      ]
     },
     {
@@ -2864,6 +3052,17 @@
      ]
     },
     {
+     "id": "87cdaba8",
+     "title": "FIAN International — Annual Report 2013",
+     "score": 7,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
      "id": "330c44e0",
      "title": "Final FAO-VG-Principles",
      "score": 8,
@@ -2888,6 +3087,18 @@
       "réforme agraire",
       "reforma agraria",
       "reforma agrária"
+     ]
+    },
+    {
+     "id": "632e57e2",
+     "title": "FIAN Internacional — Informe anual 2011",
+     "score": 7,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "sans-terre",
+      "réforme agraire",
+      "reforma agraria"
      ]
     },
     {
@@ -2918,6 +3129,18 @@
      ]
     },
     {
+     "id": "af5a19d1",
+     "title": "FIAN International — Annual Report 2011",
+     "score": 7,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "sans-terre",
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
      "id": "ecbac40f",
      "title": "Release-Geral-2024-Ingles-ENGLISH",
      "score": 9,
@@ -2940,6 +3163,17 @@
       "sem terra",
       "réforme agraire",
       "reforma agrária"
+     ]
+    },
+    {
+     "id": "959506bb",
+     "title": "Supermarket Watch Bulletin, September 2025 — The health and nutritional costs of supermarkets",
+     "score": 6,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
      ]
     },
     {
@@ -2970,6 +3204,17 @@
      ]
     },
     {
+     "id": "9f1055f3",
+     "title": "FIAN International — Annual Report 2023",
+     "score": 6,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
+     ]
+    },
+    {
      "id": "c7903c6a",
      "title": "La Via Campesina's Open Book: Celebrating 20 Years of Struggle and Hope",
      "score": 9,
@@ -2992,6 +3237,17 @@
       "sans-terre",
       "réforme agraire",
       "reforma agrária"
+     ]
+    },
+    {
+     "id": "02ce9be3",
+     "title": "FIAN International — Annual Report 2009",
+     "score": 6,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
      ]
     },
     {
@@ -3022,6 +3278,16 @@
      ]
     },
     {
+     "id": "374d33ef",
+     "title": "Les seigneurs de la terre : propriétaires fonciers transnationaux, inégalités et plaidoyer pour la redistribution",
+     "score": 9,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "réforme agraire"
+     ]
+    },
+    {
      "id": "6d24e5bf",
      "title": "Peasants as political subjects",
      "score": 8,
@@ -3048,6 +3314,17 @@
      ]
     },
     {
+     "id": "e54a1274",
+     "title": "Extractivismo y despojo en Senegal – Los casos de Koudiadiène, Pambal y Diogo",
+     "score": 8,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "réforme agraire",
+      "reforma agraria"
+     ]
+    },
+    {
      "id": "38fdc6a7",
      "title": "La Via Campesina in Action for Climate Justice",
      "score": 7,
@@ -3071,6 +3348,17 @@
       "sem terra",
       "sem-terra",
       "réforme agraire"
+     ]
+    },
+    {
+     "id": "5f108808",
+     "title": "Ensure the right to food for all and everywhere! — CSO statement on the conference “Policies against Hunger 2025”",
+     "score": 8,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
      ]
     },
     {
@@ -3102,6 +3390,17 @@
      ]
     },
     {
+     "id": "fa136631",
+     "title": "FIAN Internacional — Informe anual 2009",
+     "score": 7,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "réforme agraire",
+      "reforma agraria"
+     ]
+    },
+    {
      "id": "5a26bb5f",
      "title": "Redistribution, Restitution, Recognition and Regulation as the Four Pillars of an Integral Reform",
      "score": 9,
@@ -3125,6 +3424,17 @@
       "sem terra",
       "réforme agraire",
       "reforma agrária"
+     ]
+    },
+    {
+     "id": "0c8968e4",
+     "title": "FIAN International — Annual Report 2014",
+     "score": 6,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "réforme agraire",
+      "agrarian reform"
      ]
     },
     {
@@ -4720,6 +5030,17 @@
      ]
     },
     {
+     "id": "8689e793",
+     "title": "Colombian-Peace-Agreement-English-Translation",
+     "score": 8,
+     "weight": 3,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "sans terre",
+      "réforme agraire"
+     ]
+    },
+    {
      "id": "e5c971ba",
      "title": "Declaration of Solidarity and Commitment to the rights of Migrants and Refugees around the world",
      "score": 7,
@@ -4806,13 +5127,14 @@
    "slug": "communs-fonciers-histoire",
    "titre": "Communs fonciers : une histoire",
    "chapo": "Communaux, biens communaux, terres collectives : une longue histoire des régimes fonciers partagés, de leur enclosure et de leurs résurgences. Pour penser les communs autrement qu'en nostalgie.",
-   "doc_count": 107,
+   "doc_count": 114,
    "docs": [
     "572794b2",
     "9a0dea36",
     "e8ee5514",
     "83b6390f",
     "fcb58745",
+    "4f785d36",
     "05392c72",
     "a7025fb3",
     "f9449cda",
@@ -4823,6 +5145,7 @@
     "1ce39b6d",
     "b0917bdf",
     "187000d0",
+    "e624b425",
     "14f9c4d0",
     "bc65041c",
     "7cf86983",
@@ -4841,6 +5164,7 @@
     "c3bb4444",
     "cd323239",
     "f640d991",
+    "ea64f00a",
     "1ef49d91",
     "2b83b023",
     "2db11a52",
@@ -4851,6 +5175,7 @@
     "8532edfe",
     "931fc89b",
     "9da13ea1",
+    "14e0c2aa",
     "cc4597e5",
     "89cbd89b",
     "e5341cc9",
@@ -4858,23 +5183,24 @@
     "83e37da3",
     "42ec851d",
     "08ddca96",
+    "ec32d5cd",
     "44533d13",
     "ea71c1cb",
-    "31db543c",
+    "5d79cac8",
     "e1d2158e",
     "037cb37e",
     "54f18780",
     "7f2e2b9c",
-    "7b89d6d1",
+    "31db543c",
     "fe77002b",
     "510c2d69",
     "f9be42fe",
     "fc9728a8",
-    "0f2af602",
+    "7b89d6d1",
     "d7fd21ca",
     "961e54e4",
     "8f2fc293",
-    "e153738e",
+    "0f2af602",
     "1c8437cd",
     "dd858578",
     "cb28e79a",
@@ -4882,22 +5208,24 @@
     "d53c0a12",
     "9f16b851",
     "41df6222",
-    "5f5dadd2",
+    "e153738e",
     "61797131",
     "8156629f",
     "f8d54f16",
-    "97c3bbb4",
+    "5f5dadd2",
     "ce08b5a4",
     "5a26bb5f",
-    "0b22d51b",
+    "97c3bbb4",
     "4ac23f59",
     "c9921379",
-    "a4ef416a",
+    "0b22d51b",
     "782b7ee8",
     "942d2c31",
-    "cd72524b",
+    "a4ef416a",
     "0f194683",
+    "cd72524b",
     "1c2349e3",
+    "236b68bc",
     "e51441e4",
     "710bd16d",
     "c8067272",
@@ -4979,6 +5307,19 @@
       "communs fonciers",
       "enclosure",
       "commons"
+     ]
+    },
+    {
+     "id": "4f785d36",
+     "title": "Retrouver les paysans",
+     "score": 6,
+     "weight": 10,
+     "source": "HAL — paysannerie / agriculture vivrière",
+     "matched_on": [
+      "communaux",
+      "biens communaux",
+      "communs fonciers",
+      "terres communales"
      ]
     },
     {
@@ -5099,6 +5440,17 @@
       "communs fonciers",
       "terres collectives",
       "enclosure"
+     ]
+    },
+    {
+     "id": "e624b425",
+     "title": "Democracy Not for Sale — The Struggle for Food Sovereignty in the Age of Austerity in Greece",
+     "score": 8,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "enclosure",
+      "commons"
      ]
     },
     {
@@ -5304,6 +5656,16 @@
      ]
     },
     {
+     "id": "ea64f00a",
+     "title": "Industrial Aquaculture: Better Production, Better Nutrition, Better Environment, and Better Life?",
+     "score": 8,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "commons"
+     ]
+    },
+    {
      "id": "1ef49d91",
      "title": "Carta de compromisso da Juventude Sem Terra do Centro Oeste",
      "score": 9,
@@ -5421,6 +5783,16 @@
      ]
     },
     {
+     "id": "14e0c2aa",
+     "title": "Popular-Manual-FIAN-EN",
+     "score": 7,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "commons"
+     ]
+    },
+    {
      "id": "cc4597e5",
      "title": "JST2021_Duplas_comCorte",
      "score": 9,
@@ -5501,6 +5873,16 @@
      ]
     },
     {
+     "id": "ec32d5cd",
+     "title": "Right to Food and Nutrition Watch 2026",
+     "score": 7,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "enclosure"
+     ]
+    },
+    {
      "id": "44533d13",
      "title": "Manifesto em defesa dos territórios e soberania alimentar frente aos mercados da natureza",
      "score": 8,
@@ -5522,14 +5904,17 @@
      ]
     },
     {
-     "id": "31db543c",
-     "title": "En finir avec 200 ans de vaines querelles : plaidoyer pour un soutien de la Nation à ses communs fonciers",
-     "score": 9,
-     "weight": 10,
+     "id": "5d79cac8",
+     "title": "Les régimes de domanialité foncière dans le monde de l'Antiquité à nos jours : une proposition d'architecture juridique",
+     "score": 8,
+     "weight": 11,
      "source": "HAL — communs fonciers",
      "matched_on": [
       "communaux",
-      "communs fonciers"
+      "biens communaux",
+      "communs fonciers",
+      "terres collectives",
+      "enclosure"
      ]
     },
     {
@@ -5581,14 +5966,14 @@
      ]
     },
     {
-     "id": "7b89d6d1",
-     "title": "Communs fonciers pour des villes inclusives",
-     "score": 8,
-     "weight": 9,
+     "id": "31db543c",
+     "title": "En finir avec 200 ans de vaines querelles : plaidoyer pour un soutien de la Nation à ses communs fonciers",
+     "score": 9,
+     "weight": 10,
      "source": "HAL — communs fonciers",
      "matched_on": [
-      "communs fonciers",
-      "terres collectives"
+      "communaux",
+      "communs fonciers"
      ]
     },
     {
@@ -5637,15 +6022,14 @@
      ]
     },
     {
-     "id": "0f2af602",
-     "title": "Le tailleur et l'ambiguïté de ses modèles : une illustration historique de la réduction contre nature des communs alpins ancestraux au gabarit de la tradition juridique romaniste",
+     "id": "7b89d6d1",
+     "title": "Communs fonciers pour des villes inclusives",
      "score": 8,
      "weight": 9,
      "source": "HAL — communs fonciers",
      "matched_on": [
-      "communaux",
       "communs fonciers",
-      "commons"
+      "terres collectives"
      ]
     },
     {
@@ -5684,16 +6068,15 @@
      ]
     },
     {
-     "id": "e153738e",
-     "title": "La section de commune : un `` commun '' pour l'alimentation durable, RDR, n°12-2022, étude 35",
+     "id": "0f2af602",
+     "title": "Le tailleur et l'ambiguïté de ses modèles : une illustration historique de la réduction contre nature des communs alpins ancestraux au gabarit de la tradition juridique romaniste",
      "score": 8,
      "weight": 9,
      "source": "HAL — communs fonciers",
      "matched_on": [
       "communaux",
-      "biens communaux",
       "communs fonciers",
-      "terres collectives"
+      "commons"
      ]
     },
     {
@@ -5734,7 +6117,7 @@
     {
      "id": "17491f6d",
      "title": "Habitat et devenir des communs fonciers",
-     "score": 6,
+     "score": 8,
      "weight": 9,
      "source": "HAL — communs fonciers",
      "matched_on": [
@@ -5775,12 +6158,14 @@
      ]
     },
     {
-     "id": "5f5dadd2",
-     "title": "Communs fonciers pour l'habitat dans les Suds",
-     "score": 9,
-     "weight": 8,
+     "id": "e153738e",
+     "title": "La section de commune : un `` commun '' pour l'alimentation durable, RDR, n°12-2022, étude 35",
+     "score": 8,
+     "weight": 9,
      "source": "HAL — communs fonciers",
      "matched_on": [
+      "communaux",
+      "biens communaux",
       "communs fonciers",
       "terres collectives"
      ]
@@ -5819,16 +6204,14 @@
      ]
     },
     {
-     "id": "97c3bbb4",
-     "title": "Le community land ownership écossais : un État partenaire des communs ?",
-     "score": 8,
+     "id": "5f5dadd2",
+     "title": "Communs fonciers pour l'habitat dans les Suds",
+     "score": 9,
      "weight": 8,
      "source": "HAL — communs fonciers",
      "matched_on": [
       "communs fonciers",
-      "terres collectives",
-      "terres communales",
-      "commons"
+      "terres collectives"
      ]
     },
     {
@@ -5853,14 +6236,16 @@
      ]
     },
     {
-     "id": "0b22d51b",
-     "title": "Communs fonciers en conflit au Mexique: les ejidos dans l'économie mondialisée",
-     "score": 9,
-     "weight": 7,
+     "id": "97c3bbb4",
+     "title": "Le community land ownership écossais : un État partenaire des communs ?",
+     "score": 8,
+     "weight": 8,
      "source": "HAL — communs fonciers",
      "matched_on": [
       "communs fonciers",
-      "terres collectives"
+      "terres collectives",
+      "terres communales",
+      "commons"
      ]
     },
     {
@@ -5885,15 +6270,14 @@
      ]
     },
     {
-     "id": "a4ef416a",
-     "title": "Étienne Le Roy. Pourquoi et comment la juridicité des communs s'est-elle imposée dans nos travaux fonciers?, Récit d'une initiation. Regards sur le foncier, n° 8, Comité technique ''Foncier & développement''/ AFD/ MEAE, 2019",
-     "score": 6,
+     "id": "0b22d51b",
+     "title": "Communs fonciers en conflit au Mexique: les ejidos dans l'économie mondialisée",
+     "score": 9,
      "weight": 7,
      "source": "HAL — communs fonciers",
      "matched_on": [
       "communs fonciers",
-      "terres collectives",
-      "terres communales"
+      "terres collectives"
      ]
     },
     {
@@ -5918,14 +6302,15 @@
      ]
     },
     {
-     "id": "cd72524b",
-     "title": "Un bien commun amazighe face à l’urbanisation et à la mondialisation : le cas de la Targa de Tiznit",
-     "score": 8,
-     "weight": 4,
+     "id": "a4ef416a",
+     "title": "Étienne Le Roy. Pourquoi et comment la juridicité des communs s'est-elle imposée dans nos travaux fonciers?, Récit d'une initiation. Regards sur le foncier, n° 8, Comité technique ''Foncier & développement''/ AFD/ MEAE, 2019",
+     "score": 6,
+     "weight": 7,
      "source": "HAL — communs fonciers",
      "matched_on": [
       "communs fonciers",
-      "terres collectives"
+      "terres collectives",
+      "terres communales"
      ]
     },
     {
@@ -5940,6 +6325,17 @@
      ]
     },
     {
+     "id": "cd72524b",
+     "title": "Un bien commun amazighe face à l’urbanisation et à la mondialisation : le cas de la Targa de Tiznit",
+     "score": 8,
+     "weight": 4,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "communs fonciers",
+      "terres collectives"
+     ]
+    },
+    {
      "id": "1c2349e3",
      "title": "The Collective Rights of Peasants in the Global Governance of Seeds",
      "score": 9,
@@ -5948,6 +6344,18 @@
      "matched_on": [
       "enclosure",
       "commons"
+     ]
+    },
+    {
+     "id": "236b68bc",
+     "title": "Communs en conflit au Mexique. Reconfigurations des ressources de l'espace rural et de leur gouvernance dans un contexte néolibéral",
+     "score": 8,
+     "weight": 3,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "communs fonciers",
+      "terres collectives",
+      "terres communales"
      ]
     },
     {
@@ -6378,7 +6786,7 @@
    "slug": "paysanneries-agroecologie",
    "titre": "Paysanneries & agroécologie politique",
    "chapo": "Les mondes paysans comme acteurs politiques : agricultures vivrières, savoirs paysans, agroécologie comme projet de société, souveraineté alimentaire. Loin de l'agro-industrie et du folklore rural.",
-   "doc_count": 525,
+   "doc_count": 547,
    "docs": [
     "39441dfc",
     "0c22b8ba",
@@ -6386,33 +6794,34 @@
     "f6812800",
     "e0571d65",
     "55db5001",
+    "7cd3cb4b",
     "2bf90eb8",
     "b8b0bfd8",
     "e8ee5514",
+    "28363a4c",
     "187000d0",
     "92e188ba",
-    "76a290b1",
     "9e831a55",
     "e40b3977",
     "f95e7324",
-    "28363a4c",
     "380ed988",
     "4bc13839",
     "32ccb418",
-    "21b48d3a",
     "a54f94c8",
     "876db11d",
+    "21b48d3a",
     "ca782793",
     "75fe7394",
     "3edc59bf",
     "c0bf3206",
     "95ced9d7",
     "c99e6da4",
+    "1f67389c",
     "b225af88",
     "fe77002b",
+    "55506440",
     "f640d991",
     "71126e0c",
-    "332246c4",
     "e153738e",
     "915b8d79",
     "0bf022d5",
@@ -6420,75 +6829,77 @@
     "6cf221ce",
     "1ef49d91",
     "b50a887d",
+    "76a290b1",
     "6125738a",
     "5c12100c",
+    "5eab2b55",
     "1d909eda",
     "bfc53f3a",
-    "814cb4ca",
     "0b22d51b",
     "61797131",
     "296bf0fd",
     "b877caba",
     "3c4b9738",
     "597a51e1",
+    "332246c4",
     "9f9feb74",
     "9e8c8fc5",
     "b8a9d650",
     "46327ff6",
-    "7cd3cb4b",
+    "5d79cac8",
     "2a87f34f",
     "10c49746",
     "16c17fe6",
     "03e23323",
     "de8665e3",
+    "814cb4ca",
     "88bfc0cb",
     "cede62b7",
     "5399ce07",
-    "63a91556",
     "a78347a3",
     "19fc8f6b",
     "38ce6806",
     "7361abcf",
     "7f6bdc89",
+    "be945e68",
     "772d3d06",
-    "374d33ef",
     "217fb88d",
     "b0610e2b",
     "568f8778",
     "ca2a5541",
     "5a759db6",
+    "c9142931",
     "e41de87d",
-    "be945e68",
     "684ffd64",
     "14662b8d",
     "9da13ea1",
     "09bc2eef",
     "d89a50ee",
+    "14e0c2aa",
     "e9dcfa72",
-    "c9142931",
     "2a6a8489",
     "38fdc6a7",
     "950381ec",
     "c476dd12",
     "961e54e4",
+    "ec32d5cd",
     "3d9a76fb",
     "077224d1",
-    "ec32d5cd",
     "d7fd21ca",
     "e51441e4",
     "53b33470",
     "37eec026",
     "54f18780",
+    "5ce178c6",
     "ba64641a",
     "250ad5aa",
-    "5ce178c6",
     "ded7eaa1",
     "cc218f22",
     "effef8cb",
     "b64d8099",
     "af8b18a5",
-    "b4712d32",
     "9f1055f3",
+    "b4712d32",
     "e0c37afa",
     "0ab0211d",
     "eea43d6c",
@@ -6499,135 +6910,153 @@
     "c794c8c2",
     "b8959c2f",
     "fe8d87a4",
-    "222b7a7f",
+    "ab66fd6c",
     "edd2691f",
     "f5460d57",
     "ec46400e",
     "a2c763f2",
+    "87cdaba8",
     "c2ab1111",
-    "ab66fd6c",
     "839a02a4",
     "3ba4b54f",
     "072566be",
-    "e624b425",
+    "c2fb7eb0",
     "0c493ef3",
     "68742934",
     "cc4597e5",
+    "e4299d1e",
     "2e5629b5",
-    "c2fb7eb0",
     "0a70b2b3",
     "cd323239",
     "bdaf5ec0",
-    "e4299d1e",
+    "959506bb",
     "54ae9934",
     "c22687c4",
     "79c9723c",
+    "5f108808",
     "642889b8",
-    "959506bb",
     "17e9ab09",
     "ec7cce0f",
+    "37925367",
     "c8d42f2f",
-    "5f108808",
     "efb06b34",
     "d5aa23f3",
-    "933dbf6f",
+    "0c8968e4",
     "26e16076",
     "7a9b512f",
+    "933dbf6f",
     "79cc5801",
-    "14e0c2aa",
     "f41d62fd",
     "95b490c8",
-    "7b1d7b69",
+    "e624b425",
     "71823110",
     "30f54000",
+    "7b1d7b69",
     "f73fab0a",
-    "919f5854",
     "cb28e79a",
     "b071dbb5",
-    "dd0037aa",
+    "222b7a7f",
     "ee003742",
     "3b4d10ec",
-    "12331bfc",
+    "5696ed0a",
     "d16a5da1",
     "f7775b72",
-    "7335d14a",
+    "63a91556",
     "eedf41a1",
     "a9917d40",
-    "42cc6d95",
+    "919f5854",
     "478bdaa1",
     "43584cf4",
-    "5df9e663",
+    "dd0037aa",
     "9fec3f40",
     "69f230cd",
-    "42c5d25b",
+    "376d3d71",
     "64c638f4",
     "c33f078c",
-    "ea64f00a",
+    "496c71e7",
     "b02ba1f6",
     "c85c6074",
-    "b39f19f3",
+    "12331bfc",
     "035d0b23",
     "3fd40433",
-    "dc2d3b41",
+    "7335d14a",
     "712ac4d4",
     "55b31ba8",
-    "37bd54df",
+    "42cc6d95",
     "01e6d4e7",
     "9c49c870",
-    "8a3c9731",
+    "5df9e663",
     "9288dc58",
     "a7ab5077",
-    "d66df724",
+    "374d33ef",
     "a645411f",
     "78c719f9",
-    "968153fd",
+    "ea64f00a",
     "af6ef51f",
     "b6f4faf4",
-    "9cdafdf8",
+    "42c5d25b",
     "99f919b8",
     "0a0fa2cf",
-    "6d51799a",
+    "e54a1274",
     "ee4aabc3",
     "bc65041c",
-    "8ccdc5f7",
+    "fcdf80e8",
     "8e365250",
     "daaa0f43",
-    "d42d7a15",
+    "b39f19f3",
     "0f194683",
     "7c7e1987",
-    "ec814adb",
+    "dc2d3b41",
     "c8842f31",
     "26eaccea",
-    "cd37af79",
+    "37bd54df",
     "b71644b2",
     "06ab8397",
+    "646bb35f",
     "c0db52ab",
     "e7cfb983",
+    "7b09b4da",
     "8368f2e7",
     "75207006",
+    "fa136631",
     "38f41251",
     "44533d13",
+    "83e62862",
     "800beb3c",
     "ac638fb6",
+    "8a3c9731",
     "e9a890fb",
     "9ffe89af",
+    "d66df724",
     "5127b9b3",
     "e5436d2a",
+    "02ce9be3",
     "db3c57d0",
     "a58c10cd",
+    "968153fd",
     "e02bdae7",
     "c1118aff",
+    "9cdafdf8",
     "b2d4d2ce",
     "0db8cf7e",
+    "6d51799a",
     "b8250a9d",
     "eb792172",
+    "8ccdc5f7",
     "1c2349e3",
+    "632e57e2",
     "1551ff4a",
+    "af5a19d1",
     "72751dba",
+    "d42d7a15",
     "cab79a82",
+    "ec814adb",
     "9c7a86e1",
+    "cd37af79",
     "25ee141a",
+    "c10e9cfa",
     "21b4af5f",
+    "2d7a8d28",
     "0a8d8745",
     "f6a96619",
     "425ed458",
@@ -6867,6 +7296,7 @@
     "b775ae7f",
     "3c83efe1",
     "bb0910b1",
+    "8689e793",
     "5cfca120",
     "710fa08a",
     "f487b2ba",
@@ -7001,6 +7431,21 @@
      ]
     },
     {
+     "id": "7cd3cb4b",
+     "title": "Observatorio del Derecho a la Alimentación y a la Nutrición 2026",
+     "score": 7,
+     "weight": 12,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "soberanía alimentaria",
+      "food sovereignty",
+      "agricultura campesina"
+     ]
+    },
+    {
      "id": "2bf90eb8",
      "title": "Download",
      "score": 8,
@@ -7041,6 +7486,20 @@
      ]
     },
     {
+     "id": "28363a4c",
+     "title": "Feminismos ecoterritoriales en América Latina. Entre la violencia patriarcal y extractivista y la interconexión con la naturaleza",
+     "score": 8,
+     "weight": 10,
+     "source": "discovery (openalex)",
+     "matched_on": [
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "soberanía alimentaria",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "187000d0",
      "title": "Download in German",
      "score": 7,
@@ -7064,17 +7523,6 @@
       "agroécologie",
       "agriculture vivrière",
       "agriculture paysanne"
-     ]
-    },
-    {
-     "id": "76a290b1",
-     "title": "Plan stratégique",
-     "score": 7,
-     "weight": 10,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "agroécologie",
-      "souveraineté alimentaire"
      ]
     },
     {
@@ -7116,18 +7564,6 @@
      ]
     },
     {
-     "id": "28363a4c",
-     "title": "Feminismos ecoterritoriales en América Latina. Entre la violencia patriarcal y extractivista y la interconexión con la naturaleza",
-     "score": 8,
-     "weight": 6,
-     "source": "discovery (openalex)",
-     "matched_on": [
-      "souveraineté alimentaire",
-      "soberanía alimentaria",
-      "food sovereignty"
-     ]
-    },
-    {
      "id": "380ed988",
      "title": "The Debt and the Kingdom : Jesus of Nazareth and the Landscape of Oppression",
      "score": 7,
@@ -7163,18 +7599,6 @@
      ]
     },
     {
-     "id": "21b48d3a",
-     "title": "The United Nations Declaration on the rights of peasants and other people working in rural areas",
-     "score": 8,
-     "weight": 5,
-     "source": "discovery (footnote)",
-     "matched_on": [
-      "paysannerie",
-      "souveraineté alimentaire",
-      "food sovereignty"
-     ]
-    },
-    {
      "id": "a54f94c8",
      "title": "Forêt en lutte, lutte en forêt — contre la mégascierie",
      "score": 7,
@@ -7195,6 +7619,18 @@
      "matched_on": [
       "paysannerie",
       "agriculture paysanne"
+     ]
+    },
+    {
+     "id": "21b48d3a",
+     "title": "The United Nations Declaration on the rights of peasants and other people working in rural areas",
+     "score": 7,
+     "weight": 4,
+     "source": "discovery (footnote)",
+     "matched_on": [
+      "paysannerie",
+      "souveraineté alimentaire",
+      "food sovereignty"
      ]
     },
     {
@@ -7288,6 +7724,20 @@
      ]
     },
     {
+     "id": "1f67389c",
+     "title": "FIAN Internacional — Informe anual 2015",
+     "score": 7,
+     "weight": 11,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "soberanía alimentaria",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "b225af88",
      "title": "THE RIGHT TO LAND AND THE UNDROP",
      "score": 9,
@@ -7309,6 +7759,18 @@
       "agroécologie",
       "souveraineté alimentaire",
       "peasant agriculture"
+     ]
+    },
+    {
+     "id": "55506440",
+     "title": "FLORESCER DOS FEMINISMOS NA LUTA DAS MULHERES INDÍGENAS E CAMPONESAS DA AMÉRICA LATINA",
+     "score": 8,
+     "weight": 4,
+     "source": "discovery (openalex)",
+     "matched_on": [
+      "paysannerie",
+      "agroécologie",
+      "agroecolog"
      ]
     },
     {
@@ -7336,19 +7798,6 @@
       "agriculture vivrière",
       "agriculture paysanne",
       "souveraineté alimentaire"
-     ]
-    },
-    {
-     "id": "332246c4",
-     "title": "FIAN Internacional — Plan Estratégico 2024-2030 (versión resumida)",
-     "score": 7,
-     "weight": 10,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "agroécologie",
-      "agroecolog",
-      "souveraineté alimentaire",
-      "soberanía alimentaria"
      ]
     },
     {
@@ -7453,6 +7902,17 @@
      ]
     },
     {
+     "id": "76a290b1",
+     "title": "Plan stratégique",
+     "score": 7,
+     "weight": 10,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroécologie",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
      "id": "6125738a",
      "title": "LAND RIGHTS TOOLKIT 5",
      "score": 6,
@@ -7479,6 +7939,16 @@
      ]
     },
     {
+     "id": "5eab2b55",
+     "title": "Efectos de la formalización de la propiedad de la tierra en el desarrollo rural el caso de Leiva, Nariño",
+     "score": 8,
+     "weight": 3,
+     "source": "discovery (openalex)",
+     "matched_on": [
+      "campesinado"
+     ]
+    },
+    {
      "id": "1d909eda",
      "title": "Download in Italian",
      "score": 7,
@@ -7501,19 +7971,6 @@
       "paysannerie",
       "agriculture vivrière",
       "souveraineté alimentaire"
-     ]
-    },
-    {
-     "id": "814cb4ca",
-     "title": "Télécharger le PDF",
-     "score": 7,
-     "weight": 10,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "agroécologie",
-      "agroecolog",
-      "souveraineté alimentaire",
-      "food sovereignty"
      ]
     },
     {
@@ -7600,6 +8057,19 @@
      ]
     },
     {
+     "id": "332246c4",
+     "title": "FIAN Internacional — Plan Estratégico 2024-2030 (versión resumida)",
+     "score": 7,
+     "weight": 10,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "soberanía alimentaria"
+     ]
+    },
+    {
      "id": "9f9feb74",
      "title": "2025_3_ilc_po_maps_of_all_constituencies_by_country_youth.pdf",
      "score": 6,
@@ -7647,16 +8117,13 @@
      ]
     },
     {
-     "id": "7cd3cb4b",
-     "title": "Observatorio del Derecho a la Alimentación y a la Nutrición 2026",
-     "score": 6,
-     "weight": 10,
-     "source": "FIAN International — publications (WP REST)",
+     "id": "5d79cac8",
+     "title": "Les régimes de domanialité foncière dans le monde de l'Antiquité à nos jours : une proposition d'architecture juridique",
+     "score": 8,
+     "weight": 3,
+     "source": "HAL — communs fonciers",
      "matched_on": [
-      "agroecolog",
-      "souveraineté alimentaire",
-      "soberanía alimentaria",
-      "food sovereignty"
+      "paysannerie"
      ]
     },
     {
@@ -7730,6 +8197,20 @@
      ]
     },
     {
+     "id": "814cb4ca",
+     "title": "FIAN International — Annual Report 2024",
+     "score": 6,
+     "weight": 10,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "paysannerie",
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "88bfc0cb",
      "title": "Pour un veganisme populaire et decolonial",
      "score": 9,
@@ -7763,19 +8244,6 @@
      "matched_on": [
       "paysannerie",
       "agriculture vivrière"
-     ]
-    },
-    {
-     "id": "63a91556",
-     "title": "Los señores de la tierra: terratenientes transnacionales, desigualdad y el imperativo de la redistribución",
-     "score": 9,
-     "weight": 9,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "agroecolog",
-      "souveraineté alimentaire",
-      "soberanía alimentaria",
-      "food sovereignty"
      ]
     },
     {
@@ -7844,6 +8312,18 @@
      ]
     },
     {
+     "id": "be945e68",
+     "title": "Nyéléni Newsletter n° 62 — 3er Foro Nyéléni: construyendo la solidaridad mundial para una transformación sistémica",
+     "score": 8,
+     "weight": 9,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroecolog",
+      "souveraineté alimentaire",
+      "soberanía alimentaria"
+     ]
+    },
+    {
      "id": "772d3d06",
      "title": "Rolande_et_Anne-Claude_du_comité_de_Blain-40p-A5-fil",
      "score": 7,
@@ -7853,18 +8333,6 @@
       "paysannerie",
       "agroécologie",
       "agriculture vivrière"
-     ]
-    },
-    {
-     "id": "374d33ef",
-     "title": "Les seigneurs de la terre : propriétaires fonciers transnationaux, inégalités et plaidoyer pour la redistribution",
-     "score": 9,
-     "weight": 9,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "agroecolog",
-      "souveraineté alimentaire",
-      "food sovereignty"
      ]
     },
     {
@@ -7934,6 +8402,19 @@
      ]
     },
     {
+     "id": "c9142931",
+     "title": "Nyéléni Newsletter n° 62 — Building global solidarity for systemic transformation",
+     "score": 8,
+     "weight": 9,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "e41de87d",
      "title": "La femme de ménage face aux inégalités socio-foncières à l'ouest de la Côte d'Ivoire : le défi de l'autosuffisance alimentaire contrarié par les pratiques foncières endogènes",
      "score": 9,
@@ -7942,18 +8423,6 @@
      "matched_on": [
       "paysannerie",
       "agriculture vivrière"
-     ]
-    },
-    {
-     "id": "be945e68",
-     "title": "Nyéléni Newsletter n° 62 — 3er Foro Nyéléni: construyendo la solidaridad mundial para una transformación sistémica",
-     "score": 8,
-     "weight": 9,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "agroecolog",
-      "souveraineté alimentaire",
-      "soberanía alimentaria"
      ]
     },
     {
@@ -8025,6 +8494,19 @@
      ]
     },
     {
+     "id": "14e0c2aa",
+     "title": "Popular-Manual-FIAN-EN",
+     "score": 7,
+     "weight": 9,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "e9dcfa72",
      "title": "France : Guadeloupe : Grande-Terre : Petit-Canal : Petite paysannerie de la section Campêche",
      "score": 8,
@@ -8033,19 +8515,6 @@
      "matched_on": [
       "paysannerie",
       "agriculture vivrière"
-     ]
-    },
-    {
-     "id": "c9142931",
-     "title": "Nyéléni Newsletter n° 62 — Building global solidarity for systemic transformation",
-     "score": 8,
-     "weight": 9,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "agroécologie",
-      "agroecolog",
-      "souveraineté alimentaire",
-      "food sovereignty"
      ]
     },
     {
@@ -8118,6 +8587,20 @@
      ]
     },
     {
+     "id": "ec32d5cd",
+     "title": "Right to Food and Nutrition Watch 2026",
+     "score": 7,
+     "weight": 9,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "food sovereignty",
+      "peasant agriculture"
+     ]
+    },
+    {
      "id": "3d9a76fb",
      "title": "Die Industrielle Landwirtschaft und das Klimachaos (version allemande — booklet)",
      "score": 6,
@@ -8138,19 +8621,6 @@
      "matched_on": [
       "paysannerie",
       "agriculture vivrière"
-     ]
-    },
-    {
-     "id": "ec32d5cd",
-     "title": "Right to Food and Nutrition Watch 2026",
-     "score": 6,
-     "weight": 9,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "agroécologie",
-      "agroecolog",
-      "souveraineté alimentaire",
-      "food sovereignty"
      ]
     },
     {
@@ -8220,6 +8690,19 @@
      ]
     },
     {
+     "id": "5ce178c6",
+     "title": "FIAN International — Strategic Plan 2024-2030",
+     "score": 6,
+     "weight": 9,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "ba64641a",
      "title": "Récupération de terres — Bejuco",
      "score": 9,
@@ -8239,19 +8722,6 @@
      "matched_on": [
       "paysannerie",
       "agriculture vivrière"
-     ]
-    },
-    {
-     "id": "5ce178c6",
-     "title": "FIAN International — Strategic Plan 2024-2030",
-     "score": 6,
-     "weight": 9,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "agroécologie",
-      "agroecolog",
-      "souveraineté alimentaire",
-      "food sovereignty"
      ]
     },
     {
@@ -8319,19 +8789,8 @@
      ]
     },
     {
-     "id": "b4712d32",
-     "title": "Agricultures libertaires DIY",
-     "score": 8,
-     "weight": 5,
-     "source": "Infokiosques.net — Paysannerie & ruralité",
-     "matched_on": [
-      "paysannerie",
-      "agriculture vivrière"
-     ]
-    },
-    {
      "id": "9f1055f3",
-     "title": "Télécharger le PDF",
+     "title": "FIAN International — Annual Report 2023",
      "score": 6,
      "weight": 9,
      "source": "FIAN International — publications (WP REST)",
@@ -8340,6 +8799,17 @@
       "agroecolog",
       "souveraineté alimentaire",
       "food sovereignty"
+     ]
+    },
+    {
+     "id": "b4712d32",
+     "title": "Agricultures libertaires DIY",
+     "score": 8,
+     "weight": 5,
+     "source": "Infokiosques.net — Paysannerie & ruralité",
+     "matched_on": [
+      "paysannerie",
+      "agriculture vivrière"
      ]
     },
     {
@@ -8469,16 +8939,14 @@
      ]
     },
     {
-     "id": "222b7a7f",
-     "title": "Télécharger le PDF",
+     "id": "ab66fd6c",
+     "title": "Nyéléni Newsletter n° 62 — 3e Forum Nyéléni : construire la solidarité mondiale pour une transformation systémique",
      "score": 8,
      "weight": 8,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "agroécologie",
-      "agroecolog",
-      "souveraineté alimentaire",
-      "food sovereignty"
+      "souveraineté alimentaire"
      ]
     },
     {
@@ -8536,6 +9004,19 @@
      ]
     },
     {
+     "id": "87cdaba8",
+     "title": "FIAN International — Annual Report 2013",
+     "score": 7,
+     "weight": 8,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "c2ab1111",
      "title": "Cultiver ou mourir",
      "score": 9,
@@ -8544,17 +9025,6 @@
      "matched_on": [
       "paysannerie",
       "agriculture vivrière",
-      "souveraineté alimentaire"
-     ]
-    },
-    {
-     "id": "ab66fd6c",
-     "title": "Nyéléni Newsletter n° 62 — 3e Forum Nyéléni : construire la solidarité mondiale pour une transformation systémique",
-     "score": 8,
-     "weight": 8,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "agroécologie",
       "souveraineté alimentaire"
      ]
     },
@@ -8599,12 +9069,14 @@
      ]
     },
     {
-     "id": "e624b425",
-     "title": "Democracy Not for Sale — The Struggle for Food Sovereignty in the Age of Austerity in Greece",
-     "score": 7,
+     "id": "c2fb7eb0",
+     "title": "Rural women care and agrochemicals",
+     "score": 6,
      "weight": 8,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
+      "agroécologie",
+      "agroecolog",
       "souveraineté alimentaire",
       "food sovereignty"
      ]
@@ -8652,6 +9124,19 @@
      ]
     },
     {
+     "id": "e4299d1e",
+     "title": "mujeres cuidado y agrotoxicos",
+     "score": 6,
+     "weight": 8,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "soberanía alimentaria"
+     ]
+    },
+    {
      "id": "2e5629b5",
      "title": "Que reste-t-il du champ des possibles sur la ZAD ?",
      "score": 7,
@@ -8661,19 +9146,6 @@
       "paysannerie",
       "agroécologie",
       "agriculture vivrière"
-     ]
-    },
-    {
-     "id": "c2fb7eb0",
-     "title": "Rural women care and agrochemicals",
-     "score": 6,
-     "weight": 8,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "agroécologie",
-      "agroecolog",
-      "souveraineté alimentaire",
-      "food sovereignty"
      ]
     },
     {
@@ -8716,16 +9188,16 @@
      ]
     },
     {
-     "id": "e4299d1e",
-     "title": "mujeres cuidado y agrotoxicos",
+     "id": "959506bb",
+     "title": "Supermarket Watch Bulletin, September 2025 — The health and nutritional costs of supermarkets",
      "score": 6,
      "weight": 8,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "agroécologie",
-      "agroecolog",
+      "agriculture paysanne",
       "souveraineté alimentaire",
-      "soberanía alimentaria"
+      "food sovereignty",
+      "peasant agriculture"
      ]
     },
     {
@@ -8767,6 +9239,19 @@
      ]
     },
     {
+     "id": "5f108808",
+     "title": "Ensure the right to food for all and everywhere! — CSO statement on the conference “Policies against Hunger 2025”",
+     "score": 8,
+     "weight": 7,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "642889b8",
      "title": "Marcel, paysan indéracinable",
      "score": 9,
@@ -8774,19 +9259,6 @@
      "source": "Infokiosques.net — Paysannerie & ruralité",
      "matched_on": [
       "paysannerie"
-     ]
-    },
-    {
-     "id": "959506bb",
-     "title": "Supermarket Watch Bulletin, September 2025 — The health and nutritional costs of supermarkets",
-     "score": 6,
-     "weight": 8,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "agriculture paysanne",
-      "souveraineté alimentaire",
-      "food sovereignty",
-      "peasant agriculture"
      ]
     },
     {
@@ -8817,19 +9289,9 @@
      ]
     },
     {
-     "id": "c8d42f2f",
-     "title": "On nous appelle les paysans",
-     "score": 9,
-     "weight": 3,
-     "source": "Infokiosques.net — Paysannerie & ruralité",
-     "matched_on": [
-      "paysannerie"
-     ]
-    },
-    {
-     "id": "5f108808",
-     "title": "Ensure the right to food for all and everywhere! — CSO statement on the conference “Policies against Hunger 2025”",
-     "score": 8,
+     "id": "37925367",
+     "title": "FIAN International — Annual Report 2015",
+     "score": 6,
      "weight": 7,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
@@ -8837,6 +9299,16 @@
       "agroecolog",
       "souveraineté alimentaire",
       "food sovereignty"
+     ]
+    },
+    {
+     "id": "c8d42f2f",
+     "title": "On nous appelle les paysans",
+     "score": 9,
+     "weight": 3,
+     "source": "Infokiosques.net — Paysannerie & ruralité",
+     "matched_on": [
+      "paysannerie"
      ]
     },
     {
@@ -8869,15 +9341,17 @@
      ]
     },
     {
-     "id": "933dbf6f",
-     "title": "Control popular sobre la tierra, el agua y los territorios: reforma agraria para la alimentación, la vida y la dignidad",
-     "score": 9,
-     "weight": 6,
+     "id": "0c8968e4",
+     "title": "FIAN International — Annual Report 2014",
+     "score": 6,
+     "weight": 7,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
+      "paysannerie",
       "agroecolog",
+      "agriculture paysanne",
       "souveraineté alimentaire",
-      "soberanía alimentaria"
+      "food sovereignty"
      ]
     },
     {
@@ -8908,6 +9382,18 @@
      ]
     },
     {
+     "id": "933dbf6f",
+     "title": "Control popular sobre la tierra, el agua y los territorios: reforma agraria para la alimentación, la vida y la dignidad",
+     "score": 9,
+     "weight": 6,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroecolog",
+      "souveraineté alimentaire",
+      "soberanía alimentaria"
+     ]
+    },
+    {
      "id": "79cc5801",
      "title": "Campagnes à vendre — Le miroir aux illusions",
      "score": 7,
@@ -8915,17 +9401,6 @@
      "source": "Infokiosques.net — Paysannerie & ruralité",
      "matched_on": [
       "paysannerie"
-     ]
-    },
-    {
-     "id": "14e0c2aa",
-     "title": "Popular-Manual-FIAN-EN",
-     "score": 8,
-     "weight": 6,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "souveraineté alimentaire",
-      "food sovereignty"
      ]
     },
     {
@@ -8956,14 +9431,12 @@
      ]
     },
     {
-     "id": "7b1d7b69",
-     "title": "FIAN International — Strategic Plan 2024-2030 (Short Version)",
+     "id": "e624b425",
+     "title": "Democracy Not for Sale — The Struggle for Food Sovereignty in the Age of Austerity in Greece",
      "score": 8,
      "weight": 6,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "agroécologie",
-      "agroecolog",
       "souveraineté alimentaire",
       "food sovereignty"
      ]
@@ -8998,6 +9471,19 @@
      ]
     },
     {
+     "id": "7b1d7b69",
+     "title": "FIAN International — Strategic Plan 2024-2030 (Short Version)",
+     "score": 8,
+     "weight": 6,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agroécologie",
+      "agroecolog",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "f73fab0a",
      "title": "Aveux complets des véritables mobiles du crime commis au CIRAD le 5 juin 1999 (version intégrale)",
      "score": 6,
@@ -9005,17 +9491,6 @@
      "source": "Infokiosques.net — Paysannerie & ruralité",
      "matched_on": [
       "paysannerie"
-     ]
-    },
-    {
-     "id": "919f5854",
-     "title": "Land, Climate and Inequality — Redistributive Agrarian Reform at the Heart of Climate Policy",
-     "score": 8,
-     "weight": 5,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "souveraineté alimentaire",
-      "food sovereignty"
      ]
     },
     {
@@ -9046,14 +9521,15 @@
      ]
     },
     {
-     "id": "dd0037aa",
-     "title": "Intervención oral de pescadores de Panamá ante el Grupo de Trabajo sobre los derechos de los campesinos",
+     "id": "222b7a7f",
+     "title": "FIAN International — Annual Report 2025",
      "score": 7,
-     "weight": 5,
+     "weight": 6,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
+      "agroécologie",
+      "agroecolog",
       "souveraineté alimentaire",
-      "soberanía alimentaria",
       "food sovereignty"
      ]
     },
@@ -9086,15 +9562,15 @@
      ]
     },
     {
-     "id": "12331bfc",
-     "title": "Spa Gaza Lebanon v2",
-     "score": 6,
-     "weight": 5,
+     "id": "5696ed0a",
+     "title": "FIAN Internacional — Informe anual 2013",
+     "score": 7,
+     "weight": 6,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "agroécologie",
       "souveraineté alimentaire",
-      "soberanía alimentaria"
+      "soberanía alimentaria",
+      "campesinado"
      ]
     },
     {
@@ -9124,15 +9600,15 @@
      ]
     },
     {
-     "id": "7335d14a",
-     "title": "Eng Gaza Lebanon v2",
-     "score": 6,
+     "id": "63a91556",
+     "title": "Los señores de la tierra: terratenientes transnacionales, desigualdad y el imperativo de la redistribución",
+     "score": 8,
      "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "agroécologie",
+      "agroecolog",
       "souveraineté alimentaire",
-      "food sovereignty"
+      "soberanía alimentaria"
      ]
     },
     {
@@ -9162,9 +9638,9 @@
      ]
     },
     {
-     "id": "42cc6d95",
-     "title": "Nyéléni Newsletter n° 65 — Against the tide of industrial aquaculture",
-     "score": 6,
+     "id": "919f5854",
+     "title": "Land, Climate and Inequality — Redistributive Agrarian Reform at the Heart of Climate Policy",
+     "score": 8,
      "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
@@ -9202,13 +9678,14 @@
      ]
     },
     {
-     "id": "5df9e663",
-     "title": "Nyéléni Newsletter n° 63 — Rethinking global trade in times of geopolitical tensions",
-     "score": 6,
+     "id": "dd0037aa",
+     "title": "Intervención oral de pescadores de Panamá ante el Grupo de Trabajo sobre los derechos de los campesinos",
+     "score": 7,
      "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "souveraineté alimentaire",
+      "soberanía alimentaria",
       "food sovereignty"
      ]
     },
@@ -9240,14 +9717,15 @@
      ]
     },
     {
-     "id": "42c5d25b",
-     "title": "Rising Tides, Shrinking Coasts, and Sinking Rights — Climate Crisis and the Struggles of Fisher Peoples",
-     "score": 6,
+     "id": "376d3d71",
+     "title": "FIAN Internacional — Informe anual 2012",
+     "score": 7,
      "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
+      "agriculture paysanne",
       "souveraineté alimentaire",
-      "food sovereignty"
+      "soberanía alimentaria"
      ]
     },
     {
@@ -9278,14 +9756,14 @@
      ]
     },
     {
-     "id": "ea64f00a",
-     "title": "Industrial Aquaculture: Better Production, Better Nutrition, Better Environment, and Better Life?",
+     "id": "496c71e7",
+     "title": "FIAN Internacional — Informe anual 2007",
      "score": 7,
-     "weight": 4,
+     "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "souveraineté alimentaire",
-      "food sovereignty"
+      "soberanía alimentaria"
      ]
     },
     {
@@ -9317,13 +9795,15 @@
      ]
     },
     {
-     "id": "b39f19f3",
-     "title": "Nyéléni Newsletter n° 65 — À contre-courant de l'aquaculture industrielle",
-     "score": 7,
-     "weight": 4,
+     "id": "12331bfc",
+     "title": "Spa Gaza Lebanon v2",
+     "score": 6,
+     "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "souveraineté alimentaire"
+      "agroécologie",
+      "souveraineté alimentaire",
+      "soberanía alimentaria"
      ]
     },
     {
@@ -9354,13 +9834,15 @@
      ]
     },
     {
-     "id": "dc2d3b41",
-     "title": "Tchad -Rapport parallèle",
-     "score": 7,
-     "weight": 4,
+     "id": "7335d14a",
+     "title": "Eng Gaza Lebanon v2",
+     "score": 6,
+     "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "souveraineté alimentaire"
+      "agroécologie",
+      "souveraineté alimentaire",
+      "food sovereignty"
      ]
     },
     {
@@ -9390,14 +9872,14 @@
      ]
     },
     {
-     "id": "37bd54df",
-     "title": "Télécharger le PDF",
-     "score": 7,
-     "weight": 4,
+     "id": "42cc6d95",
+     "title": "Nyéléni Newsletter n° 65 — Against the tide of industrial aquaculture",
+     "score": 6,
+     "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "agroécologie",
-      "agroecolog"
+      "souveraineté alimentaire",
+      "food sovereignty"
      ]
     },
     {
@@ -9428,14 +9910,14 @@
      ]
     },
     {
-     "id": "8a3c9731",
-     "title": "Nyéléni Newsletter n° 65 — A contracorriente de la acuicultura industrial",
+     "id": "5df9e663",
+     "title": "Nyéléni Newsletter n° 63 — Rethinking global trade in times of geopolitical tensions",
      "score": 6,
-     "weight": 4,
+     "weight": 5,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "souveraineté alimentaire",
-      "soberanía alimentaria"
+      "food sovereignty"
      ]
     },
     {
@@ -9465,14 +9947,14 @@
      ]
     },
     {
-     "id": "d66df724",
-     "title": "fian-ar-2017-sppdf",
-     "score": 6,
+     "id": "374d33ef",
+     "title": "Les seigneurs de la terre : propriétaires fonciers transnationaux, inégalités et plaidoyer pour la redistribution",
+     "score": 9,
      "weight": 4,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "souveraineté alimentaire",
-      "soberanía alimentaria"
+      "agroécologie",
+      "souveraineté alimentaire"
      ]
     },
     {
@@ -9503,12 +9985,13 @@
      ]
     },
     {
-     "id": "968153fd",
-     "title": "Nyéléni Newsletter n° 56 — Blue finance and blue grabbing",
+     "id": "ea64f00a",
+     "title": "Industrial Aquaculture: Better Production, Better Nutrition, Better Environment, and Better Life?",
      "score": 8,
-     "weight": 3,
+     "weight": 4,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
+      "agroécologie",
       "souveraineté alimentaire",
       "food sovereignty"
      ]
@@ -9541,14 +10024,14 @@
      ]
     },
     {
-     "id": "9cdafdf8",
-     "title": "Download PDF",
-     "score": 7,
-     "weight": 3,
+     "id": "42c5d25b",
+     "title": "Rising Tides, Shrinking Coasts, and Sinking Rights — Climate Crisis and the Struggles of Fisher Peoples",
+     "score": 8,
+     "weight": 4,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "souveraineté alimentaire",
-      "soberanía alimentaria"
+      "food sovereignty"
      ]
     },
     {
@@ -9579,13 +10062,14 @@
      ]
     },
     {
-     "id": "6d51799a",
-     "title": "Download PDF",
-     "score": 7,
-     "weight": 3,
+     "id": "e54a1274",
+     "title": "Extractivismo y despojo en Senegal – Los casos de Koudiadiène, Pambal y Diogo",
+     "score": 8,
+     "weight": 4,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "food sovereignty"
+      "soberanía alimentaria",
+      "campesinado"
      ]
     },
     {
@@ -9616,10 +10100,10 @@
      ]
     },
     {
-     "id": "8ccdc5f7",
-     "title": "fian-ar-2017-enpdf",
-     "score": 7,
-     "weight": 3,
+     "id": "fcdf80e8",
+     "title": "FIAN International — Annual Report 2006",
+     "score": 8,
+     "weight": 4,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "souveraineté alimentaire",
@@ -9654,15 +10138,13 @@
      ]
     },
     {
-     "id": "d42d7a15",
-     "title": "Liste des questions au gouvernement burkinabé",
-     "score": 6,
-     "weight": 3,
+     "id": "b39f19f3",
+     "title": "Nyéléni Newsletter n° 65 — À contre-courant de l'aquaculture industrielle",
+     "score": 7,
+     "weight": 4,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "paysannerie",
-      "agroécologie",
-      "agriculture paysanne"
+      "souveraineté alimentaire"
      ]
     },
     {
@@ -9691,14 +10173,13 @@
      ]
     },
     {
-     "id": "ec814adb",
-     "title": "fian-ar-2016-sppdf",
-     "score": 6,
-     "weight": 3,
+     "id": "dc2d3b41",
+     "title": "Tchad -Rapport parallèle",
+     "score": 7,
+     "weight": 4,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "souveraineté alimentaire",
-      "soberanía alimentaria"
+      "souveraineté alimentaire"
      ]
     },
     {
@@ -9728,14 +10209,14 @@
      ]
     },
     {
-     "id": "cd37af79",
-     "title": "fian-ar-2016-enpdf",
-     "score": 6,
-     "weight": 3,
+     "id": "37bd54df",
+     "title": "FIAN International — Annual Report 2021",
+     "score": 7,
+     "weight": 4,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "souveraineté alimentaire",
-      "food sovereignty"
+      "agroécologie",
+      "agroecolog"
      ]
     },
     {
@@ -9762,6 +10243,18 @@
      "matched_on": [
       "agroécologie",
       "agroecolog"
+     ]
+    },
+    {
+     "id": "646bb35f",
+     "title": "FIAN International — Annual Report 2012",
+     "score": 7,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agriculture paysanne",
+      "souveraineté alimentaire",
+      "food sovereignty"
      ]
     },
     {
@@ -9793,6 +10286,18 @@
      ]
     },
     {
+     "id": "7b09b4da",
+     "title": "FIAN International — Annual Report 2010",
+     "score": 7,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "agriculture paysanne",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "8368f2e7",
      "title": "brochure_EN",
      "score": 9,
@@ -9816,6 +10321,17 @@
      "matched_on": [
       "paysannerie",
       "agroecolog"
+     ]
+    },
+    {
+     "id": "fa136631",
+     "title": "FIAN Internacional — Informe anual 2009",
+     "score": 7,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "soberanía alimentaria"
      ]
     },
     {
@@ -9845,6 +10361,17 @@
      ]
     },
     {
+     "id": "83e62862",
+     "title": "FIAN International — Annual Report 2007",
+     "score": 7,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "800beb3c",
      "title": "Why the right to food sovereignty is crucial for peasants in Europe and worldwide",
      "score": 8,
@@ -9866,6 +10393,17 @@
      "source": "MST Brésil — biblioteca (WP REST API)",
      "matched_on": [
       "paysannerie"
+     ]
+    },
+    {
+     "id": "8a3c9731",
+     "title": "Nyéléni Newsletter n° 65 — A contracorriente de la acuicultura industrial",
+     "score": 6,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "soberanía alimentaria"
      ]
     },
     {
@@ -9896,6 +10434,17 @@
      ]
     },
     {
+     "id": "d66df724",
+     "title": "FIAN Internacional — Informe anual 2017",
+     "score": 6,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "soberanía alimentaria"
+     ]
+    },
+    {
      "id": "5127b9b3",
      "title": "We reject the EU-Mercosur Free Trade Agreement because it violates the rights of peasants and threatens nature",
      "score": 6,
@@ -9921,6 +10470,17 @@
      ]
     },
     {
+     "id": "02ce9be3",
+     "title": "FIAN International — Annual Report 2009",
+     "score": 6,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "db3c57d0",
      "title": "Abhilash (EN) #LVC30YEars",
      "score": 6,
@@ -9942,6 +10502,17 @@
      "source": "MST Brésil — biblioteca (WP REST API)",
      "matched_on": [
       "paysannerie"
+     ]
+    },
+    {
+     "id": "968153fd",
+     "title": "Nyéléni Newsletter n° 56 — Blue finance and blue grabbing",
+     "score": 8,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "food sovereignty"
      ]
     },
     {
@@ -9970,6 +10541,17 @@
      ]
     },
     {
+     "id": "9cdafdf8",
+     "title": "Download PDF",
+     "score": 7,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "soberanía alimentaria"
+     ]
+    },
+    {
      "id": "b2d4d2ce",
      "title": "LVC EN declaration Yaounde Cameroon 2026",
      "score": 9,
@@ -9992,6 +10574,16 @@
      "source": "MST Brésil — biblioteca (WP REST API)",
      "matched_on": [
       "paysannerie"
+     ]
+    },
+    {
+     "id": "6d51799a",
+     "title": "Download PDF",
+     "score": 7,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "food sovereignty"
      ]
     },
     {
@@ -10021,6 +10613,17 @@
      ]
     },
     {
+     "id": "8ccdc5f7",
+     "title": "FIAN International — Annual Report 2017",
+     "score": 7,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "1c2349e3",
      "title": "The Collective Rights of Peasants in the Global Governance of Seeds",
      "score": 9,
@@ -10033,6 +10636,17 @@
       "souveraineté alimentaire",
       "food sovereignty",
       "peasant agriculture"
+     ]
+    },
+    {
+     "id": "632e57e2",
+     "title": "FIAN Internacional — Informe anual 2011",
+     "score": 7,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "soberanía alimentaria"
      ]
     },
     {
@@ -10050,6 +10664,17 @@
      ]
     },
     {
+     "id": "af5a19d1",
+     "title": "FIAN International — Annual Report 2011",
+     "score": 7,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
      "id": "72751dba",
      "title": "Discours lors de la cérémonie de transition, 30 novembre 2021",
      "score": 9,
@@ -10061,6 +10686,18 @@
       "agriculture vivrière",
       "agriculture paysanne",
       "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "d42d7a15",
+     "title": "Liste des questions au gouvernement burkinabé",
+     "score": 6,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "paysannerie",
+      "agroécologie",
+      "agriculture paysanne"
      ]
     },
     {
@@ -10078,6 +10715,17 @@
      ]
     },
     {
+     "id": "ec814adb",
+     "title": "FIAN Internacional — Informe anual 2016",
+     "score": 6,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "soberanía alimentaria"
+     ]
+    },
+    {
      "id": "9c7a86e1",
      "title": "The Right to Food Sovereignty – public peasant consultation",
      "score": 9,
@@ -10087,6 +10735,17 @@
       "paysannerie",
       "agroécologie",
       "agriculture vivrière",
+      "souveraineté alimentaire",
+      "food sovereignty"
+     ]
+    },
+    {
+     "id": "cd37af79",
+     "title": "FIAN International — Annual Report 2016",
+     "score": 6,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
       "souveraineté alimentaire",
       "food sovereignty"
      ]
@@ -10107,6 +10766,17 @@
      ]
     },
     {
+     "id": "c10e9cfa",
+     "title": "FIAN Internacional — Informe anual 2008",
+     "score": 6,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "soberanía alimentaria"
+     ]
+    },
+    {
      "id": "21b4af5f",
      "title": "Agroecological Revolution",
      "score": 9,
@@ -10118,6 +10788,17 @@
       "agroecolog",
       "agriculture vivrière",
       "souveraineté alimentaire"
+     ]
+    },
+    {
+     "id": "2d7a8d28",
+     "title": "FIAN International — Annual Report 2008",
+     "score": 6,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "souveraineté alimentaire",
+      "food sovereignty"
      ]
     },
     {
@@ -13212,6 +13893,17 @@
      ]
     },
     {
+     "id": "8689e793",
+     "title": "Colombian-Peace-Agreement-English-Translation",
+     "score": 8,
+     "weight": 5,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "paysannerie",
+      "souveraineté alimentaire"
+     ]
+    },
+    {
      "id": "5cfca120",
      "title": "Contra-COP dos Povos Africanos, em Senegal, reuniu participantes de mais de 20 países",
      "score": 7,
@@ -13637,7 +14329,7 @@
    "slug": "land-back-autochtones",
    "titre": "Land Back & souverainetés autochtones",
    "chapo": "Restituer la terre aux peuples premiers : Land Back en Amérique du Nord, terras indígenas, autonomies territoriales. La critique de la propriété coloniale et les luttes pour la souveraineté.",
-   "doc_count": 214,
+   "doc_count": 221,
    "docs": [
     "bd44cc6a",
     "5a26bb5f",
@@ -13650,11 +14342,11 @@
     "16fe173f",
     "a91bd215",
     "2bf90eb8",
+    "f069fd66",
     "a7025fb3",
     "1e70bd7f",
     "e40b3977",
-    "a4ef416a",
-    "c8c07bb1",
+    "14e0c2aa",
     "8413ce56",
     "e8ee5514",
     "df13538a",
@@ -13669,7 +14361,8 @@
     "5ea6c0cc",
     "39441dfc",
     "6125738a",
-    "933dbf6f",
+    "a4ef416a",
+    "83e62862",
     "f5977eb9",
     "c0264ecd",
     "55506440",
@@ -13678,7 +14371,7 @@
     "6cf221ce",
     "0ae5dad8",
     "9f9feb74",
-    "968153fd",
+    "c8c07bb1",
     "3fe8867b",
     "f4101e7a",
     "597a51e1",
@@ -13686,7 +14379,7 @@
     "b877caba",
     "78299ef6",
     "581a53c8",
-    "5f108808",
+    "933dbf6f",
     "2c9a5575",
     "85b04e36",
     "3e56bb98",
@@ -13694,38 +14387,44 @@
     "3edc59bf",
     "684ffd64",
     "8d3d14cf",
-    "e6dc3703",
+    "968153fd",
     "8b15433d",
     "108b91ac",
     "c85c6074",
     "53b33470",
     "3ab1a62b",
-    "dd0037aa",
+    "5f108808",
     "3dbfb81d",
     "3d56fb12",
     "bdaf5ec0",
     "38ce6806",
     "9975470e",
-    "8a3c9731",
+    "fcdf80e8",
     "ecbac40f",
     "9db8fd72",
     "3ba4b54f",
-    "42cc6d95",
+    "e6dc3703",
     "e6d797da",
     "48a47a8f",
-    "c2fb7eb0",
+    "222b7a7f",
     "d9dd0148",
     "9473bead",
+    "dd0037aa",
     "115993e5",
     "daaa0f43",
+    "496c71e7",
     "466a50e7",
     "ac638fb6",
+    "8a3c9731",
     "27c5e053",
     "8741a8e6",
+    "42cc6d95",
     "0ab0211d",
     "a1f23085",
+    "c2fb7eb0",
     "942d2c31",
     "f6812800",
+    "0c8968e4",
     "cb28e79a",
     "79c9723c",
     "c8842f31",
@@ -13982,6 +14681,18 @@
      ]
     },
     {
+     "id": "f069fd66",
+     "title": "Pour une écologisation du droit du développement durable",
+     "score": 6,
+     "weight": 5,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "autochtone",
+      "indigène",
+      "droit coutumier"
+     ]
+    },
+    {
      "id": "a7025fb3",
      "title": "Climate justice, commons, and degrowth",
      "score": 9,
@@ -14014,23 +14725,13 @@
      ]
     },
     {
-     "id": "a4ef416a",
-     "title": "Étienne Le Roy. Pourquoi et comment la juridicité des communs s'est-elle imposée dans nos travaux fonciers?, Récit d'une initiation. Regards sur le foncier, n° 8, Comité technique ''Foncier & développement''/ AFD/ MEAE, 2019",
-     "score": 6,
+     "id": "14e0c2aa",
+     "title": "Popular-Manual-FIAN-EN",
+     "score": 7,
      "weight": 4,
-     "source": "HAL — communs fonciers",
-     "matched_on": [
-      "autochtone",
-      "droit coutumier"
-     ]
-    },
-    {
-     "id": "c8c07bb1",
-     "title": "Contrôle des peuples sur la terre, l'eau et les territoires : réforme agraire pour l'alimentation, la vie et la dignité",
-     "score": 9,
-     "weight": 3,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
+      "land back",
       "autochtone"
      ]
     },
@@ -14191,13 +14892,25 @@
      ]
     },
     {
-     "id": "933dbf6f",
-     "title": "Control popular sobre la tierra, el agua y los territorios: reforma agraria para la alimentación, la vida y la dignidad",
-     "score": 9,
-     "weight": 3,
+     "id": "a4ef416a",
+     "title": "Étienne Le Roy. Pourquoi et comment la juridicité des communs s'est-elle imposée dans nos travaux fonciers?, Récit d'une initiation. Regards sur le foncier, n° 8, Comité technique ''Foncier & développement''/ AFD/ MEAE, 2019",
+     "score": 6,
+     "weight": 4,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "autochtone",
+      "droit coutumier"
+     ]
+    },
+    {
+     "id": "83e62862",
+     "title": "FIAN International — Annual Report 2007",
+     "score": 7,
+     "weight": 4,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
-      "autochtone"
+      "autochtone",
+      "indigène"
      ]
     },
     {
@@ -14227,11 +14940,10 @@
     {
      "id": "55506440",
      "title": "FLORESCER DOS FEMINISMOS NA LUTA DAS MULHERES INDÍGENAS E CAMPONESAS DA AMÉRICA LATINA",
-     "score": 9,
-     "weight": 4,
+     "score": 8,
+     "weight": 3,
      "source": "discovery (openalex)",
      "matched_on": [
-      "autochtone",
       "indigène"
      ]
     },
@@ -14292,9 +15004,9 @@
      ]
     },
     {
-     "id": "968153fd",
-     "title": "Nyéléni Newsletter n° 56 — Blue finance and blue grabbing",
-     "score": 8,
+     "id": "c8c07bb1",
+     "title": "Contrôle des peuples sur la terre, l'eau et les territoires : réforme agraire pour l'alimentation, la vie et la dignité",
+     "score": 9,
      "weight": 3,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
@@ -14381,9 +15093,9 @@
      ]
     },
     {
-     "id": "5f108808",
-     "title": "Ensure the right to food for all and everywhere! — CSO statement on the conference “Policies against Hunger 2025”",
-     "score": 8,
+     "id": "933dbf6f",
+     "title": "Control popular sobre la tierra, el agua y los territorios: reforma agraria para la alimentación, la vida y la dignidad",
+     "score": 9,
      "weight": 3,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
@@ -14469,9 +15181,9 @@
      ]
     },
     {
-     "id": "e6dc3703",
-     "title": "portada defensores",
-     "score": 7,
+     "id": "968153fd",
+     "title": "Nyéléni Newsletter n° 56 — Blue finance and blue grabbing",
+     "score": 8,
      "weight": 3,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
@@ -14534,9 +15246,9 @@
      ]
     },
     {
-     "id": "dd0037aa",
-     "title": "Intervención oral de pescadores de Panamá ante el Grupo de Trabajo sobre los derechos de los campesinos",
-     "score": 7,
+     "id": "5f108808",
+     "title": "Ensure the right to food for all and everywhere! — CSO statement on the conference “Policies against Hunger 2025”",
+     "score": 8,
      "weight": 3,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
@@ -14598,12 +15310,13 @@
      ]
     },
     {
-     "id": "8a3c9731",
-     "title": "Nyéléni Newsletter n° 65 — A contracorriente de la acuicultura industrial",
-     "score": 6,
+     "id": "fcdf80e8",
+     "title": "FIAN International — Annual Report 2006",
+     "score": 8,
      "weight": 3,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
+      "land back",
       "autochtone"
      ]
     },
@@ -14640,9 +15353,9 @@
      ]
     },
     {
-     "id": "42cc6d95",
-     "title": "Nyéléni Newsletter n° 65 — Against the tide of industrial aquaculture",
-     "score": 6,
+     "id": "e6dc3703",
+     "title": "portada defensores",
+     "score": 7,
      "weight": 3,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
@@ -14673,9 +15386,9 @@
      ]
     },
     {
-     "id": "c2fb7eb0",
-     "title": "Rural women care and agrochemicals",
-     "score": 6,
+     "id": "222b7a7f",
+     "title": "FIAN International — Annual Report 2025",
+     "score": 7,
      "weight": 3,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
@@ -14705,6 +15418,16 @@
      ]
     },
     {
+     "id": "dd0037aa",
+     "title": "Intervención oral de pescadores de Panamá ante el Grupo de Trabajo sobre los derechos de los campesinos",
+     "score": 7,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
      "id": "115993e5",
      "title": "Solidarity with the struggle of the Sami people in Norway",
      "score": 8,
@@ -14727,6 +15450,16 @@
      ]
     },
     {
+     "id": "496c71e7",
+     "title": "FIAN Internacional — Informe anual 2007",
+     "score": 7,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
      "id": "466a50e7",
      "title": "Declaration on the Protection of Polinators and their Guardians",
      "score": 6,
@@ -14744,6 +15477,16 @@
      "score": 8,
      "weight": 3,
      "source": "MST Brésil — biblioteca (WP REST API)",
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "8a3c9731",
+     "title": "Nyéléni Newsletter n° 65 — A contracorriente de la acuicultura industrial",
+     "score": 6,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "autochtone"
      ]
@@ -14772,6 +15515,16 @@
      ]
     },
     {
+     "id": "42cc6d95",
+     "title": "Nyéléni Newsletter n° 65 — Against the tide of industrial aquaculture",
+     "score": 6,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
      "id": "0ab0211d",
      "title": "Seeds in Peasant and Indigenous Culture, for Food Sovereignty of the Peoples",
      "score": 8,
@@ -14794,6 +15547,16 @@
      ]
     },
     {
+     "id": "c2fb7eb0",
+     "title": "Rural women care and agrochemicals",
+     "score": 6,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
      "id": "942d2c31",
      "title": "Copia di KANDY DECLARATION",
      "score": 9,
@@ -14811,6 +15574,16 @@
      "score": 6,
      "weight": 3,
      "source": "MST Brésil — biblioteca (WP REST API)",
+     "matched_on": [
+      "autochtone"
+     ]
+    },
+    {
+     "id": "0c8968e4",
+     "title": "FIAN International — Annual Report 2014",
+     "score": 6,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "autochtone"
      ]
@@ -16185,7 +16958,7 @@
    "slug": "feminismes-de-la-terre",
    "titre": "Féminismes de la terre",
    "chapo": "Le foncier a un genre. Place des femmes dans les luttes agraires, droits fonciers des femmes, écoféminisme rural, critique de la division genrée du travail de la terre.",
-   "doc_count": 85,
+   "doc_count": 87,
    "docs": [
     "75fe7394",
     "581a53c8",
@@ -16197,12 +16970,14 @@
     "108b91ac",
     "a7025fb3",
     "9e831a55",
+    "55506440",
     "23558b3e",
     "90d56082",
     "b225af88",
     "1ef49d91",
     "16c17fe6",
     "0bf022d5",
+    "28363a4c",
     "1551ff4a",
     "2bf90eb8",
     "7361abcf",
@@ -16395,6 +17170,17 @@
      ]
     },
     {
+     "id": "55506440",
+     "title": "FLORESCER DOS FEMINISMOS NA LUTA DAS MULHERES INDÍGENAS E CAMPONESAS DA AMÉRICA LATINA",
+     "score": 8,
+     "weight": 4,
+     "source": "discovery (openalex)",
+     "matched_on": [
+      "féminisme paysan",
+      "féminisme agraire"
+     ]
+    },
+    {
      "id": "23558b3e",
      "title": "Agenda política. Coalición de Mujeres del Caribe por la Tierra y el Territorio",
      "score": 9,
@@ -16462,6 +17248,18 @@
      "matched_on": [
       "féminisme agraire",
       "femmes et terre"
+     ]
+    },
+    {
+     "id": "28363a4c",
+     "title": "Feminismos ecoterritoriales en América Latina. Entre la violencia patriarcal y extractivista y la interconexión con la naturaleza",
+     "score": 8,
+     "weight": 3,
+     "source": "discovery (openalex)",
+     "matched_on": [
+      "féminisme paysan",
+      "féminisme agraire",
+      "écoféminisme"
      ]
     },
     {
@@ -17255,16 +18053,17 @@
    "slug": "accaparements-resistances",
    "titre": "Accaparements & résistances",
    "chapo": "L'autre face du foncier : land grabbing, concessions, accaparements au Sud comme au Nord, et les résistances qui s'y opposent. Enquêtes et contre-cartographies.",
-   "doc_count": 266,
+   "doc_count": 284,
    "docs": [
+    "28363a4c",
     "4f01fbcb",
-    "e54a1274",
     "78299ef6",
     "0955f468",
+    "ec32d5cd",
     "950381ec",
     "b0917bdf",
     "ab3b2eb1",
-    "28363a4c",
+    "5d79cac8",
     "32ccb418",
     "54f18780",
     "187000d0",
@@ -17273,19 +18072,22 @@
     "e8ee5514",
     "1e70bd7f",
     "a54f94c8",
+    "21b48d3a",
     "55db5001",
     "aa5d50ec",
     "83b6390f",
-    "d647480f",
     "a7025fb3",
     "85a0da6c",
     "1ce39b6d",
+    "4f785d36",
+    "5eab2b55",
     "44533d13",
-    "919f5854",
     "0ae5dad8",
     "c0264ecd",
+    "7cd3cb4b",
     "38ce6806",
     "b225af88",
+    "17491f6d",
     "3fe8867b",
     "9f16b851",
     "b8a9d650",
@@ -17293,108 +18095,122 @@
     "b8b0bfd8",
     "c28e65f0",
     "83e37da3",
-    "5f5dadd2",
     "d3f34151",
     "f36ccd77",
-    "ec32d5cd",
     "3ab1a62b",
     "942d2c31",
+    "e54a1274",
     "cd323239",
     "8d3d14cf",
+    "d647480f",
     "83eafaac",
     "fcb58745",
     "1d909eda",
     "ea71c1cb",
     "fb76b5a1",
-    "7b89d6d1",
     "30f54000",
-    "7cd3cb4b",
     "16fe173f",
     "296bf0fd",
+    "7b09b4da",
     "ec46400e",
+    "5f5dadd2",
     "7d4cb4f0",
     "f640d991",
     "3d9a76fb",
     "23558b3e",
-    "572794b2",
     "a83a3021",
-    "c8c07bb1",
     "037cb37e",
     "9e63b27b",
+    "e624b425",
     "9da13ea1",
+    "7b89d6d1",
     "961e54e4",
     "f75b67b2",
     "c2ab1111",
-    "e5341cc9",
     "bc65041c",
-    "374d33ef",
     "782b7ee8",
     "155e1e25",
+    "919f5854",
     "53b33470",
+    "572794b2",
     "e0571d65",
     "cede62b7",
     "f7775b72",
-    "dc2d3b41",
     "d7fd21ca",
     "92a7c4e9",
+    "14e0c2aa",
+    "e5341cc9",
     "95ced9d7",
-    "37bd54df",
     "e0c37afa",
     "c794c8c2",
+    "1f67389c",
     "f9be42fe",
     "e1d2158e",
-    "8ccdc5f7",
     "1c8437cd",
     "85aa1837",
+    "5696ed0a",
     "2ab410d3",
-    "d66df724",
     "85ac1cdf",
     "5a9397e7",
+    "646bb35f",
     "d992c836",
-    "7b09b4da",
     "4ac23f59",
     "73da28ae",
-    "fa136631",
+    "37925367",
     "1c2349e3",
-    "933dbf6f",
+    "0c8968e4",
     "cb28e79a",
-    "63a91556",
+    "c8c07bb1",
     "41df6222",
-    "968153fd",
+    "dc2d3b41",
     "7f2e2b9c",
-    "ab66fd6c",
+    "37bd54df",
     "839a02a4",
-    "be945e68",
+    "8ccdc5f7",
     "9c7a86e1",
-    "5f108808",
+    "87cdaba8",
     "f92a3135",
-    "eb38f50a",
+    "376d3d71",
     "2675e388",
-    "e6dc3703",
+    "632e57e2",
     "a645411f",
-    "814cb4ca",
+    "af5a19d1",
     "6bbe59d1",
-    "5ce178c6",
+    "fa136631",
     "1ae37e83",
-    "7b1d7b69",
+    "814cb4ca",
     "368caa4a",
-    "55b9b512",
+    "d66df724",
     "8b6ec9a9",
-    "83e62862",
+    "02ce9be3",
     "54f79fac",
+    "933dbf6f",
     "0d65109f",
+    "374d33ef",
     "19d7fa37",
+    "968153fd",
     "f487b2ba",
+    "ab66fd6c",
     "ddfa4463",
+    "be945e68",
     "a4b0d3c1",
+    "5f108808",
     "04c99e3c",
+    "eb38f50a",
     "3bd24f3c",
+    "e6dc3703",
     "8f2fc293",
+    "5ce178c6",
     "b2d4d2ce",
+    "7b1d7b69",
     "75fe7394",
+    "63a91556",
     "5a26bb5f",
+    "55b9b512",
     "c9921379",
+    "222b7a7f",
     "3ce78398",
+    "2d7a8d28",
     "3d30032a",
     "670cac5f",
     "77b106bf",
@@ -17526,6 +18342,19 @@
    ],
    "docs_detail": [
     {
+     "id": "28363a4c",
+     "title": "Feminismos ecoterritoriales en América Latina. Entre la violencia patriarcal y extractivista y la interconexión con la naturaleza",
+     "score": 8,
+     "weight": 11,
+     "source": "discovery (openalex)",
+     "matched_on": [
+      "accaparement",
+      "acaparamiento",
+      "extractivis",
+      "mégaprojet"
+     ]
+    },
+    {
      "id": "4f01fbcb",
      "title": "Accusacion-TPP-esp.version-final",
      "score": 6,
@@ -17534,18 +18363,6 @@
      "matched_on": [
       "accaparement",
       "land grab",
-      "acaparamiento",
-      "extractivis"
-     ]
-    },
-    {
-     "id": "e54a1274",
-     "title": "Extractivismo y despojo en Senegal – Los casos de Koudiadiène, Pambal y Diogo",
-     "score": 9,
-     "weight": 10,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
       "acaparamiento",
       "extractivis"
      ]
@@ -17571,6 +18388,18 @@
      "matched_on": [
       "accaparement",
       "land grab"
+     ]
+    },
+    {
+     "id": "ec32d5cd",
+     "title": "Right to Food and Nutrition Watch 2026",
+     "score": 7,
+     "weight": 9,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "enclosure"
      ]
     },
     {
@@ -17610,14 +18439,15 @@
      ]
     },
     {
-     "id": "28363a4c",
-     "title": "Feminismos ecoterritoriales en América Latina. Entre la violencia patriarcal y extractivista y la interconexión con la naturaleza",
+     "id": "5d79cac8",
+     "title": "Les régimes de domanialité foncière dans le monde de l'Antiquité à nos jours : une proposition d'architecture juridique",
      "score": 8,
      "weight": 7,
-     "source": "discovery (openalex)",
+     "source": "HAL — communs fonciers",
      "matched_on": [
       "accaparement",
-      "extractivis"
+      "land grab",
+      "enclosure"
      ]
     },
     {
@@ -17712,6 +18542,18 @@
      ]
     },
     {
+     "id": "21b48d3a",
+     "title": "The United Nations Declaration on the rights of peasants and other people working in rural areas",
+     "score": 7,
+     "weight": 5,
+     "source": "discovery (footnote)",
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "enclosure"
+     ]
+    },
+    {
      "id": "55db5001",
      "title": "Let Us Feed the World",
      "score": 8,
@@ -17739,16 +18581,6 @@
      "score": 6,
      "weight": 4,
      "source": "Archive.org — anarchism + land/peasant (strict)",
-     "matched_on": [
-      "enclosure"
-     ]
-    },
-    {
-     "id": "d647480f",
-     "title": "Communs « fonciers », communs « informationnels ». Traits communs et différences.",
-     "score": 9,
-     "weight": 3,
-     "source": "HAL — communs fonciers",
      "matched_on": [
       "enclosure"
      ]
@@ -17784,23 +18616,32 @@
      ]
     },
     {
+     "id": "4f785d36",
+     "title": "Retrouver les paysans",
+     "score": 6,
+     "weight": 3,
+     "source": "HAL — paysannerie / agriculture vivrière",
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "5eab2b55",
+     "title": "Efectos de la formalización de la propiedad de la tierra en el desarrollo rural el caso de Leiva, Nariño",
+     "score": 8,
+     "weight": 3,
+     "source": "discovery (openalex)",
+     "matched_on": [
+      "accaparement",
+      "acaparamiento"
+     ]
+    },
+    {
      "id": "44533d13",
      "title": "Manifesto em defesa dos territórios e soberania alimentar frente aos mercados da natureza",
      "score": 8,
      "weight": 8,
      "source": "MST Brésil — biblioteca (WP REST API)",
-     "matched_on": [
-      "accaparement",
-      "land grab",
-      "enclosure"
-     ]
-    },
-    {
-     "id": "919f5854",
-     "title": "Land, Climate and Inequality — Redistributive Agrarian Reform at the Heart of Climate Policy",
-     "score": 8,
-     "weight": 7,
-     "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "accaparement",
       "land grab",
@@ -17832,6 +18673,19 @@
      ]
     },
     {
+     "id": "7cd3cb4b",
+     "title": "Observatorio del Derecho a la Alimentación y a la Nutrición 2026",
+     "score": 7,
+     "weight": 9,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "acaparamiento",
+      "enclosure"
+     ]
+    },
+    {
      "id": "38ce6806",
      "title": "Bulletin Nyéléni n° 30 – Faire progresser la Souveraineté Alimentaire",
      "score": 9,
@@ -17848,6 +18702,17 @@
      "score": 9,
      "weight": 4,
      "source": "International Land Coalition — latest",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "17491f6d",
+     "title": "Habitat et devenir des communs fonciers",
+     "score": 8,
+     "weight": 5,
+     "source": "HAL — communs fonciers",
      "matched_on": [
       "accaparement",
       "land grab"
@@ -17930,16 +18795,6 @@
      ]
     },
     {
-     "id": "5f5dadd2",
-     "title": "Communs fonciers pour l'habitat dans les Suds",
-     "score": 9,
-     "weight": 3,
-     "source": "HAL — communs fonciers",
-     "matched_on": [
-      "accaparement"
-     ]
-    },
-    {
      "id": "d3f34151",
      "title": "Stop, thief! : the commons, enclosures, and resistance",
      "score": 9,
@@ -17959,17 +18814,6 @@
       "accaparement",
       "land grab",
       "extractivis"
-     ]
-    },
-    {
-     "id": "ec32d5cd",
-     "title": "Right to Food and Nutrition Watch 2026",
-     "score": 6,
-     "weight": 6,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
      ]
     },
     {
@@ -17996,6 +18840,18 @@
      ]
     },
     {
+     "id": "e54a1274",
+     "title": "Extractivismo y despojo en Senegal – Los casos de Koudiadiène, Pambal y Diogo",
+     "score": 8,
+     "weight": 8,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "acaparamiento",
+      "extractivis"
+     ]
+    },
+    {
      "id": "cd323239",
      "title": "Bulletin Nyéléni n° 59 – Vagues de résistance : les communautés de pêcheurs défendent la souveraineté alimentaire",
      "score": 8,
@@ -18013,6 +18869,16 @@
      "source": "International Land Coalition — latest",
      "matched_on": [
       "land grab"
+     ]
+    },
+    {
+     "id": "d647480f",
+     "title": "Communs « fonciers », communs « informationnels ». Traits communs et différences.",
+     "score": 9,
+     "weight": 3,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "enclosure"
      ]
     },
     {
@@ -18070,32 +18936,11 @@
      ]
     },
     {
-     "id": "7b89d6d1",
-     "title": "Communs fonciers pour des villes inclusives",
-     "score": 8,
-     "weight": 3,
-     "source": "HAL — communs fonciers",
-     "matched_on": [
-      "accaparement"
-     ]
-    },
-    {
      "id": "30f54000",
      "title": "relatorioagrocombustiveis2012",
      "score": 8,
      "weight": 5,
      "source": "MST Brésil — biblioteca (WP REST API)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
-     ]
-    },
-    {
-     "id": "7cd3cb4b",
-     "title": "Observatorio del Derecho a la Alimentación y a la Nutrición 2026",
-     "score": 6,
-     "weight": 6,
-     "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "accaparement",
       "land grab"
@@ -18125,6 +18970,17 @@
      ]
     },
     {
+     "id": "7b09b4da",
+     "title": "FIAN International — Annual Report 2010",
+     "score": 7,
+     "weight": 8,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
      "id": "ec46400e",
      "title": "Bulletin Nyéléni n° 17 – Jeunesse et Agriculture",
      "score": 8,
@@ -18133,6 +18989,16 @@
      "matched_on": [
       "accaparement",
       "extractivis"
+     ]
+    },
+    {
+     "id": "5f5dadd2",
+     "title": "Communs fonciers pour l'habitat dans les Suds",
+     "score": 9,
+     "weight": 3,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "accaparement"
      ]
     },
     {
@@ -18179,16 +19045,6 @@
      ]
     },
     {
-     "id": "572794b2",
-     "title": "Les communaux en Europe occidentale: approche historique",
-     "score": 8,
-     "weight": 3,
-     "source": "HAL — communs fonciers",
-     "matched_on": [
-      "enclosure"
-     ]
-    },
-    {
      "id": "a83a3021",
      "title": "NOTA-TAUA-ok",
      "score": 9,
@@ -18197,16 +19053,6 @@
      "matched_on": [
       "accaparement",
       "land grab"
-     ]
-    },
-    {
-     "id": "c8c07bb1",
-     "title": "Contrôle des peuples sur la terre, l'eau et les territoires : réforme agraire pour l'alimentation, la vie et la dignité",
-     "score": 9,
-     "weight": 5,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "accaparement"
      ]
     },
     {
@@ -18233,11 +19079,33 @@
      ]
     },
     {
+     "id": "e624b425",
+     "title": "Democracy Not for Sale — The Struggle for Food Sovereignty in the Age of Austerity in Greece",
+     "score": 8,
+     "weight": 7,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "enclosure"
+     ]
+    },
+    {
      "id": "9da13ea1",
      "title": "Télécharger le rapport complet Nyéléni 2007 (format PDF)",
      "score": 9,
      "weight": 3,
      "source": "Nyéléni — documents finaux",
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "7b89d6d1",
+     "title": "Communs fonciers pour des villes inclusives",
+     "score": 8,
+     "weight": 3,
+     "source": "HAL — communs fonciers",
      "matched_on": [
       "accaparement"
      ]
@@ -18276,16 +19144,6 @@
      ]
     },
     {
-     "id": "e5341cc9",
-     "title": "Des communs « fonciers » aux communs informationnels. Traits communs et différences.",
-     "score": 6,
-     "weight": 3,
-     "source": "HAL — communs fonciers",
-     "matched_on": [
-      "enclosure"
-     ]
-    },
-    {
      "id": "bc65041c",
      "title": "Por-que-a-Medida-Provisoria-1151-nao-pode-ser-votada",
      "score": 9,
@@ -18294,16 +19152,6 @@
      "matched_on": [
       "accaparement",
       "extractivis"
-     ]
-    },
-    {
-     "id": "374d33ef",
-     "title": "Les seigneurs de la terre : propriétaires fonciers transnationaux, inégalités et plaidoyer pour la redistribution",
-     "score": 9,
-     "weight": 5,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "accaparement"
      ]
     },
     {
@@ -18329,6 +19177,18 @@
      ]
     },
     {
+     "id": "919f5854",
+     "title": "Land, Climate and Inequality — Redistributive Agrarian Reform at the Heart of Climate Policy",
+     "score": 8,
+     "weight": 7,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "enclosure"
+     ]
+    },
+    {
      "id": "53b33470",
      "title": "Bulletin Nyéléni n° 58 – Processus Nyéléni : créer un agenda politique commun pour une transformation systémique",
      "score": 7,
@@ -18336,6 +19196,16 @@
      "source": "Nyéléni — documents finaux",
      "matched_on": [
       "accaparement"
+     ]
+    },
+    {
+     "id": "572794b2",
+     "title": "Les communaux en Europe occidentale: approche historique",
+     "score": 8,
+     "weight": 3,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "enclosure"
      ]
     },
     {
@@ -18371,16 +19241,6 @@
      ]
     },
     {
-     "id": "dc2d3b41",
-     "title": "Tchad -Rapport parallèle",
-     "score": 7,
-     "weight": 5,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "accaparement"
-     ]
-    },
-    {
      "id": "d7fd21ca",
      "title": "O manejo dos Fundos de Pasto no nordeste baiano:",
      "score": 9,
@@ -18402,22 +19262,33 @@
      ]
     },
     {
+     "id": "14e0c2aa",
+     "title": "Popular-Manual-FIAN-EN",
+     "score": 7,
+     "weight": 7,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "extractivis"
+     ]
+    },
+    {
+     "id": "e5341cc9",
+     "title": "Des communs « fonciers » aux communs informationnels. Traits communs et différences.",
+     "score": 6,
+     "weight": 3,
+     "source": "HAL — communs fonciers",
+     "matched_on": [
+      "enclosure"
+     ]
+    },
+    {
      "id": "95ced9d7",
      "title": "Agroécologie et anarchisme organisé",
      "score": 8,
      "weight": 3,
      "source": "The Anarchist Library — OPDS (new releases)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
-     ]
-    },
-    {
-     "id": "37bd54df",
-     "title": "Télécharger le PDF",
-     "score": 7,
-     "weight": 5,
-     "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "accaparement",
       "land grab"
@@ -18446,6 +19317,18 @@
      ]
     },
     {
+     "id": "1f67389c",
+     "title": "FIAN Internacional — Informe anual 2015",
+     "score": 7,
+     "weight": 7,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "acaparamiento"
+     ]
+    },
+    {
      "id": "f9be42fe",
      "title": "Right to Roam",
      "score": 7,
@@ -18463,17 +19346,6 @@
      "source": "Infokiosques.net — Paysannerie & ruralité",
      "matched_on": [
       "accaparement"
-     ]
-    },
-    {
-     "id": "8ccdc5f7",
-     "title": "fian-ar-2017-enpdf",
-     "score": 7,
-     "weight": 5,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
      ]
     },
     {
@@ -18499,6 +19371,18 @@
      ]
     },
     {
+     "id": "5696ed0a",
+     "title": "FIAN Internacional — Informe anual 2013",
+     "score": 7,
+     "weight": 7,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "acaparamiento"
+     ]
+    },
+    {
      "id": "2ab410d3",
      "title": "Radicaux urbains, paysans : la révolution anglaise",
      "score": 9,
@@ -18506,17 +19390,6 @@
      "source": "Infokiosques.net — Paysannerie & ruralité",
      "matched_on": [
       "enclosure"
-     ]
-    },
-    {
-     "id": "d66df724",
-     "title": "fian-ar-2017-sppdf",
-     "score": 6,
-     "weight": 5,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "acaparamiento"
      ]
     },
     {
@@ -18542,6 +19415,17 @@
      ]
     },
     {
+     "id": "646bb35f",
+     "title": "FIAN International — Annual Report 2012",
+     "score": 7,
+     "weight": 6,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
      "id": "d992c836",
      "title": "Contre la légende et l'oubli",
      "score": 6,
@@ -18549,17 +19433,6 @@
      "source": "Infokiosques.net — Paysannerie & ruralité",
      "matched_on": [
       "accaparement"
-     ]
-    },
-    {
-     "id": "7b09b4da",
-     "title": "fian-ar-2010-enpdf",
-     "score": 6,
-     "weight": 5,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
      ]
     },
     {
@@ -18584,14 +19457,15 @@
      ]
     },
     {
-     "id": "fa136631",
-     "title": "fian-ar-2009-sppdf",
+     "id": "37925367",
+     "title": "FIAN International — Annual Report 2015",
      "score": 6,
-     "weight": 5,
+     "weight": 6,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "accaparement",
-      "acaparamiento"
+      "land grab",
+      "extractivis"
      ]
     },
     {
@@ -18607,14 +19481,15 @@
      ]
     },
     {
-     "id": "933dbf6f",
-     "title": "Control popular sobre la tierra, el agua y los territorios: reforma agraria para la alimentación, la vida y la dignidad",
-     "score": 9,
-     "weight": 4,
+     "id": "0c8968e4",
+     "title": "FIAN International — Annual Report 2014",
+     "score": 6,
+     "weight": 6,
      "source": "FIAN International — publications (WP REST)",
      "matched_on": [
       "accaparement",
-      "acaparamiento"
+      "land grab",
+      "extractivis"
      ]
     },
     {
@@ -18630,8 +19505,273 @@
      ]
     },
     {
-     "id": "63a91556",
-     "title": "Los señores de la tierra: terratenientes transnacionales, desigualdad y el imperativo de la redistribución",
+     "id": "c8c07bb1",
+     "title": "Contrôle des peuples sur la terre, l'eau et les territoires : réforme agraire pour l'alimentation, la vie et la dignité",
+     "score": 9,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "41df6222",
+     "title": "New Challenges and Strategies in the Defense of Land and Territory",
+     "score": 9,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "dc2d3b41",
+     "title": "Tchad -Rapport parallèle",
+     "score": 7,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "7f2e2b9c",
+     "title": "Global campain world bank policies EN",
+     "score": 9,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "enclosure"
+     ]
+    },
+    {
+     "id": "37bd54df",
+     "title": "FIAN International — Annual Report 2021",
+     "score": 7,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "839a02a4",
+     "title": "EN–Annual_Report_2016",
+     "score": 9,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "8ccdc5f7",
+     "title": "FIAN International — Annual Report 2017",
+     "score": 7,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "9c7a86e1",
+     "title": "The Right to Food Sovereignty – public peasant consultation",
+     "score": 9,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "87cdaba8",
+     "title": "FIAN International — Annual Report 2013",
+     "score": 7,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "f92a3135",
+     "title": "A new era of struggle against colonial plantations in Northern Mozambique",
+     "score": 9,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "376d3d71",
+     "title": "FIAN Internacional — Informe anual 2012",
+     "score": 7,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "acaparamiento"
+     ]
+    },
+    {
+     "id": "2675e388",
+     "title": "La Via Campesina's Open Book: Celebrating 20 Years of Struggle and Hope",
+     "score": 9,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "632e57e2",
+     "title": "FIAN Internacional — Informe anual 2011",
+     "score": 7,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "acaparamiento"
+     ]
+    },
+    {
+     "id": "a645411f",
+     "title": "La Via Campesina's Open Book: Celebrating 20 Years of Struggle and Hope",
+     "score": 9,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "af5a19d1",
+     "title": "FIAN International — Annual Report 2011",
+     "score": 7,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "6bbe59d1",
+     "title": "Why We Oppose the Principles for Responsible Agricultural Investment",
+     "score": 9,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "fa136631",
+     "title": "FIAN Internacional — Informe anual 2009",
+     "score": 7,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "acaparamiento"
+     ]
+    },
+    {
+     "id": "1ae37e83",
+     "title": "Low_Report_EN",
+     "score": 9,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "extractivis"
+     ]
+    },
+    {
+     "id": "814cb4ca",
+     "title": "FIAN International — Annual Report 2024",
+     "score": 6,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "extractivis"
+     ]
+    },
+    {
+     "id": "368caa4a",
+     "title": "MOBILISATION AGAINST THE EU AGRICULTURE MINISTERS' SUMMIT",
+     "score": 8,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "d66df724",
+     "title": "FIAN Internacional — Informe anual 2017",
+     "score": 6,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "acaparamiento"
+     ]
+    },
+    {
+     "id": "8b6ec9a9",
+     "title": "Letter on RCEP Feb 2019",
+     "score": 8,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab",
+      "enclosure"
+     ]
+    },
+    {
+     "id": "02ce9be3",
+     "title": "FIAN International — Annual Report 2009",
+     "score": 6,
+     "weight": 5,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "54f79fac",
+     "title": "primer_french_print",
+     "score": 8,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "extractivis"
+     ]
+    },
+    {
+     "id": "933dbf6f",
+     "title": "Control popular sobre la tierra, el agua y los territorios: reforma agraria para la alimentación, la vida y la dignidad",
      "score": 9,
      "weight": 4,
      "source": "FIAN International — publications (WP REST)",
@@ -18641,9 +19781,30 @@
      ]
     },
     {
-     "id": "41df6222",
-     "title": "New Challenges and Strategies in the Defense of Land and Territory",
+     "id": "0d65109f",
+     "title": "EN Declaration Rights of Migrants and Refugees around the world",
+     "score": 7,
+     "weight": 6,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "374d33ef",
+     "title": "Les seigneurs de la terre : propriétaires fonciers transnationaux, inégalités et plaidoyer pour la redistribution",
      "score": 9,
+     "weight": 4,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
+     "id": "19d7fa37",
+     "title": "ES Solidarity with the Myanmar rural working people",
+     "score": 7,
      "weight": 6,
      "source": "La Vía Campesina — publications (WP REST)",
      "matched_on": [
@@ -18663,9 +19824,9 @@
      ]
     },
     {
-     "id": "7f2e2b9c",
-     "title": "Global campain world bank policies EN",
-     "score": 9,
+     "id": "f487b2ba",
+     "title": "Development banks have no business financing agribusiness",
+     "score": 7,
      "weight": 6,
      "source": "La Vía Campesina — publications (WP REST)",
      "matched_on": [
@@ -18685,14 +19846,14 @@
      ]
     },
     {
-     "id": "839a02a4",
-     "title": "EN–Annual_Report_2016",
-     "score": 9,
+     "id": "ddfa4463",
+     "title": "primer_english_print",
+     "score": 7,
      "weight": 6,
      "source": "La Vía Campesina — publications (WP REST)",
      "matched_on": [
       "accaparement",
-      "land grab"
+      "extractivis"
      ]
     },
     {
@@ -18707,14 +19868,15 @@
      ]
     },
     {
-     "id": "9c7a86e1",
-     "title": "The Right to Food Sovereignty – public peasant consultation",
-     "score": 9,
+     "id": "a4b0d3c1",
+     "title": "SOON IN OUR FIELDS and our FOOD?",
+     "score": 6,
      "weight": 6,
      "source": "La Vía Campesina — publications (WP REST)",
      "matched_on": [
       "accaparement",
-      "land grab"
+      "land grab",
+      "enclosure"
      ]
     },
     {
@@ -18729,9 +19891,9 @@
      ]
     },
     {
-     "id": "f92a3135",
-     "title": "A new era of struggle against colonial plantations in Northern Mozambique",
-     "score": 9,
+     "id": "04c99e3c",
+     "title": "Declaration of solidarity with Ukrainian peasants",
+     "score": 6,
      "weight": 6,
      "source": "La Vía Campesina — publications (WP REST)",
      "matched_on": [
@@ -18751,9 +19913,9 @@
      ]
     },
     {
-     "id": "2675e388",
-     "title": "La Via Campesina's Open Book: Celebrating 20 Years of Struggle and Hope",
-     "score": 9,
+     "id": "3bd24f3c",
+     "title": "THE HUMAN RIGHTS SITUATION IN HAITI",
+     "score": 6,
      "weight": 6,
      "source": "La Vía Campesina — publications (WP REST)",
      "matched_on": [
@@ -18773,32 +19935,10 @@
      ]
     },
     {
-     "id": "a645411f",
-     "title": "La Via Campesina's Open Book: Celebrating 20 Years of Struggle and Hope",
+     "id": "8f2fc293",
+     "title": "The Meknes Appeal – SIAM 2026",
      "score": 9,
-     "weight": 6,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
-     ]
-    },
-    {
-     "id": "814cb4ca",
-     "title": "Télécharger le PDF",
-     "score": 7,
-     "weight": 4,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
-     ]
-    },
-    {
-     "id": "6bbe59d1",
-     "title": "Why We Oppose the Principles for Responsible Agricultural Investment",
-     "score": 9,
-     "weight": 6,
+     "weight": 5,
      "source": "La Vía Campesina — publications (WP REST)",
      "matched_on": [
       "accaparement",
@@ -18817,14 +19957,14 @@
      ]
     },
     {
-     "id": "1ae37e83",
-     "title": "Low_Report_EN",
+     "id": "b2d4d2ce",
+     "title": "LVC EN declaration Yaounde Cameroon 2026",
      "score": 9,
-     "weight": 6,
+     "weight": 5,
      "source": "La Vía Campesina — publications (WP REST)",
      "matched_on": [
       "accaparement",
-      "extractivis"
+      "land grab"
      ]
     },
     {
@@ -18839,10 +19979,32 @@
      ]
     },
     {
-     "id": "368caa4a",
-     "title": "MOBILISATION AGAINST THE EU AGRICULTURE MINISTERS' SUMMIT",
+     "id": "75fe7394",
+     "title": "physical health",
+     "score": 9,
+     "weight": 5,
+     "source": "La Vía Campesina — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "63a91556",
+     "title": "Los señores de la tierra: terratenientes transnacionales, desigualdad y el imperativo de la redistribución",
      "score": 8,
-     "weight": 6,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement",
+      "acaparamiento"
+     ]
+    },
+    {
+     "id": "5a26bb5f",
+     "title": "Redistribution, Restitution, Recognition and Regulation as the Four Pillars of an Integral Reform",
+     "score": 9,
+     "weight": 5,
      "source": "La Vía Campesina — publications (WP REST)",
      "matched_on": [
       "accaparement",
@@ -18860,162 +20022,6 @@
      ]
     },
     {
-     "id": "8b6ec9a9",
-     "title": "Letter on RCEP Feb 2019",
-     "score": 8,
-     "weight": 6,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab",
-      "enclosure"
-     ]
-    },
-    {
-     "id": "83e62862",
-     "title": "fian-ar-2007-enpdf",
-     "score": 6,
-     "weight": 3,
-     "source": "FIAN International — publications (WP REST)",
-     "matched_on": [
-      "accaparement"
-     ]
-    },
-    {
-     "id": "54f79fac",
-     "title": "primer_french_print",
-     "score": 8,
-     "weight": 6,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "extractivis"
-     ]
-    },
-    {
-     "id": "0d65109f",
-     "title": "EN Declaration Rights of Migrants and Refugees around the world",
-     "score": 7,
-     "weight": 6,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
-     ]
-    },
-    {
-     "id": "19d7fa37",
-     "title": "ES Solidarity with the Myanmar rural working people",
-     "score": 7,
-     "weight": 6,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
-     ]
-    },
-    {
-     "id": "f487b2ba",
-     "title": "Development banks have no business financing agribusiness",
-     "score": 7,
-     "weight": 6,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab",
-      "enclosure"
-     ]
-    },
-    {
-     "id": "ddfa4463",
-     "title": "primer_english_print",
-     "score": 7,
-     "weight": 6,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "extractivis"
-     ]
-    },
-    {
-     "id": "a4b0d3c1",
-     "title": "SOON IN OUR FIELDS and our FOOD?",
-     "score": 6,
-     "weight": 6,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab",
-      "enclosure"
-     ]
-    },
-    {
-     "id": "04c99e3c",
-     "title": "Declaration of solidarity with Ukrainian peasants",
-     "score": 6,
-     "weight": 6,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
-     ]
-    },
-    {
-     "id": "3bd24f3c",
-     "title": "THE HUMAN RIGHTS SITUATION IN HAITI",
-     "score": 6,
-     "weight": 6,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
-     ]
-    },
-    {
-     "id": "8f2fc293",
-     "title": "The Meknes Appeal – SIAM 2026",
-     "score": 9,
-     "weight": 5,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
-     ]
-    },
-    {
-     "id": "b2d4d2ce",
-     "title": "LVC EN declaration Yaounde Cameroon 2026",
-     "score": 9,
-     "weight": 5,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
-     ]
-    },
-    {
-     "id": "75fe7394",
-     "title": "physical health",
-     "score": 9,
-     "weight": 5,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
-     ]
-    },
-    {
-     "id": "5a26bb5f",
-     "title": "Redistribution, Restitution, Recognition and Regulation as the Four Pillars of an Integral Reform",
-     "score": 9,
-     "weight": 5,
-     "source": "La Vía Campesina — publications (WP REST)",
-     "matched_on": [
-      "accaparement",
-      "land grab"
-     ]
-    },
-    {
      "id": "c9921379",
      "title": "Peoples' Control over Land, Water and Territories: Agrarian Reform for Food, Life and Dignity",
      "score": 9,
@@ -19027,6 +20033,16 @@
      ]
     },
     {
+     "id": "222b7a7f",
+     "title": "FIAN International — Annual Report 2025",
+     "score": 7,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
+      "accaparement"
+     ]
+    },
+    {
      "id": "3ce78398",
      "title": "Peasants and Rural Workers Rights at the Heart of Climate Justice",
      "score": 9,
@@ -19034,6 +20050,16 @@
      "source": "La Vía Campesina — publications (WP REST)",
      "matched_on": [
       "accaparement",
+      "land grab"
+     ]
+    },
+    {
+     "id": "2d7a8d28",
+     "title": "FIAN International — Annual Report 2008",
+     "score": 6,
+     "weight": 3,
+     "source": "FIAN International — publications (WP REST)",
+     "matched_on": [
       "land grab"
      ]
     },
