@@ -28180,7 +28180,7 @@
       "latest_run": "2026-09-15_17-52",
       "collected_date": "2026-09-15_17-52",
       "score_initial": 1,
-      "score_final": null,
+      "score_final": 5,
       "latest_score": 1,
       "doc_type": "autre",
       "recit_de_lutte": false,
@@ -28235,6 +28235,16 @@
           "downloaded": false,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 1,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "· Mario_barbier_de_Bussoleno-24p-A5-livret (PDF)",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "unchecked",
@@ -28248,7 +28258,70 @@
         "pdf_creator": "TeX"
       },
       "enrichment": {
-        "error": "claude_call: claude exit 1 — stdout=You've hit your session limit · resets 3:20pm (UTC)\n stderr="
+        "summary": "Le document « Mario le barbier de Bussoleno » est un entretien du Collectif Mauvaise Troupe publié en 2015 sur le mouvement No TAV en Val de Susa (Italie), mobilisation contre la ligne TGV Lyon-Turin. Il retrace la chronologie des luttes de 2005 à 2015 : occupations de terrain (Seghino, Venaus, Maddalena), fondation de la « Libre République de la Maddalena » (35 jours d'autonomie territoriale expérimentale), manifestations massives (70 000 personnes), sabotages contre les chantiers, et vagues d'arrestations. Mario Nucera, 62 ans, barbier de Bussoleno, fait partie des 47 inculpés condamnés à plus de 140 années de prison cumulées en 2015. Le texte raconte une lutte de défense territoriale menée par une communauté locale pour repousser un projet d'infrastructure d'État, illustrant les principes de solidarité collective (manifestation « Nous sommes tous des black blocs »), d'occupation autonome et d'action directe. Cependant, le document ne porte pas directement sur les enjeux fonciers centraux de la veille : il n'y est question ni d'accès à la terre agricole, ni de propriété d'usage, ni de communs fonciers durables, ni de paysannerie. C'est une lutte territoriale et de défense contre l'État, non une expérience de propriété alternative ou de libération des terres au sens agraire.",
+        "citations": [
+          {
+            "page": 3,
+            "quote": "Derrière d'immenses barricades, les No TAV tiennent ce bout de vallée et fondent la « libre république de la Maddalena ».",
+            "why_relevant": "Capture l'idée d'autonomie territoriale expérimentale et gouvernance collective d'un espace, proche des principes de communs urbains.",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 4,
+            "quote": "Le 25 février, une manifestation de 75.000 personnes marche de Bussoleno à Susa et affirme : « Nous sommes tous des black blocs ! »",
+            "why_relevant": "Illustre la solidarité massive et horizontale face à la répression, principe fondamental des luttes collectives pour la terre.",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 1,
+            "quote": "Afin que l'expérience de ces luttes circule simultanément aux slogans et à l'enthousiasme, nous avons entrepris […] l'écriture d'un nouveau livre",
+            "why_relevant": "Montre l'intention de capitaliser et partager l'expérience politique des luttes, démarche commune aux mouvements fonciers.",
+            "verified": true,
+            "page_physical": 1
+          },
+          {
+            "page": 3,
+            "quote": "Le 27 juin, 2500 policiers viennent mettre fin à ces 35 journées inoubliables.",
+            "why_relevant": "Souligne l'échelle de la répression d'État face à une occupation territoriale autonome.",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 4,
+            "quote": "Un paiement provisionnel de 140.000 euros est en revanche exigé sur le champ sous peine de saisies. Cette somme est répartie entre groupes de plusieurs inculpés, condamnés à payer « solidairement ».",
+            "why_relevant": "Montre le mécanisme de solidarité financière face aux condamnations massives, model de mutualisme de lutte.",
+            "verified": true,
+            "page_physical": 4
+          }
+        ],
+        "matched_keywords": [
+          "ZAD",
+          "occupation territoriale",
+          "autonomie territoriale",
+          "action directe",
+          "presidi",
+          "mouvements collectifs",
+          "solidarité collective",
+          "luttes contre les grandes infrastructures"
+        ],
+        "relevance_score": 5,
+        "relevance_notes": "Le texte touche des principes proches de la thématique (autonomie territoriale, occupation collective, solidarité) mais sort du champ spécifique : il s'agit d'une lutte de défense contre un projet d'infrastructure d'État, non d'une lutte pour les communs fonciers, l'accès à la terre agricole ou la propriété d'usage au sens défini dans la veille.",
+        "en_clair": "Ce texte raconte comment les habitants d'une vallée italienne se sont emparés ensemble d'un terrain en chantier pour l'empêcher d'être transformé, créant pendant 35 jours un territoire qu'ils gouvernaient collectivement. Ça montre qu'il est possible de tenir face à l'État et à la police — et ce que ça coûte (procès, amendes, prison).",
+        "acteurs": [
+          "Collectif Mauvaise Troupe",
+          "Mario Nucera",
+          "Luca",
+          "Mouvement No TAV",
+          "Habitants de Val de Susa",
+          "État italien",
+          "Carabiniers"
+        ],
+        "controverse": "Tension entre la répression pénale massive (47 condamnés à 140+ ans cumulés, 140.000 euros d'amendes immédiates) et l'efficacité politique du mouvement No TAV à bloquer les travaux. Débat sur le statut pénal des sabotages (accusations de terrorisme abandonnées, peines maintenues) et la solidarité financière face aux condamnations « solidaires ».",
+        "angle_journalistique": "Enquête sur comment un petit barbier de 62 ans se retrouve en première ligne d'une épopée de 10 ans contre l'État, et sur les réseaux de solidarité financière qui permettent aux mouvements de faire face aux condamnations massives.",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "00657bf4e4"
       },
       "download_status": "ok",
       "enrich_abandon_leve": {
@@ -28258,7 +28331,8 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
-      }
+      },
+      "archive_url": "https://web.archive.org/web/20261205151455/https://infokiosques.net/IMG/pdf/mario_barbier_de_bussoleno-24p-A5-livret.pdf"
     },
     "fe7f9e64": {
       "id": "fe7f9e64",
@@ -28970,7 +29044,7 @@
       "latest_run": "2026-09-15_17-52",
       "collected_date": "2026-09-15_17-52",
       "score_initial": 8,
-      "score_final": null,
+      "score_final": 5,
       "latest_score": 8,
       "doc_type": "autre",
       "recit_de_lutte": false,
@@ -29025,6 +29099,16 @@
           "downloaded": true,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 8,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "· \"Mes brebis comme des machines\" (version page par page) (PDF)",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "unchecked",
@@ -29038,10 +29122,100 @@
         "pdf_creator": ""
       },
       "enrichment": {
-        "error": "claude_call: claude exit 1 — stdout=You've hit your session limit · resets 3:20pm (UTC)\n stderr="
+        "summary": "Cet article est un entretien avec deux éleveurs de brebis français, Matthieu et Paul, sur l'obligation du puçage électronique (RFID) imposée par l'Union européenne et la PAC (Politique agricole commune). Le texte explore comment l'identification des animaux s'est progressivement imposée depuis les années 1960, d'abord par tatouage, puis par boucles en plastique, jusqu'au puçage électronique obligatoire à partir de 2009. Les éleveurs décrivent un système complet de traçabilité—cahiers d'élevage, bordereaux de transport, « auto-contrôles »—qui conditionne l'accès aux primes agricoles. Ces primes représentent 140 à 150 % du revenu des éleveurs de viande ovine, les rendant structurellement dépendants de l'État. Le texte soulève aussi la fiabilité technique des puces RFID, via le témoignage du professeur Gilbert Mouthon (École vétérinaire d'Alfort), qui démontre que les puces peuvent être détruites par un simple appareil photo jetable bidouillé. La revue Z révèle donc comment une technologie présentée comme outil de modernisation et de traçabilité est en réalité un instrument de contrôle administratif et financier des éleveurs par les institutions européennes. Elle montre l'érosion progressive de l'autonomie paysanne face à des mécanismes d'industrialisation imposés, et la capture des syndicats agricoles (FNO, FNSEA) par ces mêmes dynamiques institutionnelles.",
+        "citations": [
+          {
+            "page": 6,
+            "quote": "Je ne connais pas aujourd'hui d'unité d'élevage viable sans les primes.",
+            "why_relevant": "Dépendance structurelle des éleveurs aux aides PAC, transformant ces aides en outils de contrôle institutionnel plutôt qu'en soutien à une paysannerie autonome.",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "Les primes représentent 100% du revenu, plus une part des charges.",
+            "why_relevant": "Chiffre clé : les aides publiques ne sont pas un complément mais la base économique des éleveurs, créant une dépendance vis-à-vis du respect des normes (identification, traçabilité).",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 7,
+            "quote": "À l'origine, cela a été soumis, suggéré par la FNO, la Fédération nationale ovine. Ce syndicat de producteurs, totalement noyauté par la FNSEA, devait faire face à l'hémorragie de ses adhérents.",
+            "why_relevant": "Montre comment les organisations paysannes institutionnalisées deviennent relais de l'industrialisation plutôt que défenseurs des producteurs autonomes.",
+            "verified": true,
+            "page_physical": 7
+          },
+          {
+            "page": 7,
+            "quote": "Mais il n'y a aucun lien entre la traçabilité et la qualité.",
+            "why_relevant": "Critique l'idéologie de la traçabilité technocratique : outil de contrôle présenté comme amélioration qualitative sans base réelle.",
+            "verified": true,
+            "page_physical": 7
+          },
+          {
+            "page": 8,
+            "quote": "La Copa-Cogeca [...] a fait valoir le problème du surcoût lié au puçage, jusqu'à un tiers du prix de la bête dans certains pays.",
+            "why_relevant": "Chiffre concret de l'impact économique du puçage obligatoire—charge supplémentaire imposée aux petits producteurs sans bénéfice direct.",
+            "verified": false,
+            "page_physical": null
+          },
+          {
+            "page": 8,
+            "quote": "Le puçage est vécu [...] comme le summum de l'identification infalsifiable.",
+            "why_relevant": "Critique la foi technologique : imposition d'une solution informatique comme inévitable ou supérieure, sans évaluation critique réelle.",
+            "verified": false,
+            "page_physical": null
+          },
+          {
+            "page": 9,
+            "quote": "Si vous mettez du 12 volt, vous le fusillez, et si vous mettez du 220 volt, il y a une grosse fumée noire... Vous voyez à quel point c'est une escroquerie !",
+            "why_relevant": "Démystification technique des puces RFID : une expertise qui remet en cause la fiabilité de la technologie présentée comme infaillible.",
+            "verified": true,
+            "page_physical": 9
+          },
+          {
+            "page": 9,
+            "quote": "C'est un produit qui a été mis au point au Canada il y a plus de vingt ans, pour contrôler les migrations du saumon. Ça paraissait intéressant sur le plan expérimental mais je n'imaginais pas qu'on l'utiliserait tel quel.",
+            "why_relevant": "Généalogie technologique : une innovation hors-contexte imposée de force, révélant comment les solutions technocratiques s'adoptent sans débat démocratique.",
+            "verified": true,
+            "page_physical": 9
+          },
+          {
+            "page": 9,
+            "quote": "Le gouvernement français a fait pression sur l'Europe pour passer à l'identification électronique. On l'a mise à l'essai et adoptée presque automatiquement.",
+            "why_relevant": "Rôle actif de l'État français et des institutions dans l'imposition d'une technologie de contrôle, sans processus démocratique transparent.",
+            "verified": false,
+            "page_physical": null
+          }
+        ],
+        "matched_keywords": [
+          "paysannerie",
+          "agriculture industrielle",
+          "contrôle de l'État",
+          "aides agricoles (PAC)",
+          "autonomie paysanne",
+          "traçabilité",
+          "technologie de contrôle"
+        ],
+        "relevance_score": 5,
+        "relevance_notes": "Le texte documente une forme de contrôle institutionnel imposée aux petits éleveurs via la technologie et les mécanismes de dépendance aux aides—pertinent pour comprendre l'érosion de l'autonomie paysanne face à l'industrialisation—mais ne traite pas directement de propriété d'usage, communs fonciers, ou alternatives collectives de gouvernance foncière.",
+        "en_clair": "Des éleveurs montrent comment l'Union européenne les force à implanter des puces électroniques dans leurs brebis, les rendant totalement dépendants de l'aide gouvernementale et des contrôles. C'est un exemple concret de comment les grandes institutions imposent des technologies qui renforcent leur contrôle sur les petits producteurs.",
+        "acteurs": [
+          "Matthieu (éleveur)",
+          "Paul (éleveur)",
+          "Professeur Gilbert Mouthon (vétérinaire, École vétérinaire d'Alfort)",
+          "FNO (Fédération nationale ovine)",
+          "FNSEA (Fédération nationale des syndicats d'exploitants agricoles)",
+          "Copa-Cogeca (structure syndicale agricole européenne)",
+          "Commission européenne"
+        ],
+        "controverse": "Puçage RFID obligatoire imposé par l'UE : surcoût massif pour les éleveurs (jusqu'à un tiers du prix de la bête), fiabilité technique contestée (Mouthon), transformation de la traçabilité en instrument de contrôle administratif et financier, et capture des syndicats agricoles par les institutions au détriment des petits producteurs.",
+        "angle_journalistique": "Enquête sur comment les technologies de traçabilité « obligatoires » façonnées par les grandes institutions agricoles deviennent des outils de contrôle qui accélèrent la dépendance des petits éleveurs aux mécanismes étatiques et européens.",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "c2171a306e"
       },
       "download_status": "ok",
-      "archive_url": "http://web.archive.org/web/20251125031204/https://infokiosques.net/IMG/pdf/Z-2009-brebis-pageparpage.pdf",
+      "archive_url": "https://web.archive.org/web/20261205151605/https://infokiosques.net/IMG/pdf/Z-2009-brebis-pageparpage.pdf",
       "enrich_abandon_leve": {
         "ancien": {
           "reason": "doublon de 6354361d",
@@ -31377,7 +31551,7 @@
       "latest_run": "2026-09-15_17-52",
       "collected_date": "2026-09-15_17-52",
       "score_initial": 8,
-      "score_final": null,
+      "score_final": 2,
       "latest_score": 8,
       "doc_type": "autre",
       "recit_de_lutte": false,
@@ -31432,6 +31606,16 @@
           "downloaded": true,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 8,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "· Des moutons et des hommes (version cahier) (PDF)",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "unchecked",
@@ -31445,10 +31629,56 @@
         "pdf_creator": "TeX"
       },
       "enrichment": {
-        "error": "claude_call: claude exit 1 — stdout=You've hit your session limit · resets 3:20pm (UTC)\n stderr="
+        "summary": "Cet essai de Nicolas Bonanni, écrit depuis une expérience de berger occasionnel dans les Alpes de Haute-Provence, critique l'introduction programmée du puçage électronique (puce RFID) des animaux d'élevage, prévu pour janvier 2008. L'auteur y voit le symptôme d'une logique de contrôle et de normalisation qui s'étendra à terme aux humains. Le texte expose comment les technologies de traçabilité, présentées comme des améliorations pratiques, s'inscrivent en réalité dans un système de surveillance diffus et de gouvernement biopolitique des populations. Bonanni établit une analogie explicite : tous les dispositifs d'asservissement appliqués au « troupeau » animal préfigurent leur application au « troupeau humain ». Il argumente que ces outils technologiques ne sont jamais neutres mais indissociables du monde marchand et du contrôle social qu'ils renforcent. Le texte appelle à la désobéissance individuelle et collective face à cette normalisation croissante, sans toutefois proposer d'alternative foncière ou agraire explicite.",
+        "citations": [
+          {
+            "page": 3,
+            "quote": "Tous les dispositifs qui s'appliquent au bétail s'appliqueront un jour aux humains, avec pour objectif que le troupeau humain se comporte normalement, et non librement.",
+            "why_relevant": "Critique de la normalisation biopolitique et du contrôle qui s'exerce sur les populations, par analogie avec le traitement du bétail",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 1,
+            "quote": "On commence par nous encourager à pucer les animaux. Aucun inconvénient, que des avantages. Puis on nous propose de pucer les humains.",
+            "why_relevant": "Critique du procédé d'acclimatation progressive au contrôle technologique",
+            "verified": true,
+            "page_physical": 1
+          },
+          {
+            "page": 3,
+            "quote": "Elles ne sont pas neutres : elles sont indissociables du monde qui les produit et qu'elles viennent renforcer : le monde moderne, gouverné par la marchandise.",
+            "why_relevant": "Critique politique des technologies sous le capitalisme marchand",
+            "verified": true,
+            "page_physical": 3
+          }
+        ],
+        "matched_keywords": [
+          "berger",
+          "éleveurs",
+          "brebis",
+          "groupement",
+          "troupeau"
+        ],
+        "relevance_score": 2,
+        "relevance_notes": "Le texte adopte un cadre rural (berger, éleveurs, moutons) et critique un pouvoir diffus, mais ne traite PAS des enjeux centraux de la veille : propriété d'usage, communs fonciers, accès à la terre, réforme agraire, agroécologie politique, paysannerie organisée. C'est une critique technopolitique de la surveillance et de la biopolitique, non une critique du système foncier ou des luttes pour la terre.",
+        "en_clair": "Ce texte avertit contre les puces RFID qui permettront de tracer chaque animal (puis chaque humain), pour refuser un monde de surveillance généralisée. Mais il ne dit rien sur comment accéder à la terre, la gérer ensemble, ou résister à son accaparement — c'est un autre combat.",
+        "acteurs": [
+          "Nicolas Bonanni",
+          "Pièces et Main d'Oeuvre",
+          "Chambres d'agriculture",
+          "Institut de l'élevage",
+          "Ministère de l'agriculture",
+          "CNIL",
+          "Comité de pilotage national de l'identification électronique"
+        ],
+        "controverse": "Tension entre la présentation des puces RFID comme amélioration pratique (fin des boucles auriculaires) et leur critique comme outil de normalisation et de contrôle social — débat implicite entre commodité technologique et liberté humaine.",
+        "angle_journalistique": "Enquête sur la généalogie de la traçabilité technologique : comment une réforme agricole « technique » s'inscrit dans une logique plus large de surveillance d'État, avec quels précédents (fichage ADN, biométrie) et quelles conséquences anticipées sur l'autonomie.",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "906ee29d49"
       },
       "download_status": "ok",
-      "archive_url": "http://web.archive.org/web/20230324033427/https://infokiosques.net/IMG/pdf/2007_des_moutons-cahier.pdf",
+      "archive_url": "https://web.archive.org/web/20261205151712/https://infokiosques.net/IMG/pdf/2007_des_moutons-cahier.pdf",
       "enrich_abandon_leve": {
         "ancien": {
           "reason": "doublon de 42c901d1",
@@ -39930,11 +40160,11 @@
       "latest_run": "2026-09-15_17-52",
       "collected_date": "2026-09-15_17-52",
       "score_initial": 0,
-      "score_final": null,
+      "score_final": 1,
       "latest_score": 0,
       "doc_type": "autre",
       "recit_de_lutte": false,
-      "doc_date": "",
+      "doc_date": "2011-09-10",
       "lang": "fr",
       "editeur": "",
       "doi": "",
@@ -39985,6 +40215,16 @@
           "downloaded": false,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 0,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "Textes 1",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "ok",
@@ -39998,7 +40238,45 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
-      }
+      },
+      "enrichment": {
+        "summary": "Ce document est constitué d'une brève biographie d'Auguste Blanqui (1805-1881), figure majeure du socialisme utopique et de l'insurrectionnalisme français du XIXe siècle, suivi du compte-rendu d'un « Banquet des Travailleurs socialistes » tenu à Paris le 3 décembre 1848. La biographie retrace son parcours de conspirateur et révolutionnaire : adhésion à la Charbonnerie sous la Restauration, participation aux émeutes de 1830-1831, fondation de sociétés secrètes (Société des amis du peuple, Société des familles, Société des saisons), tentative insurrectionnelle du 12 mai 1839, emprisonnements répétés, participation à la Commune de Paris (1871), et fondation du journal « Ni Dieu ni maître » en 1880. Le compte-rendu du banquet présente une critique du détournement du socialisme par des politiciens opportunistes : tandis que Ledru-Rollin, Thiers et autres capitalistes sur l'idée socialiste en vue des élections, les véritables « Travailleurs socialistes » organisent cette réunion pour honorer Blanqui, emprisonné au donjon de Vincennes, comme symbole de pureté idéologique. Le toast de Blanqui, reproduit partiellement, invoque « la Montagne de 93 » (la Convention jacobine) et les « Socialistes purs » comme héritiers d'une tradition révolutionnaire. Le texte s'inscrit dans les débats du socialisme français des années 1848, entre tendances utopiques, communistes et insurrectionnelles, sans aborder la question agraire ou foncière.",
+        "citations": [],
+        "matched_keywords": [],
+        "relevance_score": 1,
+        "relevance_notes": "Le document traite d'histoire politique générale du socialisme utopique du XIXe siècle et de lutte insurrectionnelle urbaine, sans aucun rapport à la question foncière, agraire, paysanne, aux communs de terre ou à l'accès à la terre qui sont au cœur de la thématique définie. Blanqui était un révolutionnaire communiste, mais ses luttes et écrits portaient sur l'insurrection politique, non sur la libération des terres ou les régimes d'usage collectif.",
+        "en_clair": "Ce texte n'a aucune utilité directe pour une lutte foncière ou paysanne. C'est l'histoire de complots et de révolutions urbaines au XIXe siècle, pas la lutte pour la terre.",
+        "acteurs": [
+          "Auguste Blanqui",
+          "Adolphe Blanqui",
+          "Ledru-Rollin",
+          "François-Vincent Raspail",
+          "Thiers",
+          "Louis-Blanc",
+          "Barbès",
+          "Albert",
+          "Legré",
+          "Salières",
+          "Gibot",
+          "Page",
+          "Morel",
+          "Castagné",
+          "Bouvier"
+        ],
+        "controverse": "Tension entre le socialisme « pur » des ouvriers authentiquement révolutionnaires et le détournement opportuniste du label « socialiste » par des politiciens (Thiers, Dupin, Ledru-Rollin) qui en reprennent la rhétorique pour des fins électoralistes, sans en comprendre ni accepter les principes réels.",
+        "angle_journalistique": "L'histoire des origines du socialisme français et la figure de Blanqui comme archétype du révolutionnaire incorruptible face aux compromis politiques — mais cette piste n'a qu'un intérêt historique-politique général, non foncier.",
+        "note_supplementaire": "Le texte est tronqué à la page 3 (toast de Blanqui interrompu). Aucun mot-clé de la thématique foncière n'apparaît.",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "b0e0bc0d1b"
+      },
+      "cover": "covers/e707d647.jpg",
+      "meta": {
+        "page_count": 102,
+        "pdf_title": "",
+        "pdf_author": "",
+        "pdf_creator": "Writer"
+      },
+      "archive_url": "https://web.archive.org/web/20260401151113/https://cras31.info/IMG/pdf/blanqui-2.pdf"
     },
     "571e00af": {
       "id": "571e00af",
@@ -49887,13 +50165,13 @@
       "latest_run": "2026-09-15_17-52",
       "collected_date": "2026-09-15_17-52",
       "score_initial": 0,
-      "score_final": null,
+      "score_final": 1,
       "latest_score": 0,
       "doc_type": "autre",
       "recit_de_lutte": false,
-      "doc_date": "",
+      "doc_date": "2018-06-07",
       "lang": "fr",
-      "editeur": "",
+      "editeur": "Adobe PDF Library 9.9",
       "doi": "",
       "isbn": "",
       "hal_id": "",
@@ -49942,6 +50220,16 @@
           "downloaded": false,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 0,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "version texte",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "ok",
@@ -49955,7 +50243,54 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
-      }
+      },
+      "enrichment": {
+        "summary": "Ce document retrace l'histoire du mouvement autonome en Europe occidentale (années 1960-1980), en particulier ses manifestations en France et Espagne, à travers le prisme d'Action Directe (AD). L'auteur contextualise l'émergence de groupes autonomes dans la fin des années 1960, période d'ébullition révolutionnaire, et détaille leur corpus idéologique : rejet de toute forme d'État et de pouvoir imposé, réappropriation des richesses et du pouvoir sur sa propre vie, refus de l'économie de profit et des organisations hiérarchiques. Le texte insiste sur la diversité du mouvement — ni organisation unifiée ni ligne politique stricte, mais plutôt un courant regroupant libertaires, anarchistes, communistes libertaires et révoltés sans étiquette. AD n'était qu'une composante parmi d'autres pratiquant la lutte armée. Le mouvement cible le patronat, l'exploitation, les institutions capitalistes, patriarcales, la société techno-industrielle et les appareils répressifs. Il développe des formes de réappropriation (squats, médias pirates) et d'autoréduction, pratique l'action directe sous différentes formes (sabotage, occupations) sans spécialisation des rôles. Le texte pose implicitement la question de l'efficacité politico-éducative de ces pratiques — question soulevée par Alexandre Marius Jacob qui, bien que révolutionnaire, doute que l'illégalisme seul suffise à émanciper les masses laborieuses. L'enjeu documentaire central : sortir du récit médiatique et policier pour restituer fragments et généalogie réelle du mouvement autonome.",
+        "citations": [
+          {
+            "page": 5,
+            "quote": "réappropriation des richesses que nous produisons (ce qui est derrière les vitrines nous appartient)",
+            "why_relevant": "Expression d'une critique anti-capitaliste de la propriété, bien que détachée d'un ancrage foncier ou agraire",
+            "verified": true,
+            "page_physical": 5
+          },
+          {
+            "page": 5,
+            "quote": "refus de toute forme d'État, de pouvoir imposé, avec l'idée d'une société générée et conduite par des assemblées de base",
+            "why_relevant": "Dimension d'autogouvernance et d'autogestión, concepts tangentiellement liés aux communs, mais ici urbains et politiques plutôt que fonciers",
+            "verified": true,
+            "page_physical": 5
+          },
+          {
+            "page": 2,
+            "quote": "Je ne crois pas que l'illégalisme puisse affranchir l'individu dans la société présente",
+            "why_relevant": "Questionnement critique sur l'efficacité transformatrice de la lutte armée — pertinent pour évaluer les limites des stratégies révolutionnaires",
+            "verified": true,
+            "page_physical": 2
+          }
+        ],
+        "matched_keywords": [],
+        "relevance_score": 1,
+        "relevance_notes": "Ce texte traite d'anarchisme urbain et insurrectionnel (années 1960-1980) sans ancrage dans le foncier, la terre, l'agriculture, l'habitat rural ou les régimes de propriété d'usage. Bien qu'il critique le capitalisme et l'État, il relève précisément de l'anti-concept identifié : « anarchisme purement urbain et insurrectionnel (sans rapport à la terre) ». Hors-champ de la veille.",
+        "en_clair": "Ce texte raconte l'histoire d'organisations anarchistes des années 1970-80 qui ont mené des attaques et du sabotage en France et Espagne pour combattre le capitalisme et l'État. C'est une histoire intéressante, mais elle ne parle pas de terre, de paysans, ni de comment les gens peuvent vivre ensemble sur un territoire — c'est de la politique urbaine insurrectionnelle, pas du foncier.",
+        "acteurs": [
+          "Action Directe (AD)",
+          "Alexandre Marius Jacob",
+          "Groupe Autonome Incarcéré à la Modelo (prison de Barcelone)"
+        ],
+        "controverse": "Tension fondamentale : l'illégalisme et l'action armée peuvent-ils être des outils efficaces de libération des masses, ou ne servent-ils que de soupape tempéramentale sans effet éducatif réel sur l'ensemble des exploité·es ? Alexandre Marius Jacob remet en question l'efficacité politique de la révolte purement insurrectionnelle.",
+        "angle_journalistique": "Enquête : qu'était vraiment le mouvement autonome français et espagnol des années 1970-80 au-delà des caricatures médiatiques et policières ? Quelle diversité, quels objectifs, quel héritage ?",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "f0f0b35f01"
+      },
+      "cover": "covers/96f845bb.jpg",
+      "meta": {
+        "page_count": 28,
+        "pdf_title": "",
+        "pdf_author": "",
+        "pdf_creator": "Adobe InDesign CS5 (7.0)"
+      },
+      "archive_url": "https://web.archive.org/web/20261026160216/https://cras31.info/IMG/pdf/brochure_annees_de_braise_version_texte.pdf"
     },
     "d4e3157f": {
       "id": "d4e3157f",
@@ -72753,11 +73088,11 @@
       "latest_run": "2026-07-27_11-06",
       "collected_date": "2026-07-27_11-06",
       "score_initial": 0,
-      "score_final": null,
+      "score_final": 0,
       "latest_score": 0,
       "doc_type": "autre",
       "recit_de_lutte": false,
-      "doc_date": "2020",
+      "doc_date": "2020-07-14",
       "lang": "es",
       "editeur": "",
       "doi": "",
@@ -72798,6 +73133,16 @@
           "downloaded": false,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 0,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "propuesta de reforma del Estatuto",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "ok",
@@ -72810,7 +73155,28 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
-      }
+      },
+      "enrichment": {
+        "summary": "Ce document est une proposition de réforme des statuts du CLACSO (Consejo Latinoamericano de Ciencias Sociales), une organisation latinoaméricaine de recherche en sciences sociales et humanités. Il détaille les principes fondateurs de l'institution, ses objectifs (promouvoir la recherche critique, former les chercheur·ses, créer des réseaux d'échange scientifique), ses fonctions, et les droits et obligations de ses différentes catégories de membres (centres plein, associés, organisations liées). Le texte couvre l'affiliation, la participation aux assemblées, les droits de vote, et les mécanismes de désaffiliation. C'est un document purement institutionnel et administratif portant sur la gouvernance interne d'un réseau académique régional, sans rapport avec la thématique foncière, agraire ou des communs.",
+        "citations": [],
+        "matched_keywords": [],
+        "relevance_score": 0,
+        "relevance_notes": "Hors-champ total. Le document est un statut institutionnel d'une organisation de recherche académique. Il ne contient aucune mention de terre, foncier, propriété d'usage, communs, agriculture, paysannerie, réforme agraire, ni aucun des concepts centraux de la thématique veille.",
+        "en_clair": "Ce texte parle de comment une organisation scientifique latino-américaine se gouverne en interne — rien à voir avec la terre, l'agriculture ou les communs. Il ne peut pas servir aux luttes foncières.",
+        "acteurs": [],
+        "controverse": "",
+        "angle_journalistique": "",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "b3a47c6449"
+      },
+      "cover": "covers/e8653344.jpg",
+      "meta": {
+        "page_count": 11,
+        "pdf_title": "Microsoft Word - Estatuto CLACSO - propuesta final mayo 2020-2.docx",
+        "pdf_author": "",
+        "pdf_creator": "Word"
+      },
+      "archive_url": "https://web.archive.org/web/20261205151910/https://www.clacso.org/wp-content/uploads/2020/07/Estatuto-CLACSO-propuesta-final-mayo-2020-Borrador.pdf"
     },
     "8de57346": {
       "id": "8de57346",
@@ -75383,7 +75749,7 @@
       "latest_run": "2026-09-15_17-52",
       "collected_date": "2026-09-15_17-52",
       "score_initial": 0,
-      "score_final": null,
+      "score_final": 1,
       "latest_score": 0,
       "doc_type": "autre",
       "recit_de_lutte": false,
@@ -75428,6 +75794,16 @@
           "downloaded": false,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 0,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "Screen Single Page View PDF",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "ok",
@@ -75440,7 +75816,28 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
-      }
+      },
+      "enrichment": {
+        "summary": "Ce document est un guide pratique de tactiques de défense communautaire adaptées aux opérations de forces fédérales d'immigration (CBP, ICE, DHS) aux États-Unis. Il détaille des stratégies d'intervention collective destinées à protéger les migrants contre les enlèvements ('abductions') : techniques de 'swarm' (encerclement sonore et visuel), grips, stances défensives, bracing (renforcement mutuel) et formations de chaînes humaines. L'ouvrage est conçu comme un guide d'atelier de formation, proposant des exercices pratiques pour apprendre et pratiquer ces manœuvres en groupe. Les auteurs soulignent les particularités tactiques des agents CBP/ICE : peu de formation au contrôle des foules, procédures erratiques, idéologiquement motivés, contrairement aux polices locales. Le guide insiste sur la mobilité, la création de chaos, et l'importance de créer de la distance entre les agents et leurs véhicules. Aucun contenu sur le foncier, les communs, la terre, l'agriculture ou les enjeux agraires n'apparaît dans ce texte.",
+        "citations": [],
+        "matched_keywords": [],
+        "relevance_score": 1,
+        "relevance_notes": "Document totalement hors-champ. Zéro intersection avec la thématique veille (foncier, communs, paysannerie, agroécologie). Le texte traite exclusivement de tactiques de défense contre les opérations d'immigration fédérale US, sans ancrage territorial, agraire ou foncier.",
+        "en_clair": "Ce document enseigne comment se défendre collectivement contre les enlèvements par les autorités d'immigration - rien à voir avec les terres, l'agriculture ou l'habiter commun. Hors de notre champ.",
+        "acteurs": [],
+        "controverse": "",
+        "angle_journalistique": "",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "67b260bfc3"
+      },
+      "cover": "covers/c28b403e.jpg",
+      "meta": {
+        "page_count": 12,
+        "pdf_title": "",
+        "pdf_author": "",
+        "pdf_creator": ""
+      },
+      "archive_url": "https://web.archive.org/web/20261004185623/https://cdn.crimethinc.com/assets/zines/protecting-our-neighbors-from-ice/protecting-our-neighbors-from-ice_screen_single_page_view.pdf"
     },
     "f1e37f43": {
       "id": "f1e37f43",
@@ -75580,7 +75977,7 @@
       "latest_run": "2026-09-15_17-52",
       "collected_date": "2026-09-15_17-52",
       "score_initial": 0,
-      "score_final": null,
+      "score_final": 1,
       "latest_score": 0,
       "doc_type": "autre",
       "recit_de_lutte": false,
@@ -75625,6 +76022,16 @@
           "downloaded": false,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 0,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "Screen Single Page View PDF",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "ok",
@@ -75637,7 +76044,53 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
-      }
+      },
+      "enrichment": {
+        "summary": "Ce document est un manifeste de résistance à l'Immigration and Customs Enforcement (ICE), l'agence fédérale d'immigration américaine. Il promeut l'abolition de l'ICE par la résistance de masse et l'action directe, réfutant les stratégies légalistes ou réformistes. Le texte articule dix principes d'organisation : reconnaître qu'une lutte contre le gouvernement fédéral exige des risques juridiques ; refuser de policer les tactiques d'autres protestataires ; rejeter les porte-parole uniques ; suivre ceux qui démontrent les tactiques les plus efficaces ; rejeter les fausses dichotomies (respectable/criminel, documenté/indocumenté) ; se tourner vers le collectif plutôt que vers les politiciens ; reconnaître la responsabilité de tous à agir pour la libération ; construire la confiance pour vaincre la peur ; ne laisser personne derrière ; être un bon voisin en surmontant la division. Le texte valorise les projets autonomes denses, l'action décentralisée, la solidarité inconditionnelle avec les immigrants et les protestataires, et le refus des compromis politiciens. Il conclut sur l'idée que la libération collective dépend de l'unité de la résistance de rue.",
+        "citations": [
+          {
+            "page": 3,
+            "quote": "Stopping ICE will require more than legal observing, reform, and other strategies that play within the rules of the existing order.",
+            "why_relevant": "Critique du cadre légal comme insuffisant — principe stratégique de dépassement des règles existantes pertinent aux luttes de transformation foncière et territoriale.",
+            "verified": true,
+            "page_physical": 3
+          },
+          {
+            "page": 5,
+            "quote": "The density of many different autonomous projects is what has made the resistance against ICE effective.",
+            "why_relevant": "Valorisation des expériences autonomes décentralisées, écho au langage des communs et de l'autogestión.",
+            "verified": false,
+            "page_physical": null
+          },
+          {
+            "page": 6,
+            "quote": "neighborhoods where people can root into relationships to each other without fear of being displaced at the whim of a landlord, corporation, or government.",
+            "why_relevant": "Seule mention explicite de déplacement lié à la propriété/possession (landlord) et à l'absence de sécurité territoriale — tangent au foncier mais sans ancrage dans les régimes de propriété collective ou d'usage.",
+            "verified": true,
+            "page_physical": 6
+          }
+        ],
+        "matched_keywords": [],
+        "relevance_score": 1,
+        "relevance_notes": "Score minimal — le texte est un manifeste de lutte antipolice et immigrante, sans rapport substantiel avec la thématique veille (communs fonciers, propriété d'usage, agroécologie, paysannerie, régimes alternatifs de tenure). Aucun des mots-clés centraux n'apparaît.",
+        "en_clair": "Ce texte parle de comment les migrants et les gens ordinaires peuvent résister ensemble à l'expulsion et à la répression policière. Il n'a rien à voir avec les luttes pour la terre, l'agriculture, ou les modes collectifs de posséder le sol.",
+        "acteurs": [
+          "ICE (Immigration and Customs Enforcement)",
+          "CrimeThinc"
+        ],
+        "controverse": "Débat sur les tactiques : action directe et désobéissance (blocades, occupation) vs. stratégies légalistes et réformistes. Tension entre suivre les porte-parole 'respectable' et suivre les tacticien·nes les plus efficaces.",
+        "angle_journalistique": "Enquête sur les formes de résistance territoriale décentralisée contre les opérations d'expulsion fédérales, et comment les communautés de quartier organisent l'autodéfense sans délégation aux politicien·nes.",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "1e0a628d30"
+      },
+      "cover": "covers/67f3a559.jpg",
+      "meta": {
+        "page_count": 8,
+        "pdf_title": "",
+        "pdf_author": "",
+        "pdf_creator": ""
+      },
+      "archive_url": "https://web.archive.org/web/20260529000704/https://cdn.crimethinc.com/assets/zines/ice-melts-in-the-spring/ice-melts-in-the-spring_screen_single_page_view.pdf"
     },
     "cd40a183": {
       "id": "cd40a183",
@@ -80458,13 +80911,13 @@
       "latest_run": "2026-07-27_11-06",
       "collected_date": "2026-07-27_11-06",
       "score_initial": 0,
-      "score_final": null,
+      "score_final": 7,
       "latest_score": 0,
       "doc_type": "autre",
       "recit_de_lutte": false,
-      "doc_date": "2026-04-13",
+      "doc_date": "2026-02-03",
       "lang": "pt",
-      "editeur": "",
+      "editeur": "PDFsharp 1.50.5147 (www.pdfsharp.com); modified using iText® 5.5.0 ©2000-2013 iText Group NV (AGPL-version)",
       "doi": "",
       "isbn": "",
       "hal_id": "",
@@ -80493,6 +80946,16 @@
           "downloaded": false,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 0,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "DOU___Port_1623_1624_1625_1626_P_cópia",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "ok",
@@ -80505,7 +80968,81 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
-      }
+      },
+      "enrichment": {
+        "summary": "Ce document est un extrait du Diário Oficial da União (journal officiel brésilien) du 3 février 2026, publiant quatre ordonnances du Ministère du Développement Agraire relatives aux assentamentos — les établissements agricoles de réforme agraire destinés à redistribuer la terre à des familles paysannes. Trois portarias rectifient les paramètres (surface et capacité familiale) de projets d'assentamento existants au Mato Grosso et Pará depuis 1995-2007 : « Terra de Viver » voit sa capacité passer de 20 à 19 familles ; « Itaporã do Norte » connaît une réduction drastique de 300 à 160 familles, soit une perte de 47 % ; « Santa Liduina » subit un ajustement mineur de surface. La quatrième portaria crée un nouveau projet, « Beatriz Bandeira », au Tocantins, par confiscation de terres déclarées d'intérêt social, destiné à 88 unités familiales sur 971 ha, dans le cadre du Programa Nacional de Reforma Agrária (PNRA). Le document enregistre la machinerie institutionnelle concrète de la réforme agraire brésilienne — qui fixe l'accès à la terre à l'échelon fédéral. Cependant, il demeure purement administratif : aucun contexte de lutte paysanne (MST, Via Campesina), aucune analyse agroécologique, aucune dimension féministe. Les rectifications, notamment la réduction de 140 familles à Itaporã, soulèvent des questions sur la viabilité ou la réévaluation politique des projets initiaux, restées sans réponse dans le texte.",
+        "citations": [
+          {
+            "page": 2,
+            "quote": "Projeto de Desenvolvimento Sustentável Terra de Viver, código SIPRA MT0821000, localizado no município de Cláudia",
+            "why_relevant": "Nomme explicitement l'assentamento comme espace de réforme agraire et développement rural — clé du système INCRA de redistribution foncière",
+            "verified": true,
+            "page_physical": 1
+          },
+          {
+            "page": 3,
+            "quote": "Retificar... a capacidade de 300 (trezentas) famílias para a capacidade de 160 (cento e sessenta) famílias",
+            "why_relevant": "Réduction drastique de la capacité d'un assentamento historique — soulève questions sur viabilité ou réévaluation politique de l'accès à la terre",
+            "verified": false,
+            "page_physical": null
+          },
+          {
+            "page": 1,
+            "quote": "Programa Nacional de Reforma Agrária (PNRA), sujeito à verificação das vedações da Lei nº 8.629, de 1993",
+            "why_relevant": "Cadre légal brésilien explicite de la réforme agraire et redistribution des terres à des unités familiales",
+            "verified": true,
+            "page_physical": 1
+          },
+          {
+            "page": 5,
+            "quote": "visando ao assentamento de 88 (oitenta e oito) unidades familiares",
+            "why_relevant": "Distribution concrète de la terre à des familles paysannes — essence opérationnelle de la réforme agraire",
+            "verified": true,
+            "page_physical": 1
+          },
+          {
+            "page": 2,
+            "quote": "declarado de interesse social para fins de criação de Projeto de Assentamento Federal, na forma de obtenção por Arrecadação",
+            "why_relevant": "Mécanisme formel de confiscation/saisie de terres au nom de l'intérêt social — base légale de la redistribution",
+            "verified": true,
+            "page_physical": 1
+          }
+        ],
+        "matched_keywords": [
+          "reforma agrária",
+          "assentamento",
+          "unidades familiares",
+          "paysannerie familiale",
+          "Programa Nacional de Reforma Agrária",
+          "interesse social",
+          "accès à la terre",
+          "libération des terres"
+        ],
+        "relevance_score": 7,
+        "relevance_notes": "Document hautement pertinent pour comprendre la machinerie institutionnelle concrète de la réforme agraire brésilienne (INCRA, assentamentos, distribution à familles paysannes), mais purement administratif — pas d'analyse politique, pas de contexte de lutte, pas d'agroécologie explicite, pas de féminisme paysan. C'est le cadre formel, non la réalité de la contestation.",
+        "en_clair": "Ce document montre comment l'État brésilien distribue officiellement des terres à des familles paysannes via des « assentamentos » (établissements agricoles de réforme agraire). En janvier 2026, quatre décisions enregistrent trois rectifications et un nouveau projet, affectant environ 300+ familles — c'est l'administration qui décide qui accède à la terre au Brésil. Utile pour comprendre le cadre institutionnel de la réforme agraire, mais sans dire qui l'a conquis ni comment.",
+        "actores": [
+          "INCRA (Instituto Nacional de Colonização e Reforma Agrária)",
+          "Superintendência Regional do Mato Grosso [SR(13)MT]",
+          "Superintendência Regional de Tocantins [SR(26)TO]",
+          "Superintendência Regional do Sudeste do Pará [SR(27)MBA]",
+          "Diretoria de Obtenção de Terras (DT)",
+          "CÉSAR FERNANDO SCHIAVON ALDRIGHI (Presidente do INCRA)"
+        ],
+        "controverse": "La réduction drastique de la capacité d'Itaporã do Norte de 300 à 160 familles (~47 %) trois décennies après sa création (1995) soulève une tension : s'agit-il d'une correction d'erreur initiale ou d'une réévaluation politique acceptant d'exclure 140 familles sans terre ? Le document n'explicite pas cette tension.",
+        "angle_journalistique": "Enquêter sur pourquoi les assentamentos historiques ont vu leurs capacités réduites de moitié — défaut de viabilité, surpopulation, conflits internes, pressions foncières externes ? Quid du suivi réel sur le terrain ?",
+        "acteurs": [],
+        "model": "claude-haiku-4-5",
+        "prompt_version": "6b75ae8664"
+      },
+      "cover": "covers/8dca5981.jpg",
+      "meta": {
+        "page_count": 1,
+        "pdf_title": "",
+        "pdf_author": "",
+        "pdf_creator": "PDFsharp 1.50.5147 (www.pdfsharp.com)"
+      },
+      "archive_url": "https://web.archive.org/web/20260414045928/https://mst.org.br/wp-content/uploads/2026/04/DOU___Port_1623_1624_1625_1626_P_copia.pdf"
     },
     "abfe57e1": {
       "id": "abfe57e1",
@@ -93124,11 +93661,11 @@
       "latest_run": "2026-06-29T16:07:54",
       "collected_date": "2026-06-25_14-34",
       "score_initial": 0,
-      "score_final": null,
+      "score_final": 6,
       "latest_score": 0,
       "doc_type": "autre",
       "recit_de_lutte": false,
-      "doc_date": "2022-03-30",
+      "doc_date": "2022-03-29",
       "lang": "pt",
       "editeur": "",
       "doi": "",
@@ -93149,6 +93686,16 @@
           "downloaded": false,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 0,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "Ofício Paraná",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "ok",
@@ -93161,7 +93708,96 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
-      }
+      },
+      "enrichment": {
+        "summary": "Cet ofício du gouvernement du Paraná (Brésil), daté de mars 2022, est une lettre adressée au ministre du Suprême Tribunal Fédéral faisant suite à une réunion de représentant·es des mouvements sociaux urbains et ruraux avec les institutions judiciaires, publiques et religieuses. Le document porte sur les conflits fonciers et leurs conséquences sociales durant la pandémie de COVID-19, particulièrement l'impact des expulsions sur les familles en situation de vulnérabilité occupant des terres non régularisées par l'État. La Campanha Despejo Zero (Campagne Zéro Expulsion) est mentionnée comme initiative unissant les mouvements sociaux urbains et ruraux autour d'un combat commun : « pela vida no campo e na cidade » (pour la vie à la campagne et en ville). Bien que les ordres d'expulsion aient été suspendues officiellement, le texte dénonce qu'elles se réactivent, créant une « grande insegurança jurídica » (insécurité juridique majeure). Le document expose les efforts de médiation entre les mouvements sociaux et les institutions, et demande l'extension de la suspension des expulsions jusqu'à décembre 2022. Du point de vue de la veille : le texte témoigne de la mobilisation institutionnelle et sociale autour de l'accès à la terre au Brésil, mais reste surtout administratif. Il manque d'analyse sur les modèles alternatifs de propriété foncière (communs, fiducies, coopératives), sur la paysannerie comme acteur politique, ou sur l'agroécologie. Son intérêt réside dans la preuve que les institutions reconnaisent l'urgence des conflits fonciers.",
+        "citations": [
+          {
+            "page": 1,
+            "quote": "Campanha Despejo Zero – pela vida no campo e na cidade",
+            "why_relevant": "Nomme explicitement le mouvement social organisant la mobilisation urbaine et rurale autour de l'accès à la terre et de la lutte contre les expulsions forcées.",
+            "verified": true,
+            "page_physical": 1
+          },
+          {
+            "page": 1,
+            "quote": "famílias em situação de vulnerabilidade estão sendo afetadas pelo iminente retorno dos despejos",
+            "why_relevant": "Décrit l'impact direct des expulsions sur les populations vulnérables, au cœur de la question de libération des terres.",
+            "verified": true,
+            "page_physical": 1
+          },
+          {
+            "page": 1,
+            "quote": "ocupações não regularizadas pelo Poder Público",
+            "why_relevant": "Référence aux occupations de terres non reconnues par l'État, formes courantes de lutte pour l'accès à la terre en Amérique latine.",
+            "verified": true,
+            "page_physical": 1
+          },
+          {
+            "page": 1,
+            "quote": "grande insegurança jurídica para todos os envolvidos",
+            "why_relevant": "Souligne l'ambiguïté juridique entre la suspension officielle et la réactivation de facto des ordres d'expulsion, problème clé des conflits fonciers.",
+            "verified": true,
+            "page_physical": 1
+          },
+          {
+            "page": 2,
+            "quote": "mediação efetiva dos conflitos fundiários urbanos e rurais que assolam o Paraná",
+            "why_relevant": "Confirme le diagnostic institutionnel de conflits fonciers urbains et ruraux imbriqués, typique des luttes contemporaines pour la terre.",
+            "verified": true,
+            "page_physical": 2
+          },
+          {
+            "page": 2,
+            "quote": "dilação do prazo de suspensão dos despejos para o mês de dezembro de 2022",
+            "why_relevant": "Demande politique concrète : prolonger la protection des occupant·es contre les expulsions, reflet des revendications des mouvements sociaux.",
+            "verified": true,
+            "page_physical": 2
+          }
+        ],
+        "matched_keywords": [
+          "conflits fonciers",
+          "accès à la terre",
+          "expulsions",
+          "occupations",
+          "sans-terre",
+          "mouvements sociaux urbains et ruraux",
+          "vulnérabilité sociale",
+          "médiation des conflits",
+          "terres collectives",
+          "luttes pour la terre"
+        ],
+        "relevance_score": 6,
+        "relevance_notes": "Le document touche frontalement à la libération des terres, aux conflits fonciers et aux mouvements sociaux urbains/rurals, mais reste administratif et peu profond. Utile comme preuve que les institutions reconnaissent l'urgence ; insuffisant pour une analyse en profondeur des modèles alternatifs de propriété ou de l'agroécologie politique.",
+        "en_clair": "Au Brésil, beaucoup de familles pauvres sont menacées d'expulsion de leurs terres. Des organisations sociales et religieuses demandent au gouvernement d'arrêter provisoirement ces expulsions pour protéger ces gens. Ce document montre que le problème existe et que les institutions le reconnaissent.",
+        "acteurs": [
+          "Campanha Despejo Zero",
+          "Movimentos Sociais Urbanos e Rurais",
+          "Comissão de Conflitos Fundiários do Tribunal de Justiça do Paraná",
+          "Ministério Público do Paraná (MP-PR)",
+          "Centro de Apoio das Promotorias de Justiça e Proteção aos Direitos Humanos (CAOP/MP-PR)",
+          "Defensoria do Estado do Paraná (DPE-PR)",
+          "Defensoria Pública da União (DPU)",
+          "Comissão de Direitos Humanos e Cidadania da Assembleia Legislativa (CDHC/ALEP)",
+          "Conferência Nacional dos Bispos do Brasil (CNBB)",
+          "Comissão de Mediação de Conflitos Fundiários do Paraná (CMCF)",
+          "SUDIS (Superintendência Geral de Diálogo e Interação Social)",
+          "Mauro Rockenbach",
+          "Luís Roberto Barroso"
+        ],
+        "controverse": "Tension entre la suspension officielle des ordres d'expulsion et leur réactivation de facto : le document dénonce une « grande insegurança jurídica » où les ordres continuent de circuler malgré le Decreto 172/2020 du STF. Débat implicite sur le rôle des institutions dans la protection des occupant·es contre les expulsions forcées.",
+        "angle_journalistique": "Enquêter sur les expulsions qui se réactivent malgré la suspension officielle : qui sont précisément les familles expulsées, quels sont les motifs des ordres de réintégration, et quels conflits fonciers sous-jacents (accaparement, projets d'infra, agro-industrie) motivent ces expulsions ?",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "8ebfd3324c"
+      },
+      "cover": "covers/56485a24.jpg",
+      "meta": {
+        "page_count": 2,
+        "pdf_title": "",
+        "pdf_author": "Usuario",
+        "pdf_creator": "Writer"
+      },
+      "archive_url": "https://web.archive.org/web/20261205152144/https://mst.org.br/wp-content/uploads/2022/03/Ofi%CC%81cio-Parana.pdf"
     },
     "0a7207b3": {
       "id": "0a7207b3",
@@ -95022,11 +95658,11 @@
       "latest_run": "2026-07-27_11-06",
       "collected_date": "2026-07-27_11-06",
       "score_initial": 0,
-      "score_final": null,
+      "score_final": 6,
       "latest_score": 0,
       "doc_type": "autre",
       "recit_de_lutte": false,
-      "doc_date": "2021-07-21",
+      "doc_date": "2021-07-14",
       "lang": "pt",
       "editeur": "",
       "doi": "",
@@ -95058,6 +95694,16 @@
           "downloaded": false,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 0,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "PROGRAMACAO_SEMINARIO_DIVERSIDADE_SEXUAL_NA_VIA_CAMPESINA-2",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "ok",
@@ -95070,7 +95716,89 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
-      }
+      },
+      "enrichment": {
+        "summary": "Ce document est l'agenda d'un séminaire en ligne organisé par la Via Campesina Brasil les 24 et 31 juillet 2021, intitulé « LGBTI La Via Campesina : Colorindo territórios e semeando orgulho e resistência ». Il réunit les principales organisations brésiliennes des mouvements paysans, indigènes et de luttes sociales : le MST (Mouvement des sans-terre), la MMC (Marcha das Mulheres Camponesas), la CONAQ, le MAB, la CPT, le MPA, et des collectifs autochtones comme le Coletivo Tibira. Le séminaire thématise explicitement l'intersection entre diversité sexuelle/de genre et « luttes de classe au champ, sur les eaux et dans les forêts », ainsi que les défis de l'auto-organisation des LGBTI au sein des mouvements paysans et indigènes brésiliens, et les enjeux de cette pauta (cet agenda politique) au niveau de la Via Campesina internationale. Le document trace un arc pédagogique : conjoncture politique pandémique → luttes de classe sexo-genrées au champ → auto-organisation des LGBTI → intégration stratégique de cette pauta dans la plateforme de la Via Campesina. Il témoigne d'une ouverture politique significative des mouvements paysans latino-américains vers l'intersectionnalité, mêlant revendications territoriales, agroécologiques et libertarianisme de genre.",
+        "citations": [
+          {
+            "page": 1,
+            "quote": "Diversidade Sexual e de gênero e Lutas de Classe no campo, nas aguas e nas florestas.",
+            "why_relevant": "Articule explicitement l'intersection entre diversité sexuelle/de genre et luttes de classe ancrées territorialement — cœur de l'intersectionnalité que la thématique féminisme agraire doit intégrer.",
+            "verified": true,
+            "page_physical": 1
+          },
+          {
+            "page": 1,
+            "quote": "desafios da auto organização das LGBTI nas Lutas dos povos do campo, das aguas e das florestas no Brasil",
+            "why_relevant": "Nomme directement l'enjeu politique central : comment les LGBTI s'auto-organisent au sein des mouvements paysans et de peuples (communs fonciers, territoires, ressources).",
+            "verified": true,
+            "page_physical": 1
+          },
+          {
+            "page": 1,
+            "quote": "Desafios da pauta LGBTI na Via Campesina nacional e internacional",
+            "why_relevant": "Situe cette pauta au cœur de la stratégie politique de Via Campesina, le plus grand mouvement paysan transnational — pertinent pour comprendre l'évolution politique des acteurs clés de la thématique.",
+            "verified": true,
+            "page_physical": 1
+          }
+        ],
+        "matched_keywords": [
+          "Via Campesina",
+          "MST",
+          "Movimento Sem Terra",
+          "libération des terres",
+          "sans-terre",
+          "féminisme agraire",
+          "paysannerie",
+          "luttes de classe au champ",
+          "mouvements autochtones",
+          "peuples indigènes",
+          "luttes territoriales"
+        ],
+        "relevance_score": 6,
+        "relevance_notes": "6/10 — Document organisationnel d'institution majeure des luttes paysannes brésiliennes (Via Campesina, MST, mouvements indigènes), attestant l'intégration explicite de diversité sexuelle/de genre aux enjeux territoriaux. Pertinent pour documenter l'évolution politique du mouvement et l'intersectionnalité en acte, mais de nature administrative sans contenu analytique ou théorique sur le foncier proprement dit.",
+        "en_clair": "Ce séminaire brésilien rassemble les géants des luttes paysannes (MST, Via Campesina) et peuples indigènes pour discuter de comment inclure les LGBTI dans leurs combats pour la terre et les territoires. C'est utile pour voir que la question de genre et sexualité fait désormais partie des enjeux de classe, foncier et autonomie territoriale — ce n'est pas séparé.",
+        "acteurs": [
+          "Via Campesina (ramos : Brasil, Europa, Caribe, Asia, Sudamérica, Internacional)",
+          "MST (Movimento Sem Terra)",
+          "MMC (Marcha das Mulheres Camponesas)",
+          "CONAQ",
+          "MAB (Movimento dos Atingidos por Barragens)",
+          "CPT (Comissão Pastoral da Terra)",
+          "MPA (Movimento dos Pequenos Agricultores)",
+          "PJR (Pastoral de la Juventud Rural ou équivalent)",
+          "Coletivo Tibira",
+          "APIB",
+          "ABGLT",
+          "Anderson (Via Campesina)",
+          "Symmy Larrat (ABGLT)",
+          "Tanaíra Terena (Coletivo Tibira/APIB)",
+          "Thaís Paz (MST)",
+          "Océlio Muniz (MAB)",
+          "Blanca (LVC Caribe)",
+          "Nakart (LVC Asia)",
+          "Cony González (LVC Sudamérica)",
+          "Viviana Flores (LVC Sudamérica)",
+          "Danilo Tupinikin (Coletivo Tibira)",
+          "Debora (CONAQ)",
+          "Flanklin (MPA)",
+          "Hérica (PJR)",
+          "Mirele (MMC)",
+          "Paula Gioia (Via Europa)"
+        ],
+        "controverse": "Le séminaire lui-même suggère une tension historique : comment intégrer la diversité sexuelle/de genre — longtemps marginalisée ou conflictuelle dans les mouvements paysans et de gauche — comme dimension centrale des luttes pour la terre et l'autonomie territoriale ? L'agenda signale l'existence du débat sans en exposer les clivages internes.",
+        "angle_journalistique": "Comment les mouvements paysans et indigènes latino-américains (MST, Via Campesina) négocient-ils l'intégration politique de la diversité sexuelle/de genre dans des stratégies territoriales et de classe ? Quelles résistances internes et externes ? Quels acquis concrets ?",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "442b556df5"
+      },
+      "cover": "covers/3b54f1f7.jpg",
+      "meta": {
+        "page_count": 1,
+        "pdf_title": "",
+        "pdf_author": "Ale",
+        "pdf_creator": "Microsoft® Word 2010"
+      },
+      "archive_url": "https://web.archive.org/web/20261205152230/https://mst.org.br/wp-content/uploads/2021/07/PROGRAMACAO_SEMINARIO_DIVERSIDADE_SEXUAL_NA_VIA_CAMPESINA-2.pdf"
     },
     "7555b6de": {
       "id": "7555b6de",
@@ -95579,13 +96307,13 @@
       "latest_run": "2026-07-27_11-06",
       "collected_date": "2026-07-27_11-06",
       "score_initial": 0,
-      "score_final": null,
+      "score_final": 1,
       "latest_score": 0,
       "doc_type": "autre",
       "recit_de_lutte": false,
-      "doc_date": "2021-04-20",
+      "doc_date": "2021-04-14",
       "lang": "pt",
-      "editeur": "",
+      "editeur": "Adobe PDF Library 15.0",
       "doi": "",
       "isbn": "",
       "hal_id": "",
@@ -95615,6 +96343,16 @@
           "downloaded": false,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 0,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "Protocolo_SetordeSaude_MST_20211",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "ok",
@@ -95627,7 +96365,54 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
-      }
+      },
+      "enrichment": {
+        "summary": "Ce document est un protocole sanitaire produit par le Setor de Saúde (Secteur de santé) du MST brésilien pour gérer la pandémie de COVID-19 dans les assentements et campements du mouvement. Il détaille les mesures de prévention (port du masque, distanciation, hygiène) et prescrit un isolement de 14 jours en cas de diagnostic positif. Le protocole aborde également la santé mentale et émotionnelle, recommandant des stratégies de gestion du stress (méditation, exercice, soutien collectif) et énumère les aliments renforçant l'immunité (ail, citron, curcuma, etc.). Enfin, il fournit un guide sur les symptômes de la COVID et les critères d'hospitalisation. Le document s'adresse aux militantes et militants du MST opérant dans diverses structures (coopératives, associations, centres de formation, acampements). Une unique référence à la tension interne mentionne les « técnicos do INCRA causando divisionismos » — une allusion aux frictions entre l'institut fédéral de réforme agraire et le mouvement — mais le protocole n'élabore pas cette controverse. Sur l'ensemble, il s'agit d'un guide d'hygiène et de santé collective en contexte de crise sanitaire, sans élaboration politique du foncier, des communs, de la propriété d'usage, ou des enjeux agraires.",
+        "citations": [
+          {
+            "page": 1,
+            "quote": "Seguir com disciplina consciente cada item deste protocolo, independente da tarefa que estamos desempenhando ou onde estamos atuando: na cooperativa, na associação, na agroindústria, na comercialização, nos Centros de Formação, nas Escolas, nas Brigadas de solidariedade, ação simbólica ou agitação e propaganda, nos acampamentos ou assentamentos",
+            "why_relevant": "Montre l'étendue organisationnelle du MST (assentamentos, campements, coopératives, centres de formation), mais le contexte reste sanitaire, non foncier.",
+            "verified": false,
+            "page_physical": null
+          },
+          {
+            "page": 1,
+            "quote": "Mesmo enfrentando as consequências dos entulhos agrários, a presença irresponsável de técnicos do INCRA causando divisionismos e dispersão",
+            "why_relevant": "Unique référence aux tensions entre le MST et l'État (INCRA) sur les questions agraires, mais traitée en incise, non élaborée.",
+            "verified": false,
+            "page_physical": null
+          },
+          {
+            "page": 4,
+            "quote": "Comer sempre que possível alimentos frescos, agroecológicos e diversos",
+            "why_relevant": "Mention d'aliments agroécologiques, mais dans un contexte d'immunité sanitaire, non de politique agricole ou souveraineté alimentaire.",
+            "verified": true,
+            "page_physical": 4
+          }
+        ],
+        "matched_keywords": [],
+        "relevance_score": 1,
+        "relevance_notes": "1/10 — Document de protocole sanitaire durant la COVID-19, sans aucun contenu substantiel sur la thématique foncière, agroécologique ou des communs. Bien que le MST soit producteur du document et symbole de la lutte pour la terre au Brésil, ce protocole ne traite que de mesures de prévention sanitaire. La mention unique de l'INCRA reste anecdotique.",
+        "en_clair": "Ce texte explique comment se protéger du COVID-19 dans les communautés du MST — c'est utile pour la santé, mais inutile pour comprendre comment défendre la terre ou construire des communs fonciers. Si tu veux savoir comment le MST organise ses territoires ou ses luttes, faut chercher ailleurs.",
+        "acteurs": [
+          "MST (Movimento dos Trabalhadores Rurais Sem Terra)",
+          "INCRA (Instituto Nacional de Colonização e Reforma Agrária)",
+          "Setor de Saúde do MST"
+        ],
+        "controverse": "Mention d'une tension entre le MST et les techniciens de l'INCRA (l'institut fédéral de réforme agraire), accusés de « causer des divisionnismes et dispersions », mais le protocole n'explore pas cette controverse.",
+        "angle_journalistique": "Comment les mouvements sociaux s'organisent collectivement face à une crise sanitaire ? Ou : quelles tensions existent entre le MST et l'État brésilien sur la gestion des assentements agricoles ?",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "1a3a35a1cf"
+      },
+      "cover": "covers/8c9aaff7.jpg",
+      "meta": {
+        "page_count": 5,
+        "pdf_title": "",
+        "pdf_author": "",
+        "pdf_creator": "Adobe InDesign CC 2017 (Macintosh)"
+      },
+      "archive_url": "https://web.archive.org/web/20261205152314/https://mst.org.br/wp-content/uploads/2021/04/Protocolo_SetordeSaude_MST_20211.pdf"
     },
     "da079656": {
       "id": "da079656",
@@ -95912,13 +96697,13 @@
       "latest_run": "2026-07-27_11-06",
       "collected_date": "2026-07-27_11-06",
       "score_initial": 0,
-      "score_final": null,
+      "score_final": 9,
       "latest_score": 0,
       "doc_type": "autre",
       "recit_de_lutte": false,
-      "doc_date": "2021-03-29",
+      "doc_date": "2021-02-14",
       "lang": "pt",
-      "editeur": "",
+      "editeur": "Adobe PDF Library 15.0",
       "doi": "",
       "isbn": "",
       "hal_id": "",
@@ -95948,6 +96733,16 @@
           "downloaded": false,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 0,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "Revista Sem Terra Ceará",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "ok",
@@ -95960,7 +96755,117 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
-      }
+      },
+      "enrichment": {
+        "summary": "La Revista Sem Terra Ceará est un document de témoignage et d'action du Mouvement des Travailleurs Rurais Sans Terre (MST) au Brésil. Le document célèbre l'histoire du MST depuis sa fondation en 1980 et ses quatre décennies de lutte foncière, qui ont permis à environ 350 000 familles de conquérir la terre. Basé dans le Ceará depuis 1989, le mouvement articule trois volets stratégiques : (1) l'occupation et la réforme agraire, avec 96 assentamentos (établissements collectifs) pour plus de 1.200 familles ; (2) une économie solidaire basée sur la production agroécologique et la transformation directe, via des foires mensuelles et cinq agroindústrias en cours d'implantation qui traiteront 150 variétés de produits ; (3) une pédagogie politique qui associe l'éducation des paysans, l'engagement des femmes et de la jeunesse, et l'alliances avec d'autres mouvements (Marcha Mundial das Mulheres). Le document insiste sur le passage d'une économie dominée par les intermédiaires (atravessadores) à des circuits courts où les paysans vendent directement leurs produits agroécologiques — « livres de veneno » (sans poison) — tant à des marchés urbains institutionnels qu'aux consommateurs de Fortaleza. La foire culturelle devient ainsi un espace d'affirmation culturelle, de souveraineté alimentaire et de lien entre ville et campagne. Le texte affirme que la lutte pour la terre n'est que le premier pas vers la transformation sociale, et que l'organisation coopérative de la production est indissociable de la réforme agraire.",
+        "citations": [
+          {
+            "page": 4,
+            "quote": "O MST é um movimento popular e político de camponeses e camponesas, que surgiu no Brasil no início da década de 1980, com o objetivo de organizar os trabalhadores rurais para lutar por terra, reforma agrária e a transformação da sociedade.",
+            "why_relevant": "Définition centrale du mouvement sans-terre et de sa visée : libération des terres + réforme agraire + transformation sociale",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 4,
+            "quote": "No total, são cerca de 350 mil famílias que conquistaram a terra por meio da luta e da organização dos trabalhadores rurais.",
+            "why_relevant": "Chiffrage de l'impact concret du mouvement sur la réappropriation foncière",
+            "verified": true,
+            "page_physical": 4
+          },
+          {
+            "page": 6,
+            "quote": "vendo meus produtos naturais livres de veneno, a feira é muito importante para mim e toda minha família. Antes, não existia essa possibilidade de vender direto para o consumidor",
+            "why_relevant": "Témoignage d'une paysanne : transition de l'intermédiation vers la souveraineté commerciale et alimentaire",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "Comprar produtos do MST não é somente garantir a nossa alimentação saudável, mas é principalmente, defender um projeto para o Brasil",
+            "why_relevant": "Articulation entre souveraineté alimentaire et transformation politique systémique",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 6,
+            "quote": "O MST é esse movimento tão bonito, que esta plantando as sementes da agroecologia, defendendo o direito a uma alimentação saudável, com todos os cuidados, desde o trabalhador e a trabalhadora, até nós consumidores e respeitando sempre a saúde do solo e das águas.",
+            "why_relevant": "Affirmation de l'agroécologie comme pratique politique et comme soin du vivant (paysans, consommateurs, terre, eau)",
+            "verified": true,
+            "page_physical": 6
+          },
+          {
+            "page": 8,
+            "quote": "O Movimento dos Trabalhadores Rurais Sem Terra — MST Ceará está em fase de implantação de cinco agroindústrias de beneficiamento de produtos agrícolas.",
+            "why_relevant": "Intégration coopérative de la chaîne production-transformation-commercialisation comme stratégie économique de la lutte",
+            "verified": true,
+            "page_physical": 8
+          },
+          {
+            "page": 8,
+            "quote": "Ao todo, estão envolvidos 96 assentamentos com mais de 1.200 famílias beneficiárias direto do Projeto São José III. As indústrias irão processar mais de 150 variedades de produtos.",
+            "why_relevant": "Chiffres de mobilisation collective et de diversification productive des assentamentos",
+            "verified": true,
+            "page_physical": 8
+          }
+        ],
+        "matched_keywords": [
+          "MST",
+          "Movimento Sem Terra",
+          "reforma agrária",
+          "agroecologia",
+          "assentamentos",
+          "camponeses",
+          "camponesas",
+          "agricultura familiar",
+          "soberanía alimentar",
+          "alimentação saudável",
+          "cooperativa",
+          "cooperativas agrícolas",
+          "agroindústrias",
+          "economia solidária",
+          "reforme agraria",
+          "paysannerie",
+          "luttes paysannes",
+          "libération des terres",
+          "terres collectives",
+          "féminisme paysan",
+          "Marcha Mundial das Mulheres",
+          "formação política",
+          "juventude rural",
+          "mulheres sem terra"
+        ],
+        "relevance_score": 9,
+        "relevance_notes": "Document source primaire du MST brésilien : touche frontalement 6 core-concepts (sans-terre, réforme agraire, agroécologie, coopératives, souveraineté alimentaire, féminisme paysan). Exemples concrets et situés, langage militant-pédagogique, aucune compromission technocratique.",
+        "en_clair": "Le MST montre comment transformer une lutte pour la terre en économie paysanne réelle : cultiver en agroécologie, transformer soi-même ses produits, les vendre directement aux villes. Cela permet aux paysans de vivre dignement et de nourrir le peuple au lieu d'enrichir les intermédiaires et l'agro-industrie.",
+        "acteurs": [
+          "MST (Movimento dos Trabalhadores Rurais Sem Terra)",
+          "Cooperativa Central das Áreas de Assentamentos de Reforma Agrária (CCA)",
+          "Centro de Formação Capacitação e Pesquisa Frei Humberto",
+          "Marcha Mundial das Mulheres",
+          "Plebeu Gabinete de Leitura",
+          "Editora Expressão Popular",
+          "Fundo Casa Socioambiental",
+          "Stedile",
+          "Ticiana Studart",
+          "Clarice Rodrigues",
+          "Mateus Alexandre",
+          "Elissandra Moreira"
+        ],
+        "controverse": "Le texte identifie la 'onda fascista' et la pandémie comme moments de crise systémique du capitalisme. Il y a aussi une tension implicite entre insertion aux marchés institutionnels (gouvernementaux) et logique d'économie alternative autonome — tension non explicitement tranchée dans l'extrait.",
+        "angle_journalistique": "Comment les mouvements sans-terre latino-américains construisent des filières agroécologiques intégrées (production-transformation-commercialisation) pour court-circuiter intermédiaires et agro-industrie : le modèle du MST Ceará comme cas d'école.",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "ba9dcd4ed7"
+      },
+      "cover": "covers/a7ab5077.jpg",
+      "bulle": "bulles/a7ab5077.json",
+      "meta": {
+        "page_count": 40,
+        "pdf_title": "",
+        "pdf_author": "",
+        "pdf_creator": "Adobe InDesign 16.1 (Windows)"
+      },
+      "archive_url": "https://web.archive.org/web/20240423200210/https://mst.org.br/wp-content/uploads/2021/03/Revista-Sem-Terra-Ceara-1.pdf"
     },
     "4c02a1d3": {
       "id": "4c02a1d3",
@@ -99021,15 +99926,15 @@
       "latest_run": "2026-06-29T16:10:14",
       "collected_date": "2026-06-25_14-34",
       "score_initial": 0,
-      "score_final": null,
+      "score_final": 8,
       "latest_score": 0,
       "doc_type": "autre",
       "recit_de_lutte": false,
-      "doc_date": "2014-03-17",
+      "doc_date": "2013-08-27",
       "lang": "pt",
-      "editeur": "",
+      "editeur": "QuarkXPress(R) 9.52",
       "doi": "",
-      "isbn": "",
+      "isbn": "9788585820480",
       "hal_id": "",
       "versions": [
         "c0bb3591"
@@ -99046,6 +99951,16 @@
           "downloaded": false,
           "model": "",
           "prompt_version": ""
+        },
+        {
+          "date": "cleanup_2026-12-05_15-14",
+          "score": 0,
+          "raison": "nettoyage backlog (lecture différée)",
+          "context_seen": "",
+          "link_text": "Pesquisa-Conflitos-Fundiários-Agrários-Terra-de-Direitos",
+          "downloaded": true,
+          "model": "",
+          "prompt_version": ""
         }
       ],
       "link_status": "ok",
@@ -99058,7 +99973,99 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
-      }
+      },
+      "enrichment": {
+        "summary": "Ce rapport de 2013, produit par l'organisation Terra de Direitos en partenariat avec le Ministère brésilien de la Justice et l'ONU, analyse les conflits fonciers ruraux au Brésil à travers quatre cas emblématiques : deux conflits camponeses (Pernambuco, Paraná), un conflit quilombola (Paraná) et un conflit indigène (Pará). Le document examine comment ces conflits sont « judiciarisés » — c'est-à-dire traduits en procédures judiciaires — et propose une réorientation institutionnelle vers la médiation et les solutions alternatives plutôt que le contentieux classique. L'enjeu central est la tension entre l'idéologie dominante de la propriété privée absolue et les droits des paysans, peuples autochtones et communautés traditionnelles à accéder à la terre et au territoire. Le rapport constate que les mouvements sociaux camponeses, les peuples autochtones et les communautés traditionnelles ont historiquement porté seuls la lutte pour l'accès à la terre et la déconcentration foncière, tandis que l'État n'a pas réussi à structurer des réponses adéquates à la complexité du problème agraire, notamment face aux nouveaux conflits des peuples et communautés traditionnels. Le document articule advocacy populaire, sociologie du droit et défense des droits humains pour construire un cadre institutionnel capable de reconnaître les sujets collectifs (paysans, quilombolas, peuples autochtones) et de déployer des mécanismes alternatifs de résolution des conflits, prenant au sérieux la terre comme objet politique central et non comme simple bien immobilier.",
+        "citations": [
+          {
+            "page": 8,
+            "quote": "a luta pela terra e território no Brasil tem aliado a combinação do enfrentamento a velhas e novas estratégias de violação de direitos de camponeses e camponesas, povos indígenas, comunidades quilombolas e demais povos e comunidades que vivem no campo",
+            "why_relevant": "Énonce explicitement la coalition des acteurs (paysans, peuples autochtones, quilombolas, communautés traditionnelles) autour de la lutte pour la terre et le territoire — cœur de la thématique.",
+            "verified": true,
+            "page_physical": 8
+          },
+          {
+            "page": 9,
+            "quote": "pobreza extrema deve estar atrelada a políticas de acesso à terra e desconcentração fundiária",
+            "why_relevant": "Lie explicitement l'accès à la terre et la déconcentration foncière à la lutte contre la pauvreté extrême — enjeu clé de souveraineté alimentaire et justice agraire.",
+            "verified": true,
+            "page_physical": 9
+          },
+          {
+            "page": 9,
+            "quote": "Coube historicamente aos movimentos sociais camponeses, aos povos indígenas e às comunidades tradicionais o papel de lutar pelo acesso à terra",
+            "why_relevant": "Reconnaît le rôle politique historique des mouvements camponeses et autochtones comme acteurs principaux de la lutte pour la terre — élément central de la thématique.",
+            "verified": true,
+            "page_physical": 9
+          },
+          {
+            "page": 9,
+            "quote": "a ideologia da propriedade privada, individualista e absoluta, mesmo contra o texto da lei ainda impera no seio do Estado, ou no seio da elite dominante",
+            "why_relevant": "Critique directe de l'idéologie de la propriété privée absolue comme obstacle structurel à la justice foncière — enjeu théorique clé de la thématique des communs et propriété d'usage.",
+            "verified": true,
+            "page_physical": 9
+          },
+          {
+            "page": 8,
+            "quote": "visando a construção de uma compreensão analítica capaz de projetar sugestões, medidas e procedimentos aptos ao enfrentamento das causas dos conflitos fundiários rurais",
+            "why_relevant": "Affiche l'ambition du rapport : non seulement analyser, mais construire des outils concrets pour la résolution des conflits fonciers ruraux — démarche militante-académique alignée à la thématique.",
+            "verified": true,
+            "page_physical": 8
+          }
+        ],
+        "matched_keywords": [
+          "conflits fundiários",
+          "camponeses",
+          "paysannerie",
+          "povos indígenas",
+          "peuples autochtones",
+          "comunidades quilombolas",
+          "peuples traditionnels",
+          "luta pela terra",
+          "lutte pour la terre",
+          "acesso à terra",
+          "accès à la terre",
+          "propriedade privada",
+          "propriété privée",
+          "desconcentração fundiária",
+          "déconcentration foncière",
+          "advocacia popular",
+          "advocacy populaire",
+          "mediação",
+          "médiation",
+          "soluções alternativas",
+          "solutions alternatives",
+          "função social da propriedade",
+          "fonction sociale de la propriété",
+          "conflitos agrários"
+        ],
+        "relevance_score": 8,
+        "relevance_notes": "Score élevé : le rapport touche frontalement à plusieurs core_concepts (libération des terres, paysannerie, mouvements autochtones, lutte pour l'accès à la terre), propose une critique institutionnelle de la propriété privée absolue, et promeut des mécanismes alternatifs (médiation). Dimension scientifique + militante clairement affirmée. Limitation : le texte fourni est incomplet (arrêt p.9), empêchant d'évaluer la portée complète des 4 cas de conflits annoncés et des expériences de médiation analysées.",
+        "en_clair": "Ce rapport montre que au Brésil, les paysans, les peuples autochtones et les communautés qui vivent de la terre sont en conflit constant pour garder ou conquérir leurs terres, et que la justice ordinaire (tribunaux) n'est pas la bonne solution — ce qui manque, ce sont des mécanismes de négociation directe et médiation adaptés. Pour un collectif qui lutte pour la terre, ce rapport offre des outils concrets et des expériences d'institutions publiques (Défenseur des droits agraires, tribunaux spécialisés) qui ont commencé à faire de la médiation plutôt que seulement de la répression.",
+        "acteurs": [
+          "Terra de Direitos",
+          "Ministério da Justiça (Ministère de la Justice - Brésil)",
+          "Secretaria de Reforma do Judiciário",
+          "PNUD (Programa das Nações Unidas para o Desenvolvimento / PNUD)",
+          "Carlos Frederico Marés",
+          "Sérgio Sauer",
+          "Movimentos sociais camponeses",
+          "Povos indígenas",
+          "Comunidades quilombolas"
+        ],
+        "controverse": "Tension fondatrice entre l'idéologie dominante de la propriété privée absolue et individualiste (encore enracinée dans l'État et l'élite brésilienne malgré les cadres légaux progressistes) et les droits collectifs à la terre portés par les paysans, peuples autochtones et communautés traditionnelles. Question connexe : faut-il privilégier la judicialisation des conflits fonciers ou la médiation et les solutions alternatives ? Le rapport plaide pour ces dernières.",
+        "angle_journalistique": "Enquête sur les expériences de médiation et d'alternative aux procédures judiciaires (défenseur agraire, promoteurs de justice, tribunaux agraires spécialisés) dans la résolution des conflits fonciers au Brésil, et leur bilan réel en matière d'accès à la terre pour paysans, quilombolas et peuples autochtones.",
+        "model": "claude-haiku-4-5",
+        "prompt_version": "098c10d667"
+      },
+      "cover": "covers/10c0e33b.jpg",
+      "meta": {
+        "page_count": 152,
+        "pdf_title": "Layout 1",
+        "pdf_author": "",
+        "pdf_creator": "QuarkXPress(R) 9.52"
+      },
+      "archive_url": "https://web.archive.org/web/20261205152445/https://mst.org.br/wp-content/uploads/2014/03/Pesquisa-Conflitos-Fundi%C3%A1rios-Agr%C3%A1rios-Terra-de-Direitos.pdf"
     },
     "c0bb3591": {
       "id": "c0bb3591",
@@ -153536,6 +154543,10 @@
         },
         "date": "2026-12-05",
         "raison": "remis en file, abandon mutuel jamais lu (COD12.016)"
+      },
+      "enrich_abandon": {
+        "reason": "enrichissement raté : text_too_short_or_empty",
+        "date": "2026-12-05"
       }
     },
     "4f90682c": {
