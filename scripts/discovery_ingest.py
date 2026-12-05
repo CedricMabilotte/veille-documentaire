@@ -59,6 +59,31 @@ def _known_keys(catalog: dict) -> tuple[set, set]:
     return urls, dois
 
 
+def _pdf_from_landing(url: str) -> str | None:
+    """Lit <meta name="citation_pdf_url"> (ou un lien .pdf évident) sur la page HTML
+    d'un article ; retourne l'URL du PDF, ou None."""
+    try:
+        import requests
+        from pdf_processor import BROWSER_HEADERS
+        r = requests.get(url, headers=BROWSER_HEADERS, timeout=25, allow_redirects=True)
+        if r.status_code != 200 or "html" not in (r.headers.get("content-type") or ""):
+            return None
+        html = r.text[:400_000]
+        m = re.search(r'<meta[^>]+name=["\']citation_pdf_url["\'][^>]+content=["\']([^"\']+)', html, re.I) \
+            or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']citation_pdf_url["\']', html, re.I)
+        if m:
+            from urllib.parse import urljoin
+            return urljoin(r.url, m.group(1))
+        base = urlparse(r.url)
+        if base.netloc.endswith("openedition.org"):
+            mm = re.match(r"^(/[^/]+)/(\d+)$", base.path)
+            if mm:
+                return f"{base.scheme}://{base.netloc}{mm.group(1)}/pdf/{mm.group(2)}"
+    except Exception:
+        return None
+    return None
+
+
 def select(data: dict, catalog: dict) -> list[dict]:
     urls, dois = _known_keys(catalog)
     out = []
@@ -121,6 +146,14 @@ def ingest(cands: list[dict], catalog: dict, threshold: int, limit: int, run_dat
         if dry:
             print(f"  [dry] {c['ingest_score']}/10 {_meta(c).get('title','')[:70]} → {url}"); continue
         ok, status = watch.download_and_validate(url, dest)
+        if not ok:
+            # Unpaywall donne souvent la page HTML de l'article (OpenEdition, Érudit,
+            # MDPI…) : on y lit la balise citation_pdf_url avant de renoncer.
+            alt = _pdf_from_landing(url)
+            if alt and alt != url:
+                ok, status = watch.download_and_validate(alt, dest)
+                if ok:
+                    c["ingest_pdf_url"] = alt
         if not ok:
             c["ingest_status"] = f"download_failed:{status}"; stats["échecs"] += 1; continue
         dup = None
