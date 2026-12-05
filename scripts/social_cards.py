@@ -90,6 +90,9 @@ def _pillow():
         return None
 
 
+CARD_JPEG_QUALITY = 75  # 85 → 75 le 2026-12-05 : site/ à 676 Mo sur 700, −17 % mesuré sur 30 cartes, décision Ced
+
+
 def _load_font(ImageFont, size: int, bold: bool = False):
     """Charge une police serif (proxy EB Garamond) ; fallback bitmap."""
     candidates = [
@@ -281,7 +284,7 @@ def render_social_card(doc: dict, out_path: Path) -> bool:
                   fill=COL_ACCENT)
 
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        img.save(out_path, "JPEG", quality=85)
+        img.save(out_path, "JPEG", quality=CARD_JPEG_QUALITY)
         return True
     except Exception as e:
         print(f"  ⚠  carte sociale ratée : {e}")
@@ -360,7 +363,7 @@ def render_portrait_card(doc: dict, out_path: Path,
                   font=f_brand, fill=COL_ACCENT)
 
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        img.save(out_path, "JPEG", quality=85)
+        img.save(out_path, "JPEG", quality=CARD_JPEG_QUALITY)
         return True
     except Exception as e:
         print(f"  ⚠  carte portrait ratée : {e}")
@@ -411,7 +414,7 @@ def render_citation_card(quote: str, attribution: str, out_path: Path) -> bool:
                   fill=COL_ACCENT)
 
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        img.save(out_path, "JPEG", quality=85)
+        img.save(out_path, "JPEG", quality=CARD_JPEG_QUALITY)
         return True
     except Exception as e:
         print(f"  ⚠  citation-card ratée : {e}")

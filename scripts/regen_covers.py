@@ -25,7 +25,7 @@ CATALOG = ROOT / "synopsis" / "catalog.json"
 sys.path.insert(0, str(ROOT / "scripts"))
 import pdf_processor
 
-MAX_WIDTH = 1200
+MAX_WIDTH = 800   # aligné sur pdf_processor.COVER_MAX_WIDTH (2026-12-05)
 
 
 def find_local_pdf(uid: str) -> Path | None:
