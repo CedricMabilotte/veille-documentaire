@@ -79,6 +79,40 @@ def _effective_score(doc: dict) -> int:
     return int(doc.get("score_initial", doc.get("latest_score", 0)) or 0)
 
 
+def _discovery_stock() -> dict:
+    """L74 (2026-12-05) : mesure du stock de découverte non consommé — un entonnoir
+    sans consommateur n'est pas une découverte. Lit discovery/candidates.yml."""
+    p = ROOT / "discovery" / "candidates.yml"
+    out = {"candidats": 0, "promus": 0, "promus_a_qualifier": 0, "retenus_non_ingeres": 0,
+           "ingeres": 0, "rejetes": 0, "telechargement_impossible": 0}
+    if not p.exists():
+        return out
+    try:
+        import yaml as _y
+        cands = (_y.safe_load(p.read_text(encoding="utf-8")) or {}).get("candidates", []) or []
+    except Exception:
+        return out
+    out["candidats"] = len(cands)
+    for c in cands:
+        if not c.get("promoted_pdf_url"):
+            continue
+        out["promus"] += 1
+        st = str(c.get("ingest_status") or "")
+        if st == "already_in_catalog":
+            out["deja_au_catalogue"] = out.get("deja_au_catalogue", 0) + 1
+        elif "ingest_score" not in c:
+            out["promus_a_qualifier"] += 1
+        elif st.startswith("ingested"):
+            out["ingeres"] += 1
+        elif st == "rejected":
+            out["rejetes"] += 1
+        elif st.startswith("download_failed"):
+            out["telechargement_impossible"] += 1
+        elif not st or st == "":
+            out["retenus_non_ingeres"] += 1
+    return out
+
+
 def build_stats(catalog_path: Path = CATALOG_PATH,
                 out_path: Path = OUT_PATH) -> dict:
     """Construit et écrit corpus_stats.json. Retourne le dict produit."""
@@ -173,6 +207,7 @@ def build_stats(catalog_path: Path = CATALOG_PATH,
         "blind_spots": biais,
         "biais_connus": biais,
         "sources_list": sources_list,
+        "discovery": _discovery_stock(),
     }
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
