@@ -147,14 +147,23 @@ def register_pdf(pdf_path: Path, doc_id: str,
     duplicate_of = None
     duplicate_kind = None
     duplicate_similarity = None
+    related_unread = None
     if bucket_bin and bucket_bin[0] != doc_id:
-        duplicate_of = bucket_bin[0]
-        duplicate_kind = "binary"
-        duplicate_similarity = 1.0
+        # L72 : le canonique binaire est le premier membre LU du seau ; si aucun
+        # n'est lu, celui-ci devient canonique (lien gardé via related_unread).
+        others = [o for o in bucket_bin if o != doc_id]
+        canon = next((o for o in others if catalog_path is None or not _is_unread(o, catalog_path)), None)
+        if canon is not None:
+            duplicate_of = canon
+            duplicate_kind = "binary"
+            duplicate_similarity = 1.0
+        else:
+            related_unread = others[0]
 
     # 2. Doublon textuel (Jaccard contre les docs déjà connus)
     if tokens and not duplicate_of:
         best_id, best_sim = None, 0.0
+        matches: list[tuple[float, str]] = []   # (sim, id) au-dessus du seuil
         for other_id, other_tokens in registry["by_tokens"].items():
             if other_id == doc_id:
                 continue
@@ -162,10 +171,27 @@ def register_pdf(pdf_path: Path, doc_id: str,
             if sim > best_sim:
                 best_sim = sim
                 best_id = other_id
+            if sim >= DUP_JACCARD_THRESHOLD:
+                matches.append((sim, other_id))
         if best_sim >= DUP_JACCARD_THRESHOLD:
-            duplicate_of = best_id
-            duplicate_kind = "text"
-            duplicate_similarity = round(best_sim, 3)
+            # L72 : parmi les jumeaux textuels, le canonique est le mieux
+            # apparié parmi ceux déjà LUS ; s'il n'y en a aucun, celui-ci le devient.
+            if catalog_path is not None:
+                read = [(sim, oid) for sim, oid in matches if not _is_unread(oid, catalog_path)]
+                if read:
+                    best_sim, best_id = max(read)
+            # L72 (2026-12-05) : un doublon textuel n'est déclaré que si l'autre
+            # doc a été LU (score_final). Sinon A est « doublon de B » et B
+            # « doublon de A », et aucun des deux n'est jamais lu : 42 paires
+            # trouvées dans ce cas après le nettoyage du 16/09. Si l'autre n'est
+            # pas lu, celui-ci devient le canonique ; le lien reste visible via
+            # `related_unread` et le registre by_hash/by_tokens.
+            if catalog_path is not None and _is_unread(best_id, catalog_path):
+                related_unread = best_id
+            else:
+                duplicate_of = best_id
+                duplicate_kind = "text"
+                duplicate_similarity = round(best_sim, 3)
 
     if is_new_bin:
         bucket_bin.append(doc_id)
@@ -181,7 +207,18 @@ def register_pdf(pdf_path: Path, doc_id: str,
         "duplicate_similarity": duplicate_similarity,
         "hash":                 sha,
         "n_tokens":             len(tokens) if tokens else 0,
+        "related_unread":       related_unread,  # jumeau textuel non lu (L72)
     }
+
+
+def _is_unread(doc_id: str, catalog_path: Path) -> bool:
+    """True si la fiche n'a pas de score post-lecture (jamais lue ou mise de côté)."""
+    try:
+        docs = json.loads(catalog_path.read_text(encoding="utf-8")).get("docs", {})
+    except Exception:
+        return False
+    f = docs.get(doc_id)
+    return f is not None and f.get("score_final") in (None, "")
 
 
 def find_clusters(synopsis_path: Path) -> list[list[str]]:
