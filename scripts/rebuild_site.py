@@ -38,4 +38,7 @@ for name, fn in steps:
 import audit_site  # noqa: E402
 rc = audit_site.main()
 print(f"audit_site exit={rc}")
-sys.exit(1 if failed or rc else 0)
+import audit_liens  # noqa: E402  — 06/12 : liens internes et fichiers de données (L78)
+rc2 = audit_liens.main()
+print(f"audit_liens exit={rc2}")
+sys.exit(1 if failed or rc or rc2 else 0)
