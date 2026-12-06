@@ -88,6 +88,12 @@ jobs:
 
       - name: Installation de Chromium pour Playwright
         run: python -m playwright install --with-deps chromium
+      - name: Données (biblio-catalogue, clé de déploiement) — scission du 2026-12-06
+        env: { K: "${{ secrets.BIBLIO_CATALOGUE_DEPLOY_KEY }}" }
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$K" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -H github.com >> ~/.ssh/known_hosts 2>/dev/null
+          DATA_URL=git@github.com:CedricMabilotte/biblio-catalogue.git bash scripts/data_checkout.sh
 
       - name: Installation de Claude Code CLI
         run: npm install -g @anthropic-ai/claude-code
@@ -196,27 +202,17 @@ jobs:
             rclone copy discovery/ gdrive:Veille_documentaire/discovery/ --stats-one-line --stats 30s || true
           fi
 
-      - name: Commit reports + catalog + interface + bulles + discoveries
+      - name: Commit des données dans biblio-catalogue, puis publication
         if: ${{ env.DRY_RUN != 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git config --global user.name  "Library Bot"
-          git config --global user.email "bot@library.local"
-          git add reports/ synopsis/ interface/ bulles/ site/ discovery/ feedback.json exports/ 2>/dev/null || true
-          BEFORE=$(git rev-parse HEAD)
-          git diff --staged --quiet || git commit -m "veille: $(date '+%Y-%m-%d %H:%M') — rapports + catalog + interface + bulles + discoveries"
-          git push
-          # 2026-09-15 : un push fait avec le GITHUB_TOKEN ne declenche PAS les
-          # autres workflows (regle GitHub anti-boucle). Le trigger on:push de
-          # publish-only.yml ne partait donc jamais apres un run de veille : les
-          # commits bot des 06-09/08 n'ont jamais ete publies. workflow_dispatch,
-          # lui, est autorise avec GITHUB_TOKEN -> declenchement explicite.
-          if ! git diff --quiet "$BEFORE" HEAD -- site/; then
-            gh workflow run publish-only.yml --ref main
-            echo "→ publish-only.yml declenche (site/ modifie)"
-          fi
-          # La publication vers biblio-actitude-org n'est plus faite ici : ce push,
-          # s'il touche site/, déclenche automatiquement publish-only.yml (trigger
-          # on: push, paths: site/**). Une seule logique de publication, à un seul
-          # endroit, plutôt que dupliquée dans les deux workflows.
+          # Scission du 2026-12-06 (L76) : les données vont dans biblio-catalogue ;
+          # site/, interface/index.html et les index régénérables ne sont plus versionnés.
+          git -C data config user.name  "Library Bot"
+          git -C data config user.email "bot@library.local"
+          bash scripts/data_commit.sh "veille: $(date '+%Y-%m-%d %H:%M') — rapports + catalog + bulles + discoveries"
+          # Un push fait avec GITHUB_TOKEN ne déclenche pas les autres workflows
+          # (règle GitHub anti-boucle, 2026-09-15) : déclenchement explicite.
+          gh workflow run publish-only.yml --ref main
+          echo "→ publish-only.yml déclenché"

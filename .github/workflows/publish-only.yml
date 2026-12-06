@@ -1,39 +1,42 @@
 name: Publish → biblio-actitude-org
+# Depuis la scission du 2026-12-06 : site/ n'est plus versionné (ni ici ni ailleurs,
+# L76). Ce workflow reconstruit le site depuis le code (ce dépôt) et les données
+# (biblio-catalogue), puis le publie. Déclenché par un changement du code ou des
+# fichiers statiques de site/, et par les autres workflows via workflow_dispatch.
 on:
   push:
     branches: [main]
-    paths:
-      - 'site/**'
+    paths: ['site/**', 'scripts/**', 'config/**']
   workflow_dispatch:
-
 concurrency:
   group: publish-biblio-actitude-org
   cancel-in-progress: true
-
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
-
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     permissions:
       contents: read
     steps:
-      - name: Checkout veille-documentaire
-        uses: actions/checkout@v5
-        with:
-          lfs: false
-
-      - name: Cache-bust automatique du service worker (CACHE_VERSION = SHA du commit publié)
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.11" }
+      - name: Dépendances
+        run: pip install requests beautifulsoup4 pyyaml playwright pymupdf pillow
+      - name: Données (biblio-catalogue, clé de déploiement)
+        env: { K: "${{ secrets.BIBLIO_CATALOGUE_DEPLOY_KEY }}" }
         run: |
-          # L36 (lecons-biblio.md) : un CACHE_VERSION oublié = tous les visiteurs
-          # restent bloqués sur l'ancien CSS/JS en cache, indéfiniment. Plutôt que
-          # de compter sur un bump manuel à chaque session touchant site/assets/,
-          # on dérive la version du SHA du commit qu'on publie : chaque publication
-          # invalide donc automatiquement le cache précédent, sans y penser.
+          mkdir -p ~/.ssh && printf '%s\n' "$K" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -H github.com >> ~/.ssh/known_hosts 2>/dev/null
+          DATA_URL=git@github.com:CedricMabilotte/biblio-catalogue.git bash scripts/data_checkout.sh
+      - name: Reconstruction du site
+        run: python scripts/rebuild_site.py
+      - name: Cache-bust du service worker (CACHE_VERSION = SHA publié)
+        run: |
           sed -i "s/const CACHE_VERSION = '[^']*';/const CACHE_VERSION = 'biblio-${GITHUB_SHA::8}';/" site/sw.js
           grep CACHE_VERSION site/sw.js
-
       - name: Publier site/ vers biblio-actitude-org
         env:
           PUBLISH_TOKEN: ${{ secrets.BIBLIO_PUBLISH_TOKEN }}
@@ -44,8 +47,8 @@ jobs:
           git config user.name  "Library Bot"
           git config user.email "bot@library.local"
           git add -A
-          git diff --staged --stat
+          git diff --staged --stat | tail -1
           git diff --staged --quiet && echo "Rien à publier." && exit 0
-          git commit -m "publish: $(date '+%Y-%m-%d %H:%M') — sync depuis veille-documentaire@${GITHUB_SHA::7}"
+          git commit -q -m "publish: $(date '+%Y-%m-%d %H:%M') — code veille-documentaire@${GITHUB_SHA::7}, données biblio-catalogue@$(git -C $GITHUB_WORKSPACE/data rev-parse --short HEAD)"
           git push origin main -q
           echo "→ Publié : biblio-actitude-org"

@@ -35,3 +35,21 @@ propositions/
 
 # verrou de discovery_ingest.py (un seul process)
 discovery/.ingest.lock
+# ── Scission code / données du 2026-12-06 (L76, décision Ced 2026-12-05) ──
+# Les données vivent dans CedricMabilotte/biblio-catalogue, cloné dans data/ ;
+# synopsis, bulles, discovery, reports, feedback.json, interface/covers sont des
+# liens symboliques suivis par git vers data/. Rien de régénérable n'est versionné.
+data/
+.cache/
+interface/index.html
+exports/
+site/fiches/
+site/assets/cards/
+site/assets/covers/
+site/data/
+site/exports/
+site/feeds/
+site/feed.xml
+site/sitemap.xml
+site/robots.txt
+site/concepts/

@@ -53,10 +53,14 @@ def reference_bytes(rel: str) -> tuple[bytes | None, str]:
     817 réellement publiées). La référence est `origin/main`, avec repli sur le
     disque quand git n'est pas disponible.
     """
-    r = subprocess.run(["git", "-C", str(SITE_PATH.parent), "show",
-                        f"origin/main:site/{rel}"], capture_output=True)
-    if r.returncode == 0 and r.stdout:
-        return r.stdout, "origin/main"
+    # Scission du 2026-12-06 (L76) : la référence est le dépôt publié
+    # biblio-actitude-org (clone sans blobs dans .cache/site-live/).
+    import site_ref
+    gd = site_ref.git_dir()
+    if gd is not None:
+        r = subprocess.run(["git", "-C", str(gd), "show", site_ref.path(rel)], capture_output=True)
+        if r.returncode == 0 and r.stdout:
+            return r.stdout, "biblio-actitude-org"
     local_path = SITE_PATH / rel
     if local_path.exists():
         return local_path.read_bytes(), "arbre local"

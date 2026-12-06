@@ -41,6 +41,7 @@ import editorial  # noqa: E402  — _doc_title, logique canonique de titre
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
+import site_ref  # scission du 2026-12-06 : référence = biblio-actitude-org
 CATALOG = ROOT / "synopsis" / "catalog.json"
 
 
@@ -68,26 +69,28 @@ class SiteRef:
         if mode == "git" and not self._git_ok():
             mode = "worktree"
         self.mode = mode
-        self.label = "arbre de travail" if mode == "worktree" else "origin/main"
+        self.label = "arbre de travail" if mode == "worktree" else "biblio-actitude-org"
 
     @staticmethod
     def _git_ok() -> bool:
-        r = subprocess.run(["git", "-C", str(ROOT), "cat-file", "-e",
-                            "origin/main:site/sitemap.xml"], capture_output=True)
+        gd = site_ref.git_dir()
+        if gd is None:
+            return False
+        r = subprocess.run(["git", "-C", str(gd), "cat-file", "-e", site_ref.path("sitemap.xml")], capture_output=True)
         return r.returncode == 0
 
     def _git(self, *args) -> subprocess.CompletedProcess:
-        return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True)
+        return subprocess.run(["git", "-C", str(site_ref.git_dir()), *args], capture_output=True)
 
     def exists(self, rel: str) -> bool:
         if self.mode == "worktree":
             return (SITE / rel).exists()
-        return self._git("cat-file", "-e", f"origin/main:site/{rel}").returncode == 0
+        return self._git("cat-file", "-e", site_ref.path(rel)).returncode == 0
 
     def read_text(self, rel: str) -> str:
         if self.mode == "worktree":
             return (SITE / rel).read_text(encoding="utf-8")
-        r = self._git("show", f"origin/main:site/{rel}")
+        r = self._git("show", site_ref.path(rel))
         return r.stdout.decode("utf-8", "replace")
 
     def listdir(self, sub: str, suffix: str) -> list[str]:
@@ -97,7 +100,7 @@ class SiteRef:
             if not d.is_dir():
                 return []
             return [f.name for f in d.glob(f"*{suffix}")]
-        r = self._git("ls-tree", "--name-only", f"origin/main:site/{sub}")
+        r = self._git("ls-tree", "--name-only", site_ref.path(sub))
         if r.returncode != 0:
             return []
         return [n for n in r.stdout.decode().split("\n")
@@ -112,8 +115,8 @@ class SiteRef:
                 if f.exists():
                     out[rel] = f.read_text(encoding="utf-8")
             return out
-        req = "".join(f"origin/main:site/{rel}\n" for rel in rels)
-        r = subprocess.run(["git", "-C", str(ROOT), "cat-file", "--batch"],
+        req = "".join(site_ref.path(rel) + "\n" for rel in rels)
+        r = subprocess.run(["git", "-C", str(site_ref.git_dir()), "cat-file", "--batch"],
                            input=req.encode(), capture_output=True)
         out, buf, i = {}, r.stdout, 0
         for rel in rels:

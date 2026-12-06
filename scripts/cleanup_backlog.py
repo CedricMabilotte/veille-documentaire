@@ -79,8 +79,11 @@ def reset_wait_seconds(message: str) -> float:
     return min((target - now).total_seconds() + 300, 6 * 3600)
 
 
+DATA = ROOT / "data"   # scission du 2026-12-06 (L76) : les données vivent dans biblio-catalogue, cloné dans data/
+
+
 def git(*args: str) -> subprocess.CompletedProcess:
-    return subprocess.run(["git", *args], capture_output=True, text=True)
+    return subprocess.run(["git", "-C", str(DATA), *args], capture_output=True, text=True)
 
 
 LOCAL_PATHS = ["synopsis/catalog.json", "synopsis/duplicates.json",
@@ -96,11 +99,16 @@ def _ignored(files: list[Path]) -> list[str]:
     """Chemins de `files` qu'un `.gitignore` exclut du versionnement."""
     if not files:
         return []
-    rels = [f.relative_to(ROOT).as_posix() for f in files]
-    r = subprocess.run(["git", "-C", str(ROOT), "check-ignore", "--stdin"],
+    rels = [_rel(f) for f in files]
+    r = subprocess.run(["git", "-C", str(DATA), "check-ignore", "--stdin"],
                        input="\n".join(rels) + "\n",
                        capture_output=True, text=True)
     return [l for l in r.stdout.split("\n") if l.strip()]
+
+
+def _rel(f: Path) -> str:
+    """Chemin relatif au dépôt de données (les liens synopsis/, bulles/… pointent dans data/)."""
+    return f.resolve().relative_to(DATA.resolve()).as_posix()
 
 
 def _push_files(files: list[Path], message: str) -> bool:
@@ -108,9 +116,9 @@ def _push_files(files: list[Path], message: str) -> bool:
     for attempt in range(3):
         git("fetch", "-q", "origin", "main")
         base = git("rev-parse", "origin/main").stdout.strip()
-        env = dict(os.environ, GIT_INDEX_FILE=str(ROOT / ".git" / "index-cleanup"))
+        env = dict(os.environ, GIT_INDEX_FILE=str(DATA / ".git" / "index-cleanup"))
         subprocess.run(["git", "read-tree", base], capture_output=True, env=env)
-        lines = [f"100644 {git('hash-object', '-w', str(f)).stdout.strip()}\t{f.relative_to(ROOT).as_posix()}"
+        lines = [f"100644 {git('hash-object', '-w', str(f)).stdout.strip()}\t{_rel(f)}"
                  for f in files]
         subprocess.run(["git", "update-index", "--index-info"], input="\n".join(lines) + "\n",
                        capture_output=True, text=True, env=env)
@@ -118,9 +126,9 @@ def _push_files(files: list[Path], message: str) -> bool:
                               text=True, env=env).stdout.strip()
         if tree == git("rev-parse", f"{base}^{{tree}}").stdout.strip():
             return True
-        msg = (message + "\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>\n"
-               "Claude-Session: https://claude.ai/code/session_01BFvYB33vk7pWQSf27Lju7J")
-        c = git("commit-tree", tree, "-p", base, "-m", msg).stdout.strip()
+        # Règle 16 (2026-12-04) : aucun trailer d'attribution venu de l'outil ;
+        # la plomberie contourne garde-commit.sh, donc le message est nu.
+        c = git("commit-tree", tree, "-p", base, "-m", message).stdout.strip()
         p = git("push", "origin", f"{c}:refs/heads/main")
         if p.returncode == 0:
             git("update-ref", "refs/heads/main", c)
@@ -161,7 +169,7 @@ def commit_push(message: str, paths: list[str] | None = None) -> bool:
     base = git("rev-parse", "origin/main").stdout.strip()
     files = []
     for pth in paths:
-        pp = ROOT / pth
+        pp = (ROOT / pth).resolve()
         files += [pp] if pp.is_file() else sorted(f for f in pp.rglob("*") if f.is_file())
     # Garde-fou (L65, 18/09) : cette fonction compare fichier à fichier avec
     # origin/main et ne lit donc PAS .gitignore — un fichier ignoré, absent du
@@ -176,7 +184,7 @@ def commit_push(message: str, paths: list[str] | None = None) -> bool:
         return False
     changed = []
     for f in files:
-        rel = f.relative_to(ROOT).as_posix()
+        rel = _rel(f)
         remote = git("rev-parse", f"{base}:{rel}").stdout.strip()
         local = git("hash-object", str(f)).stdout.strip()
         if remote != local:

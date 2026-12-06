@@ -17,6 +17,7 @@ if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
   exit 1
 fi
 git pull -q --ff-only origin main
+bash scripts/data_checkout.sh
 
 # Pré-vol : le scoring post-lecture passe par la CLI Claude locale. Si elle
 # n'est pas authentifiée, les PDF seraient téléchargés sans être lus, et
@@ -40,15 +41,8 @@ if command -v rclone >/dev/null && rclone listremotes 2>/dev/null | grep -q '^gd
   rclone copy docs/ gdrive:Veille_documentaire/ --stats-one-line --stats 30s || true
 fi
 
-git add reports/ synopsis/ interface/ bulles/ site/ discovery/ exports/ 2>/dev/null || true
-if git diff --staged --quiet; then
-  echo "→ Rien de nouveau à publier."
-  exit 0
-fi
-BEFORE=$(git rev-parse HEAD)
-git commit -q -m "veille (relais local): $(date '+%Y-%m-%d %H:%M') — sources local_only"
-git push -q origin main
-if ! git diff --quiet "$BEFORE" HEAD -- site/; then
-  gh workflow run publish-only.yml --ref main && echo "→ publish-only.yml déclenché"
-fi
+# Scission du 2026-12-06 (L76) : les données vont dans biblio-catalogue (data/) ;
+# le site est reconstruit et publié par la CI, rien n'est committé ici pour le code.
+bash scripts/data_commit.sh "veille (relais local): $(date '+%Y-%m-%d %H:%M') — sources local_only"
+gh workflow run publish-only.yml --ref main && echo "→ publish-only.yml déclenché"
 echo "✓ Relais local terminé."
