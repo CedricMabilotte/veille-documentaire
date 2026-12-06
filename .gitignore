@@ -43,7 +43,8 @@ data/
 .cache/
 interface/index.html
 exports/
-site/fiches/
+site/fiches/*.html
+!site/fiches/index.html
 site/assets/cards/
 site/assets/covers/
 site/data/
@@ -52,4 +53,3 @@ site/feeds/
 site/feed.xml
 site/sitemap.xml
 site/robots.txt
-site/concepts/
