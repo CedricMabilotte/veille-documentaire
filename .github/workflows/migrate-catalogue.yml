@@ -1,0 +1,28 @@
+name: Migration des données → biblio-catalogue (une fois)
+on: { workflow_dispatch: {} }
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Copier les données versionnées dans biblio-catalogue
+        env: { K: "${{ secrets.BIBLIO_CATALOGUE_DEPLOY_KEY }}" }
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$K" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -H github.com >> ~/.ssh/known_hosts 2>/dev/null
+          git clone -q git@github.com:CedricMabilotte/biblio-catalogue.git /tmp/c
+          mkdir -p /tmp/c/synopsis /tmp/c/interface
+          cp synopsis/catalog.json synopsis/duplicates.json synopsis/catalog_archive.json /tmp/c/synopsis/
+          cp -r bulles discovery reports /tmp/c/
+          cp -r interface/covers /tmp/c/interface/
+          cp feedback.json /tmp/c/
+          cat > /tmp/c/README.md <<'MD'
+          # biblio-catalogue — données de biblio.actitude.org
+          Catalogue (`synopsis/catalog.json`), registre de dédoublonnage (`synopsis/duplicates.json`), archive (`synopsis/catalog_archive.json`), bulles de publication (`bulles/`), couvertures (`interface/covers/`), découvertes (`discovery/`), rapports de run (`reports/`), retours (`feedback.json`).
+          Produit par le pipeline [veille-documentaire](https://github.com/CedricMabilotte/veille-documentaire) ; publié sur [biblio.actitude.org](https://biblio.actitude.org). Importé le 2026-12-06 depuis veille-documentaire (historique antérieur : tag `archive/avant-scission-2026-12-05` de ce dépôt).
+          Licence des données : ODbL 1.0 (décision 2026-11-07). Les PDF eux-mêmes ne sont pas ici.
+          MD
+          printf 'Open Database License (ODbL) v1.0 — https://opendatacommons.org/licenses/odbl/1-0/\n' > /tmp/c/LICENSE
+          cd /tmp/c && git config user.name "Library Bot" && git config user.email "bot@library.local"
+          git checkout -q -B main && git add -A && git commit -q -m "import depuis veille-documentaire@${GITHUB_SHA::7} (scission code/données, décision Ced 2026-12-05)" && git push -q -f origin main && git push -q origin --delete test-token 2>/dev/null || true
+          du -sh /tmp/c/.git && git -C /tmp/c log --oneline | head -3
