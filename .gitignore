@@ -43,8 +43,7 @@ data/
 .cache/
 interface/index.html
 exports/
-site/fiches/*.html
-!site/fiches/index.html
+site/fiches/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f].html
 site/assets/cards/
 site/assets/covers/
 site/data/

@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="max-age=3600">
+<title>Fiche — BIBLIO</title>
+<meta name="description" content="Fiche documentaire BIBLIO — analyse, citations, contexte.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="BIBLIO — Nouvelles fiches" href="../feed.xml">
+<meta property="og:title" content="Fiche — BIBLIO">
+<meta property="og:description" content="Fiche documentaire BIBLIO — analyse, citations, contexte.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://biblio.actitude.org/fiches/fiche.html">
+<meta property="og:image" content="https://biblio.actitude.org/assets/img/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/components.css">
+<link rel="manifest" href="../manifest.json">
+</head>
+<body>
+
+<!-- Filtre d'encre irrégulière pour les tampons "biblio-stampbox" (C6, anarcho-champêtre) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="biblio-inkrough" x="-30%" y="-30%" width="160%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.35" numOctaves="2" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.35 0 0 0 0.65" result="a"/>
+    <feComposite in="SourceGraphic" in2="a" operator="in"/>
+  </filter>
+</svg>
+
+
+<header class="site-header" role="banner">
+  <div class="container">
+    <a href="../index.html" class="brand" aria-label="BIBLIO — accueil">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="5" y="8" width="4" height="18"/><path fill-rule="evenodd" d="M11 4h4v22h-4z M12 8h2v3h-2z"/><rect x="17" y="10" width="4" height="16"/><rect x="3" y="26" width="26" height="2"/></g><rect x="25" y="10" width="4" height="16" transform="rotate(-14 25 26)" style="fill:var(--brand-accent,#7a6321)"/></svg>
+      <span class="brand-name">BIBLIO</span>
+      <span class="brand-sub">Bibliothèque documentaire ouverte</span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+      <a href="../fiches/index.html">Catalogue</a>
+      <a href="../dossiers.html">Dossiers</a>
+      <a href="../concepts/index.html">Concepts</a>
+      <a href="../chronologie.html">Chronologie</a>
+      <div class="nav-dropdown" id="nav-apropos">
+        <button class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true" aria-controls="nav-apropos-menu">
+          À propos<svg viewBox="0 0 10 6" width="10" height="6" aria-hidden="true" class="nav-dropdown-caret"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <ul class="nav-dropdown-menu" id="nav-apropos-menu" role="menu">
+          <li><a href="../auteurs.html" role="menuitem">Auteurs</a></li>
+          <li><a href="../etat-corpus.html" role="menuitem">Corpus</a></li>
+          <li><a href="../apropos.html" role="menuitem">Méthodologie</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="header-tools">
+      <div class="search-box">
+        <input type="search" id="header-search" placeholder="Rechercher…" aria-label="Rechercher dans la bibliothèque">
+        <span class="kbd" aria-hidden="true">/</span>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Basculer le thème"></button>
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav aria-label="fil d'Ariane">
+      <ol class="breadcrumbs">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="index.html">Catalogue</a></li>
+        <li id="bc-current">Fiche</li>
+      </ol>
+    </nav>
+
+    <article class="fiche" id="fiche-root">
+      <!-- A5 : fallback lisible si JS échoue — pas de meta-refresh.
+           Remplacé par le rendu dynamique dès que le catalogue est chargé. -->
+      <noscript>
+        <div style="grid-column:1/-1;padding:40px 0;">
+          <p style="font-family:var(--font-serif);font-size:1.1875rem;">
+            Cette fiche s’affiche avec l’aide de JavaScript, désactivé sur votre navigateur.
+          </p>
+          <p>Vous pouvez parcourir l’ensemble des fiches depuis
+            <a href="index.html">le catalogue</a>, ou retourner à
+            <a href="../index.html">l’accueil de la bibliothèque</a>.</p>
+        </div>
+      </noscript>
+      <p id="fiche-loading" style="grid-column:1/-1;color:var(--text-faint);text-align:center;padding:60px 0;font-style:italic;">
+        Chargement de la fiche…
+      </p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div>
+      <h4>BIBLIO</h4>
+      <p>Bibliothèque documentaire ouverte sur les communs, la propriété d'usage et les paysanneries.</p>
+      <p style="font-size:0.9062rem;">Un projet de <a href="https://actitude.org" rel="noopener">actitude.org</a>.</p>
+      <div class="newsletter-foot">
+        <p><strong>La lettre de la veille</strong> — un digest régulier, sans tracker.</p>
+        <form class="newsletter-form" aria-label="Inscription à la newsletter">
+          <input type="email" name="email" placeholder="votre@email.fr" aria-label="Votre adresse e-mail" required>
+          <button type="submit" class="btn btn-sm">S'inscrire</button>
+        </form>
+      </div>
+    </div>
+    <div>
+      <h4>Naviguer</h4>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="index.html">Catalogue</a></li>
+        <li><a href="../dossiers.html">Dossiers</a></li>
+<li><a href="../une.html">Document de la semaine</a></li>
+        <li><a href="../auteurs.html">Auteurs</a></li>
+        <li><a href="../chronologie.html">Chronologie</a></li>
+        <li><a href="../concepts/index.html">Concepts</a></li>
+        <li><a href="../etat-corpus.html">Corpus</a></li>
+        <li><a href="../apropos.html">Méthodologie</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Suivre &amp; réutiliser</h4>
+      <ul>
+        <li><a href="../feed.xml">Flux RSS — nouvelles fiches</a></li>
+        <li><a href="../feeds/scoops.xml">Flux RSS — scoops (score ≥ 9)</a></li>
+<li>Fiches sous <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" rel="noopener">CC-BY-NC-SA 4.0</a></li>
+        <li><a href="mailto:contact@actitude.org">Contact &amp; déréférencement</a></li>
+      </ul>
+    </div>
+    <div class="colophon">
+      <span>© 2026 BIBLIO · <code>biblio.actitude.org</code></span>
+      <span>Sans publicité ni traceur.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/router.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/home.js"></script>
+<script>
+window.pageInit = function (basePath) {
+  const id = BiblioRouter.getParam('id');
+  if (!id) {
+    showError({
+      title: 'Cette fiche est introuvable',
+      message: 'Le lien semble incomplet. Parcourez le catalogue pour retrouver le document.',
+    });
+    return;
+  }
+
+  loadCatalog(basePath).then(({ docs, _error }) => {
+    if (_error) {
+      // A5 : message orienté visiteur + possibilité de réessayer
+      showError({
+        title: 'La fiche n’a pas pu se charger',
+        message: 'La bibliothèque est momentanément indisponible. Vérifiez votre connexion, puis réessayez.',
+        onRetry: () => { resetCatalogCache(); window.pageInit(basePath); },
+      });
+      return;
+    }
+    const doc = docs.find(d => d.id === id);
+    if (!doc) {
+      showError({
+        title: 'Cette fiche est introuvable',
+        message: 'Aucun document ne correspond à cette adresse. Il a peut-être été retiré du corpus.',
+      });
+      return;
+    }
+    // window-level pour permettre le rendu des « autres versions » (B12)
+    window._allDocs = docs;
+    // Si bulle disponible : la charger d'abord
+    const bullePromise = doc.bulle ? loadBulle(doc.id, basePath) : Promise.resolve(null);
+    bullePromise.then(bulle => {
+      doc.bulle_data = bulle;
+      renderFiche(doc, basePath);
+      updateMetaTags(doc, basePath);
+    });
+  });
+};
+
+function showError(opts) {
+  visitorError('#fiche-root', {
+    title: opts.title,
+    message: opts.message,
+    onRetry: opts.onRetry,
+  });
+  // Ajoute un retour catalogue sous le message d'erreur
+  const root = document.getElementById('fiche-root');
+  const box = root.querySelector('.biblio-error');
+  if (box) {
+    const p = document.createElement('p');
+    p.innerHTML = '<a href="index.html" class="btn btn-sm">Retour au catalogue</a>';
+    box.appendChild(p);
+  }
+}
+
+function updateMetaTags(doc, basePath) {
+  const title = docTitle(doc);
+  const teaser = (docTeaser(doc) || docSummary(doc) || '').slice(0, 200);
+  const author = inferAuthor(doc);
+  const year = docYear(doc);
+  const keywords = ((doc.bulle_data && doc.bulle_data.categorisation)
+                    || (doc.enrichment && doc.enrichment.matched_keywords) || []);
+  // Titre + breadcrumb
+  document.title = `${title} — BIBLIO`;
+  document.getElementById('bc-current').textContent = title.length > 60 ? title.slice(0, 60) + '…' : title;
+  // Description
+  const desc = document.querySelector('meta[name="description"]');
+  if (desc) desc.setAttribute('content', teaser);
+  // Open Graph dynamiques (titre, description, url, image)
+  const canonicalUrl = `https://biblio.actitude.org/fiches/${encodeURIComponent(doc.id)}.html`;
+  // Canonical link vers l'URL statique (pour SEO / bots)
+  let canonEl = document.querySelector('link[rel="canonical"]');
+  if (!canonEl) { canonEl = document.createElement('link'); canonEl.rel = 'canonical'; document.head.appendChild(canonEl); }
+  canonEl.href = canonicalUrl;
+  setMeta('og:title', title + ' — BIBLIO');
+  setMeta('og:description', teaser);
+  setMeta('og:type', 'article');
+  setMeta('og:url', canonicalUrl);
+  // og:image : carte sociale (assets/cards/), couverture (assets/covers/), sinon défaut
+  const ogImg = `https://biblio.actitude.org/assets/cards/${doc.id}.jpg`;
+  setMeta('og:image', ogImg);
+  // Hints de dimension (accélèrent le cache Facebook, évitent un rendu dégradé) —
+  // la carte sociale générée par scripts/social_cards.py est toujours en 1200x630.
+  setMeta('og:image:width', '1200');
+  setMeta('og:image:height', '630');
+  // Schema.org JSON-LD (ScholarlyArticle ou Book selon format/page_count)
+  injectJsonLd(doc, { title, teaser, author, year, keywords, canonicalUrl, ogImg });
+}
+
+/* Pose ou met à jour un meta[property=...] dans le <head>. */
+function setMeta(prop, content) {
+  let m = document.querySelector(`meta[property="${prop}"]`);
+  if (!m) {
+    m = document.createElement('meta');
+    m.setAttribute('property', prop);
+    document.head.appendChild(m);
+  }
+  m.setAttribute('content', content);
+}
+
+/* Injecte un bloc <script type="application/ld+json"> avec ScholarlyArticle ou Book. */
+function injectJsonLd(doc, ctx) {
+  // On supprime un précédent bloc (s'il existait via re-render)
+  const old = document.getElementById('ld-json-fiche');
+  if (old) old.remove();
+  // Choix du type : un livre (Book) si page_count > 60, sinon ScholarlyArticle
+  const pageCount = doc.meta && doc.meta.page_count;
+  const isBook = pageCount && pageCount >= 60;
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": isBook ? "Book" : "ScholarlyArticle",
+    "headline": ctx.title,
+    "name": ctx.title,
+    "url": ctx.canonicalUrl,
+    "inLanguage": (doc.meta && doc.meta.lang) || 'fr',
+    "abstract": ctx.teaser,
+    "keywords": (ctx.keywords || []).slice(0, 15),
+    "image": ctx.ogImg,
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "BIBLIO — Bibliothèque documentaire ouverte",
+      "url": "https://biblio.actitude.org/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "actitude.org",
+      "url": "https://actitude.org"
+    }
+  };
+  if (ctx.author) {
+    schema.author = { "@type": "Person", "name": ctx.author };
+  }
+  if (ctx.year) {
+    schema.datePublished = String(ctx.year);
+  }
+  if (doc.source) {
+    schema.sourceOrganization = { "@type": "Organization", "name": doc.source };
+  }
+  if (doc.url) {
+    schema.mainEntityOfPage = doc.url;
+  }
+  const script = document.createElement('script');
+  script.type = 'application/ld+json';
+  script.id = 'ld-json-fiche';
+  script.textContent = JSON.stringify(schema, null, 2);
+  document.head.appendChild(script);
+}
+
+/* Slugifie un nom d'auteur pour cibler #slug sur auteurs.html. */
+function slugifyAuthor(name) {
+  return String(name || '')
+    .toLowerCase()
+    .normalize('NFD').replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+window.slugifyAuthor = slugifyAuthor;
+
+function renderFiche(doc, basePath) {
+  const root = document.getElementById('fiche-root');
+  const title = docTitle(doc);
+  const cover = coverPath(doc, basePath);
+  // Auteur : explicit puis inféré
+  const author = docAuthor(doc) || inferAuthor(doc);
+  const authorSlug = author ? slugifyAuthor(author) : '';
+  const score = docScore(doc);
+  const run = docLatestRun(doc);
+  const summary = docSummary(doc);
+  const bulle = doc.bulle_data || {};
+  const citations = (bulle.citations_phares)
+                 || (doc.enrichment && doc.enrichment.citations)
+                 || [];
+  const keywords = (bulle.categorisation)
+                || (doc.enrichment && doc.enrichment.matched_keywords)
+                || [];
+  const subtitle = bulle.teaser || '';
+  const hasBulle = !!doc.bulle_data;
+  const shareUrl = window.location.href;
+  // B4 : champ « en clair » — texte en langue simple
+  const enClair = bulle.en_clair || (doc.enrichment && doc.enrichment.en_clair) || '';
+  // C1 : type de document, B1 : orientation de la source
+  const dt = docType(doc);
+  const orient = docOrientation(doc);
+  // B11 : date de publication distincte de la date de veille
+  const pubYear = docYear(doc);
+  const pubDate = docDate(doc);
+  // Lien auteur : pointe vers auteurs.html#<slug>
+  const authorHTML = author
+    ? `<a href="../auteurs.html#${escape(authorSlug)}">${escape(author)}</a>`
+    : '';
+
+  // Liens du document — la source d'origine peut être rompue (link_status).
+  // Si elle est morte, on ne la présente plus comme action principale : on
+  // met en avant la copie d'archive si elle existe, et on prévient le lecteur.
+  const linkDead = doc.link_status === 'dead';
+
+  /* Lien agrégateur de secours selon les métadonnées disponibles.
+     Priorité : DOI → ISBN (WorldCat) → archive.org details → OpenLibrary. */
+  function aggregatorLink(doc) {
+    if (doc.doi) {
+      return { href: "https://doi.org/" + doc.doi, label: "Via DOI" };
+    }
+    if (doc.isbn) {
+      const isbn = String(doc.isbn).replace(/[^0-9X]/gi, "");
+      return { href: "https://worldcat.org/isbn/" + isbn, label: "WorldCat (ISBN)" };
+    }
+    if (doc.url && doc.url.includes("archive.org/details/")) {
+      return { href: doc.url, label: "Internet Archive" };
+    }
+    if (doc.hal_id) {
+      return { href: "https://hal.science/" + doc.hal_id, label: "HAL" };
+    }
+    const q = encodeURIComponent((doc.title || "").slice(0, 80));
+    return q ? { href: "https://openlibrary.org/search?q=" + q, label: "OpenLibrary" } : null;
+  }
+
+  const docLinksHTML = (() => {
+    const parts = [];
+    if (linkDead) {
+      if (doc.archive_url) {
+        parts.push(`<a href="${escape(doc.archive_url)}" class="btn btn-primary" target="_blank" rel="noopener" title="Copie pérenne sur Internet Archive">Lire la copie d’archive</a>`);
+      }
+      const agg = aggregatorLink(doc);
+      if (agg) {
+        parts.push(`<a href="${escape(agg.href)}" class="btn btn-sm" target="_blank" rel="noopener" title="Retrouver ce document via un site agrégateur">${escape(agg.label)}</a>`);
+      }
+      if (doc.url) {
+        parts.push(`<a href="${escape(doc.url)}" class="btn btn-sm" target="_blank" rel="noopener" title="Lien d’origine — actuellement indisponible">Source d’origine (lien rompu)</a>`);
+      }
+    } else {
+      if (doc.url) {
+        parts.push(`<a href="${escape(doc.url)}" class="btn btn-primary" target="_blank" rel="noopener">Lire la source</a>`);
+      }
+      if (doc.archive_url) {
+        parts.push(`<a href="${escape(doc.archive_url)}" class="btn btn-sm" target="_blank" rel="noopener" title="Copie pérenne sur Internet Archive">Copie d’archive</a>`);
+      }
+      if (doc.doi || doc.isbn) {
+        const agg2 = aggregatorLink(doc);
+        if (agg2) parts.push(`<a href="${escape(agg2.href)}" class="btn btn-sm" target="_blank" rel="noopener">${escape(agg2.label)}</a>`);
+      }
+    }
+    parts.push(`<a href="index.html" class="btn">Retour au catalogue</a>`);
+    return parts.join('\n        ');
+  })();
+  const deadNoticeHTML = linkDead
+    ? `<p class="fiche-link-warning" role="note" style="font-size:0.9688rem;color:var(--text-faint);margin-top:.5rem;">⚠ Le lien d’origine n’est plus disponible. ${doc.archive_url ? "Une copie d’archive est proposée ci-dessus." : "Aucune copie d’archive n’a pu être conservée."}</p>`
+    : '';
+
+  const ficheCoverInitial = escape(title.slice(0,1).toUpperCase());
+  const ficheCoverHTML = cover
+    ? `<img src="${escape(cover)}" alt="Couverture de ${escape(title)}" onerror="this.parentNode.classList.add('placeholder');this.parentNode.style.display='flex';this.parentNode.style.alignItems='center';this.parentNode.style.justifyContent='center';this.parentNode.style.fontFamily='var(--font-serif)';this.parentNode.style.fontSize='80px';this.parentNode.style.color='var(--text-faint)';this.parentNode.textContent=this.parentNode.dataset.initial||'';">`
+    : '';
+  root.innerHTML = `
+    <aside class="fiche-cover-wrap biblio-cover-mounted">
+      <div class="fiche-cover biblio-cover-fold${cover ? '' : ' placeholder'}" data-initial="${ficheCoverInitial}">${cover ? ficheCoverHTML : ficheCoverInitial}</div>
+      <div class="fiche-actions">
+        ${docLinksHTML}
+      </div>
+      ${deadNoticeHTML}
+      ${shareButtonsHTML(doc, title)}
+    </aside>
+
+    <section class="fiche-body fade-in">
+      ${hasBulle ? `<span class="fiche-bulle-ribbon">★ Sélection de la rédaction</span>` : ''}
+      <h1 class="fiche-title">${escape(title)}</h1>
+      ${doc.title_fr && doc.title_fr !== title ? `<p class="fiche-title-fr" style="color:var(--text-muted,#888);font-style:italic;margin-top:2px;font-size:0.95em">↳ ${escape(doc.title_fr)}</p>` : ''}
+      ${subtitle ? `<p class="fiche-subtitle">${escape(subtitle)}</p>` : ''}
+
+      ${enClair ? `
+        <div class="biblio-enclair">
+          <span class="biblio-enclair-label">En clair</span>
+          <p>${escape(enClair)}</p>
+        </div>
+      ` : ''}
+
+      <dl class="fiche-meta-grid">
+        <div class="biblio-meta-primary"><dt>Score</dt><dd>
+          <span class="score-pill ${scoreClass(score)}">${score}/10</span>
+          <span class="biblio-score-text">${escape(scoreLabel(score))}</span>
+        </dd></div>
+        ${author ? `<div class="biblio-meta-primary"><dt>Auteur</dt><dd>${authorHTML}</dd></div>` : ''}
+        <div class="biblio-meta-primary"><dt>${pubDate || pubYear ? 'Date de publication' : 'Date'}</dt><dd>${
+          pubDate ? escape(formatDate(pubDate) || pubDate)
+                  : (pubYear ? escape(String(pubYear)) : '—')
+        }</dd></div>
+        <div><dt>Source</dt><dd>${escape(doc.source || '—')}${
+          orient ? ` <span class="biblio-orientation-badge o-${escape(orient)}">${escape(orientationLabel(orient))}</span>` : ''
+        }</dd></div>
+        ${dt ? `<div><dt>Type</dt><dd>${escape(docTypeLabel(dt))}</dd></div>` : ''}
+        <div><dt>Format</dt><dd>${escape((doc.format || '').toUpperCase())}${doc.meta && doc.meta.page_count ? ' · ' + doc.meta.page_count + ' p.' : ''}</dd></div>
+        ${doc.lang ? `<div><dt>Langue</dt><dd>${escape(String(doc.lang).toUpperCase())}</dd></div>` : ''}
+      </dl>
+
+      ${(run && run.raison && !summary && !cleanRaison(run.raison).startsWith('_SKIP')) ? `
+        <section class="fiche-section">
+          <h2>Pourquoi cette fiche</h2>
+          <p class="prose" style="font-style:italic;color:var(--text-dim);">${escape(cleanRaison(run.raison))}</p>
+        </section>
+      ` : ''}
+
+      ${summary ? `
+        <section class="fiche-section">
+          <h2>${hasBulle ? 'Abstract éditorial' : 'Synopsis'}
+            <span class="biblio-auto-badge" title="Texte produit automatiquement à partir du document">résumé généré automatiquement</span>
+          </h2>
+          <div class="prose">${summary.split(/\n\n+/).map(p => `<p>${escape(p)}</p>`).join('')}</div>
+        </section>
+      ` : ''}
+
+      ${!summary ? `
+        <section class="fiche-section fiche-en-attente">
+          <p class="biblio-en-attente">⏳ <strong>Synopsis en cours d'enrichissement</strong> — cette fiche sera complétée prochainement. Le document original reste accessible ci-dessus.</p>
+        </section>
+      ` : ''}
+      ${citationsSectionHTML(citations, doc.id, !!(bulle.citations_phares && bulle.citations_phares.length))}
+
+      ${deeperSectionHTML(bulle)}
+
+      ${keywords.length ? `
+        <section class="fiche-section">
+          <h2>Mots-clés</h2>
+          <div class="keywords">${keywords.map(k =>
+            `<a class="kw kw-link" href="../fiches/index.html?q=${encodeURIComponent(k)}" title="Chercher « ${escape(k)} » dans le catalogue">${escape(k)}</a>`
+          ).join('')}</div>
+        </section>
+      ` : ''}
+
+      ${versionsSectionHTML(doc, basePath)}
+
+      ${fichesProchesSectionHTML(doc, basePath)}
+      ${citeSectionHTML(doc, { title, author, pubYear })}
+
+      ${doc.runs && doc.runs.length > 1 ? `
+        <section class="fiche-section">
+          <h2>Historique de la veille</h2>
+          <ul style="list-style:none;padding:0;margin:0;">
+            ${doc.runs.slice().reverse().map(r => {
+              const cr = r.raison ? cleanRaison(r.raison) : '';
+              return `
+              <li style="border-left:2px solid var(--border);padding:6px 0 6px 14px;margin-bottom:10px;">
+                <strong style="font-family:var(--font-serif);">${escape(formatDate(r.date))}</strong>
+                <span class="score-pill ${scoreClass(r.score)}" style="margin-left:8px;">${r.score}/10</span>
+                ${cr && !cr.startsWith('_SKIP') ? `<div style="color:var(--text-dim);font-size:0.9688rem;margin-top:4px;">${escape(cr)}</div>` : ''}
+              </li>`;
+            }).join('')}
+          </ul>
+        </section>
+      ` : ''}
+
+      <section class="fiche-section" style="border-top:1px solid var(--border);padding-top:24px;">
+        <p style="font-size:0.9062rem;color:var(--text-faint);">
+          Cette fiche est un point de départ. Le scoring est automatique : il peut errer.
+          Le texte original reste la référence. <a href="../apropos.html">Méthodologie complète →</a>
+        </p>
+        <!-- C1 : identifiant technique relégué en pied de fiche -->
+        <p class="biblio-techfoot">
+          Identifiant technique : <code>${escape(doc.id)}</code>
+          ${doc.link_status ? ` · Lien source : ${escape(linkStatusLabel(doc.link_status))}` : ''}
+          ${doc.link_checked ? ` (vérifié le ${escape(formatDate(doc.link_checked))})` : ''}
+          ${doc.doi ? ` · DOI : <code>${escape(doc.doi)}</code>` : ''}
+          ${doc.isbn ? ` · ISBN : <code>${escape(doc.isbn)}</code>` : ''}
+          ${doc.hal_id ? ` · HAL : <code>${escape(doc.hal_id)}</code>` : ''}
+        </p>
+      </section>
+    </section>
+  `;
+
+  // B3 : partage natif (Web Share API) si disponible
+  document.querySelectorAll('.biblio-cite-share').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const url = btn.dataset.url;
+      navigator.clipboard.writeText(url).then(() => toast('Lien copié !')).catch(() => {
+        const ta = document.createElement('textarea'); ta.value = url;
+        document.body.appendChild(ta); ta.select(); document.execCommand('copy');
+        document.body.removeChild(ta); toast('Lien copié !');
+      });
+    });
+  });
+  const nativeBtn = document.getElementById('btn-share-native');
+  if (nativeBtn) {
+    if (navigator.share) {
+      nativeBtn.addEventListener('click', () => {
+        navigator.share({ title: title, url: shareUrl }).catch(() => {});
+      });
+    } else {
+      // Repli : copie du lien
+      nativeBtn.textContent = 'Copier le lien';
+      nativeBtn.addEventListener('click', () => {
+        copyToClipboard(shareUrl).then(() => toast('Lien copié dans le presse-papier'));
+      });
+    }
+  }
+  // B1 : bouton copier la citation
+  const citeBtn = document.getElementById('btn-copy-cite');
+  if (citeBtn) {
+    citeBtn.addEventListener('click', () => {
+      const txt = citeBtn.getAttribute('data-cite') || '';
+      copyToClipboard(txt).then(() => toast('Référence copiée dans le presse-papier'));
+    });
+  }
+  // BibTeX : génère et télécharge un fichier .bib
+  const bibBtn = document.getElementById('btn-bibtex');
+  if (bibBtn) {
+    bibBtn.addEventListener('click', () => {
+      const bib = bibTexContent(doc, { title, author, pubYear });
+      const blob = new Blob([bib], { type: 'text/plain;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `biblio-${doc.id || 'doc'}.bib`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+      toast('Fichier .bib téléchargé');
+    });
+  }
+}
+
+/* Libellé lisible d'un statut de lien (C1 / S3). */
+/* Nettoie une raison de scoring avant de l'afficher au visiteur.
+   - Retourne '_SKIP' si la raison est du bruit pipeline (à masquer).
+   - Retire les descripteurs de format (filenames, extensions, puce ·, (PDF)).
+   - Simplifie les raisons trop techniques (Titre 'X' contient…).
+*/
+function cleanRaison(raison) {
+  if (!raison) return '';
+  const r = raison.trim();
+
+  // Raisons pipelines à masquer totalement
+  const SKIP = [
+    /^erreur\s+scoring$/i,
+    /^score\s+initial/i,
+    /^pdf_absent/i,
+    /^json_parse/i,
+    /^claude_call/i,
+    /^text_too_short/i,
+  ];
+  if (SKIP.some(p => p.test(r))) return '_SKIP';
+
+  // Simplifier "Titre 'X (cahier) (PDF)' contient 'Y'…"
+  // → extraire uniquement la partie pertinente après "contient" ou "cite"
+  let cleaned = r;
+
+  // Retirer les descripteurs de format dans les guillemets du titre cité
+  cleaned = cleaned.replace(
+    /(['«""])(.*?)(['»""])/g,
+    (_, open, inner, close) => {
+      const stripped = inner
+        .replace(/\s*\((?:PDF|cahier|page\s*par\s*page|pageparpage|fil|NB|A[3-6]|[0-9]+\s*p(?:ages?)?|à\s*(?:lire|imprimer)|booklet|livret)[^)]*\)\s*/gi, '')
+        .replace(/[-_]+(?:cahier|pageparpage|fil|A[3-6]|[0-9]+p|livret|NB)(?:[-_]|\.pdf|$)/gi, ' ')
+        .replace(/\.pdf$/i, '')
+        .replace(/[-_]+/g, ' ')
+        .trim();
+      return open + stripped + close;
+    }
+  );
+
+  // Retirer la puce · en tête
+  cleaned = cleaned.replace(/^·\s*/, '');
+
+  // Nettoyer les espaces multiples
+  cleaned = cleaned.replace(/\s{2,}/g, ' ').trim();
+
+  return cleaned || '_SKIP';
+}
+window.cleanRaison = cleanRaison;
+
+function linkStatusLabel(s) {
+  const map = { ok: 'actif', alive: 'actif', broken: 'cassé', dead: 'cassé',
+                redirect: 'redirigé', timeout: 'injoignable', unknown: 'non vérifié' };
+  return map[String(s).toLowerCase()] || String(s);
+}
+
+/* B3 : boutons de partage — Web Share + Mastodon / Bluesky / LinkedIn.
+   + téléchargement de la carte portrait (Instagram n'a pas d'intent de
+   partage web ni d'unfurl OG : upload natif uniquement — voir recherche de
+   formats sociaux, session anarcho-champêtre). */
+function shareButtonsHTML(doc, title) {
+  const url = window.location.href;
+  const text = (title || 'BIBLIO') + ' — via BIBLIO';
+  const u = encodeURIComponent(url);
+  const t = encodeURIComponent(text);
+  // Mastodon : on passe par le sélecteur d'instance de toot.io
+  const masto = `https://tootpick.org/#text=${t}%20${u}`;
+  const bsky = `https://bsky.app/intent/compose?text=${t}%20${u}`;
+  const linkedin = `https://www.linkedin.com/sharing/share-offsite/?url=${u}`;
+  const portraitImg = `https://biblio.actitude.org/assets/cards/${doc.id}-portrait.jpg`;
+  return `
+    <div class="biblio-share" aria-label="Partager cette fiche">
+      <button type="button" class="biblio-share-btn" id="btn-share-native">Partager</button>
+      <a class="biblio-share-btn" href="${escape(masto)}" target="_blank" rel="noopener">Mastodon</a>
+      <a class="biblio-share-btn" href="${escape(bsky)}" target="_blank" rel="noopener">Bluesky</a>
+      <a class="biblio-share-btn" href="${escape(linkedin)}" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="biblio-share-btn" href="${escape(portraitImg)}" download title="Instagram n'accepte pas les liens partagés : téléchargez l'image et publiez-la vous-même (post ou story).">Image (Instagram)</a>
+    </div>
+  `;
+}
+
+/* Section citations — n'affiche jamais une citation qui n'a pas été
+   confirmée verbatim dans le texte source (`verified === true`). Une
+   citation non confirmée (jamais retrouvée, ou PDF local indisponible/
+   invalide pour la re-vérifier) reste masquée tant qu'elle n'est pas
+   confirmée — décision de Ced, 6 juillet 2026 (session #22, suite) :
+   voir reports/2026-07-06_verification-citations-dates.md. Les données ne
+   sont pas supprimées (`enrichment.citations` garde toutes les entrées) :
+   seul l'affichage filtre. Lien "image" : seules les 3 premières
+   citations, ET seulement quand elles viennent de bulle.citations_phares,
+   ont une citation-card générée (scripts/social_cards.py ne rend une
+   image que pour cette source précise et se limite aux 3 premières — voir
+   generate_all). Le fallback enrichment.citations n'a pas d'image
+   correspondante ; ne pas proposer de lien dans ce cas, ce serait un lien
+   mort. */
+function citationsSectionHTML(citations, docId, hasCitationCards) {
+  // origIndex conservé AVANT filtrage : les citation-cards (social_cards.py)
+  // sont nommées d'après la position dans la liste d'origine (les 3
+  // premières de bulle.citations_phares) — un citation masquée ne doit pas
+  // décaler la numérotation des cardUrl des citations qui la suivent.
+  const confirmed = (citations || [])
+    .map((c, origIndex) => ({ c, origIndex }))
+    .filter(({ c }) => c && c.verified === true);
+  if (!confirmed.length) return '';
+  const baseUrl = window.location.href.split('#')[0];
+  return `
+    <section class="fiche-section" id="citations">
+      <h2>Citations</h2>
+      ${confirmed.map(({ c, origIndex }, i) => {
+        const cid = 'c' + (i + 1);
+        const citUrl = baseUrl + '#' + cid;
+        const displayQuote = c.quote_fr || c.quote || '';
+        const origQuote = c.quote_fr && c.quote ? c.quote : '';
+        const cardUrl = (hasCitationCards && origIndex < 3)
+          ? `https://biblio.actitude.org/assets/cards/${docId}-cite-${origIndex + 1}.jpg`
+          : null;
+        return `
+          <blockquote class="citation-block" id="${cid}">
+            ${escape(displayQuote)}
+            ${origQuote ? `<span class="quote-orig" style="display:block;font-size:0.85em;color:var(--text-muted,#888);margin-top:4px;font-style:italic">↳ ${escape(origQuote)}</span>` : ''}
+            <div class="citation-foot">
+              <span class="quote-meta">${c.page ? `p. ${escape(c.page)}` : ''}${c.why_relevant ? ' — ' + escape(c.why_relevant) : ''}</span>
+              <button type="button" class="biblio-cite-share" data-url="${escape(citUrl)}" title="Copier le lien vers cette citation">
+                <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6.5 9.5a3 3 0 0 0 4.24 0l2-2a3 3 0 0 0-4.24-4.24l-1.12 1.12"/><path d="M9.5 6.5a3 3 0 0 0-4.24 0l-2 2a3 3 0 0 0 4.24 4.24l1.12-1.12"/></svg>
+                #${i+1}
+              </button>
+              ${cardUrl ? `<a class="biblio-cite-share" href="${escape(cardUrl)}" download title="Télécharger cette citation en image (1080×1080)">🖼 Image</a>` : ''}
+            </div>
+          </blockquote>
+        `;
+      }).join('')}
+    </section>
+  `;
+}
+
+/* B9 : encart « Pour aller plus loin » — acteurs / controverse / angle. */
+function deeperSectionHTML(bulle) {
+  if (!bulle) return '';
+  const acteurs = Array.isArray(bulle.acteurs) ? bulle.acteurs.filter(Boolean) : [];
+  const controverse = bulle.controverse || '';
+  const angle = bulle.angle_journalistique || '';
+  if (!acteurs.length && !controverse && !angle) return '';
+  return `
+    <section class="biblio-deeper">
+      <h2>Pour aller plus loin</h2>
+      ${acteurs.length ? `
+        <div class="biblio-deeper-item">
+          <span class="biblio-deeper-label">Acteurs en présence</span>
+          <ul class="biblio-actor-list">${acteurs.map(a => `<li>${escape(a)}</li>`).join('')}</ul>
+        </div>
+      ` : ''}
+      ${controverse ? `
+        <div class="biblio-deeper-item">
+          <span class="biblio-deeper-label">Controverse</span>
+          <p class="prose">${escape(controverse)}</p>
+        </div>
+      ` : ''}
+      ${angle ? `
+        <div class="biblio-deeper-item">
+          <span class="biblio-deeper-label">Angle journalistique</span>
+          <p class="prose">${escape(angle)}</p>
+        </div>
+      ` : ''}
+    </section>
+  `;
+}
+
+/* B12 : bloc « Autres versions / traductions » à partir de doc.versions. */
+function versionsSectionHTML(doc, basePath) {
+  const ids = Array.isArray(doc.versions) ? doc.versions.filter(v => v && v !== doc.id) : [];
+  if (!ids.length || !window._allDocs) return '';
+  const others = ids
+    .map(id => window._allDocs.find(d => d.id === id))
+    .filter(Boolean);
+  if (!others.length) return '';
+  return `
+    <section class="fiche-section">
+      <h2>Autres versions / traductions</h2>
+      <ul class="biblio-versions">
+        ${others.map(d => {
+          const url = BiblioRouter.ficheUrl(d.id, basePath);
+          const s = docScore(d);
+          return `<li>
+            <a href="${escape(url)}">${escape(docTitle(d))}</a>
+            ${d.lang ? ` <span style="color:var(--text-faint);font-size:0.8125rem;">[${escape(String(d.lang).toUpperCase())}]</span>` : ''}
+            <span class="score-pill ${scoreClass(s)}" style="margin-left:6px;">${s}/10</span>
+          </li>`;
+        }).join('')}
+      </ul>
+    </section>
+  `;
+}
+
+/* B1 : encart « Citer ce document » prêt-à-copier + export BibTeX. */
+function bibTexContent(doc, ctx) {
+  const key = doc.id || 'biblio';
+  const title = (ctx.title || '').replace(/[{}]/g, '');
+  const author = (ctx.author || '').replace(/[{}]/g, '');
+  const year = ctx.pubYear ? String(ctx.pubYear) : '';
+  const url = doc.url || window.location.href;
+  const editeur = (doc.editeur || doc.source || '').replace(/[{}]/g, '');
+  const type = (doc.format === 'pdf' && (doc.meta && doc.meta.page_count >= 60)) ? 'book' : 'misc';
+  let bib = `@${type}{${key},\n`;
+  bib += `  title     = {${title}},\n`;
+  if (author) bib += `  author    = {${author}},\n`;
+  if (year)   bib += `  year      = {${year}},\n`;
+  if (editeur) bib += `  publisher = {${editeur}},\n`;
+  bib += `  url       = {${url}},\n`;
+  bib += `  note      = {Consulté via BIBLIO — biblio.actitude.org}\n`;
+  bib += `}`;
+  return bib;
+}
+
+function citeSectionHTML(doc, ctx) {
+  const editeur = doc.editeur || doc.source || '';
+  const year = ctx.pubYear ? String(ctx.pubYear) : '';
+  const url = doc.url || window.location.href;
+  // Référence textuelle simple (style « auteur, titre, éditeur, année, URL »)
+  const parts = [];
+  if (ctx.author) parts.push(ctx.author + '.');
+  parts.push('« ' + ctx.title + ' ».');
+  if (editeur) parts.push(editeur + ',');
+  if (year) parts.push(year + '.');
+  parts.push(url);
+  const citation = parts.join(' ');
+  return `
+    <div class="biblio-cite">
+      <div class="biblio-cite-head">
+        <h3>Citer ce document</h3>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-sm" id="btn-copy-cite" data-cite="${escape(citation)}">Copier</button>
+          <button type="button" class="btn btn-sm btn-ghost" id="btn-bibtex">BibTeX</button>
+        </div>
+      </div>
+      <div class="biblio-cite-body">${escape(citation)}</div>
+    </div>
+  `;
+}
+
+/* ── Fiches proches — même source ou même concept ──────────────────── */
+function fichesProchesSectionHTML(doc, basePath) {
+  const all = window._biblioAllDocs || [];
+  if (!all.length) return '';
+  const docId = doc.id;
+  const docSource = doc.source || '';
+  const docKeywords = (doc.enrichment && doc.enrichment.matched_keywords) || [];
+  const docScore = (s) => s.latest_score || s.score_final || 0;
+  // Candidats : même source OU mot-clé commun, excluant ce doc
+  const scored = all
+    .filter(d => d.id !== docId && (d.bulle || docScore(d) >= 7))
+    .map(d => {
+      let score = 0;
+      if (d.source && d.source === docSource) score += 3;
+      const dk = (d.enrichment && d.enrichment.matched_keywords) || [];
+      const common = dk.filter(k => docKeywords.includes(k)).length;
+      score += common * 2;
+      return { d, score };
+    })
+    .filter(x => x.score > 0)
+    .sort((a, b) => b.score - a.score || docScore(b.d) - docScore(a.d))
+    .slice(0, 4)
+    .map(x => x.d);
+  if (!scored.length) return '';
+  const items = scored.map(d => {
+    const url = BiblioRouter.ficheUrl(d.id, basePath);
+    const t = docTitle(d);
+    const s = docScore(d);
+    return `<li class="fiches-proches-item">
+      <a href="${escape(url)}" class="fiches-proches-link">${escape(t)}</a>
+      <span class="score-pill ${scoreClass(s)}">${s}/10</span>
+    </li>`;
+  }).join('');
+  return `
+    <section class="fiche-section fiches-proches">
+      <h2>Fiches proches</h2>
+      <ul class="fiches-proches-list">${items}</ul>
+    </section>
+  `;
+}
+
+</script>
+
+</body>
+</html>
