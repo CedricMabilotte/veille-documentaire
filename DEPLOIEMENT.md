@@ -35,27 +35,24 @@ Une fois le CNAME publié :
 
 ## Pipeline de publication automatique
 
-Trois workflows dans le repo privé `veille-documentaire` (état au 17/09/2026) :
-
+## Organisation depuis la scission du 2026-12-06 (décision Ced 2026-12-05, L76)
+Trois dépôts, trois rôles :
+- `veille-documentaire` (public, AGPL) : le code, la configuration, les fichiers statiques de `site/` (pages, CSS, JS, polices). Historique réécrit le 06/12 : 8,3 Go → 2,4 Mo ; l'ancien historique complet est sous le tag `archive/avant-scission-2026-12-05` (à supprimer par Ced quand tout a tourné ; GitHub ne libère l'espace qu'après) et dans le miroir local `Projects/biblio-archive/`.
+- `biblio-catalogue` (public, ODbL) : les données — `synopsis/catalog.json`, `duplicates.json`, `catalog_archive.json`, `throttle_state.json`, `bulles/`, `interface/covers/`, `discovery/`, `reports/`, `feedback.json`. Cloné dans `data/` du dépôt de code (`bash scripts/data_checkout.sh`) ; le code y accède par des liens symboliques suivis par git (`synopsis → data/synopsis`, etc.), donc aucun chemin n'a changé dans les scripts.
+- `biblio-actitude-org` (public) : le site publié, régénéré à chaque publication. C'est la référence de `check_deploy.py` et `audit_site.py` (`scripts/site_ref.py`, clone sans blobs dans `.cache/site-live/`).
+Rien de régénérable n'est versionné : `site/` généré (fiches, cartes, couvertures, data, flux), `interface/index.html`, `exports/`, les index de `synopsis/` (plein texte, stats, dossiers, featured, sitemap_lastmod) sont reconstruits par `rebuild_site.py` à chaque publication.
+Workflows (`veille-documentaire`) :
 ```
-watch.yml  (cron '0 3 */2 * *' + manuel ; WATCH_BUDGET_MIN=75, étape plafonnée à 150 min)
+watch.yml         (cron 03:00 UTC un jour sur deux, ou manuel)
+   ↓ data_checkout.sh (clé de déploiement BIBLIO_CATALOGUE_DEPLOY_KEY, posée le 06/12)
    ↓ python scripts/watch.py : sources → score → PDF → synopsis/bulles → catalog
-   ↓   → interface + site/ → commit sur main → gh workflow run publish-only.yml
-rebuild-site.yml  (manuel : `gh workflow run rebuild-site.yml --ref main`)
-   ↓ python scripts/rebuild_site.py : régénère site/, exports/, dossiers, stats
-   ↓   depuis synopsis/catalog.json SANS veille → commit → publish-only.yml
-publish-only.yml  (push touchant site/** sur main, ou manuel)
-   ↓ copie site/ vers biblio-actitude-org (cache-bust du service worker)
-biblio-actitude-org (public) → GitHub Pages → https://biblio.actitude.org
+   ↓ data_commit.sh : commit + push dans biblio-catalogue → gh workflow run publish-only.yml
+publish-only.yml  (push touchant site/**, scripts/** ou config/** sur main ; manuel ; appelé par les autres)
+   ↓ checkout code + data_checkout.sh → rebuild_site.py → audit_site → cache-bust du service worker
+   ↓ rsync site/ vers biblio-actitude-org (BIBLIO_PUBLISH_TOKEN)
+rebuild-site.yml  (manuel) : délègue à publish-only.yml
 ```
-
-Lecture locale du backlog : `setsid nohup python3 scripts/cleanup_backlog.py > /dev/null 2>&1 &` sur la machine de Ced
-(clone partiel, `commit_push()` par plomberie, puis rebuild-site.yml ; `--status` pour suivre).
-Remplace `enrich_loop.sh` + `enrich_pending.py`, retirés le 2026-12-05 (seconde file, publication de `site/` depuis la machine, `git add -A`).
-Ne jamais faire de `git commit`/`reset`/`status` porcelaine dans ce clone.
-
-Secret nécessaire (déjà configuré) : `BIBLIO_PUBLISH_TOKEN` dans le repo `veille-documentaire`.
-
+Depuis la machine de Ced : `cleanup_backlog.py` et `relais_local.sh` committent dans `data/` (biblio-catalogue) puis déclenchent `publish-only.yml` ; `publish_direct.sh` publie `site/` local sans passer par la CI (secours).
 ## Vérifier le statut côté GitHub
 
 ```bash
