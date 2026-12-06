@@ -54,3 +54,6 @@ site/feeds/
 site/feed.xml
 site/sitemap.xml
 site/robots.txt
+
+# dossiers de travail d'une nuit (logs, bundles, snapshots) : restent sur la machine
+_nuit-*/
